@@ -1,0 +1,36 @@
+/* 참고: "DashStack - Free Admin Dashboard UI Kit" by Seju (Figma Community, CC BY 4.0). 값을 읽어 새로 작성 */
+:root {
+  --ds-primary: #4880ff;      /* 흰 글자 3.62: 작은 글자에는 미달 */
+  --ds-primary-alt: #4379ee;  /* 흰 글자 4.03 */
+  --ds-text: #202224;
+  --ds-text-label: #606060;
+  --ds-bg: #f5f6fa;
+  --ds-surface: #ffffff;
+  --ds-field: #f5f6fa;
+  --ds-line: #e0e0e0;
+  --ds-field-line: #d5d5d5;   /* 1.47: 입력칸 테두리 3:1 미달 */
+  --ds-chip-line: #979797;
+  --ds-on-primary: #ffffff;
+  --ds-shadow: 6px 6px 54px rgba(0, 0, 0, 0.05);
+  --ds-success: #00b69b;      /* 연한 바탕 위 2.11 */
+  --ds-info: #6226ef;         /* 4.93 */
+  --ds-danger: #ef3826;       /* 3.00 */
+  --ds-warning: #ffa756;      /* 1.69 */
+  --ds-transit: #ba29ff;      /* 3.22 */
+  --ds-accent: #ff8743;           /* 배너 버튼 */
+  --ds-auth-bg: #4880ff;
+  --ds-head: #f1f4f9;             /* 표·달력 머리 */
+  --ds-soft: #fafbfd;             /* 도구 버튼 바탕 */
+  --ds-tint: rgba(72, 128, 255, 0.06);
+  --ds-bubble: #f5f5f5;
+  --ds-star: #ffd56d;
+  --ds-rating: #ff9500;
+  --ds-chart-1: #4880ff; --ds-chart-2: #1ccab8; --ds-chart-3: #ff8743; --ds-chart-4: #ffd56d; --ds-chart-5: #b140ff; --ds-chart-track: #e9eefc;
+  --ds-event-1: #7551e9; --ds-event-2: #e951bf; --ds-event-3: #e99151; --ds-event-4: #516fe9;
+  --ds-font: 'Nunito Sans', 'Pretendard', sans-serif;
+  --ds-radius-sm: 6px;
+  --ds-radius-md: 8px;
+  --ds-radius-lg: 14px;
+  --ds-radius-xl: 26px;
+  --ds-space-page: 30px;
+}

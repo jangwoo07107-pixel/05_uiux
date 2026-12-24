@@ -1,0 +1,7 @@
+/* 참고: "DashStack - Free Admin Dashboard UI Kit" by Seju (Figma Community, CC BY 4.0). 값을 읽어 새로 작성 */
+.ds-card { background: var(--ds-surface); border-radius: var(--ds-radius-lg); box-shadow: var(--ds-shadow); padding: 30px; }
+.ds-stat { display: grid; grid-template-columns: 1fr auto; gap: 12px; padding: 16px; }
+.ds-stat__name { font-size: 16px; font-weight: 600; }
+.ds-stat__value { font-size: 28px; font-weight: 800; }
+.ds-stat__icon { grid-column: 2; grid-row: 1 / span 2; width: 60px; height: 60px; border-radius: 22px; background: color-mix(in srgb, var(--ds-info) 20%, transparent); }
+.ds-stat__trend { grid-column: 1 / -1; font-size: 16px; }

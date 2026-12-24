@@ -1,0 +1,18 @@
+/* 참고: "DashStack - Free Admin Dashboard UI Kit" by Seju (Figma Community, CC BY 4.0). 값을 읽어 새로 작성 */
+.ds-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-width: 129px; height: 36px; padding: 0 20px; border: 0; border-radius: var(--ds-radius-sm); background: var(--ds-primary); color: var(--ds-on-primary); font: inherit; font-size: 12px; font-weight: 700; cursor: pointer; }
+.ds-btn--md { min-width: 147px; height: 48px; font-size: 14px; }
+.ds-btn--block { width: 238px; height: 43px; border-radius: var(--ds-radius-md); font-size: 14px; }
+.ds-btn--lg { width: 274px; height: 56px; border-radius: 12px; font-size: 18px; }
+.ds-btn--soft { background: #e2eaf8; color: var(--ds-text); height: 38px; border-radius: 12px; }
+.ds-btn:focus-visible { outline: 2px solid var(--ds-primary); outline-offset: 2px; } /* 원본에 없는 상태 */
+
+.ds-btn--accent { background: var(--ds-accent); height: 44px; border-radius: 11px; }
+.ds-btn--pill { min-width: 180px; height: 58px; border: 1px solid var(--ds-primary); border-radius: 29px; background: var(--ds-primary); }
+.ds-btn--outline { border: 1px solid var(--ds-primary); background: transparent; color: var(--ds-primary); }
+.ds-btn--quiet { min-width: 137px; height: 40px; border: 1px solid var(--ds-field-line); background: var(--ds-soft); color: var(--ds-text); }
+.ds-toolgroup { display: inline-flex; border: 1px solid var(--ds-field-line); border-radius: 8px; background: var(--ds-soft); overflow: hidden; }
+.ds-toolgroup button { min-width: 44px; height: 32px; padding: 0 12px; border: 0; border-left: 1px solid var(--ds-field-line); background: none; cursor: pointer; }
+.ds-toolgroup button:first-child { border-left: 0; }
+.ds-toolgroup button[aria-pressed="true"] { background: var(--ds-primary); color: var(--ds-on-primary); }
+.ds-link { color: var(--ds-primary); font-weight: 700; }
+[data-ds-theme="dark"] .ds-btn--soft { background: var(--ds-field); color: var(--ds-text); }

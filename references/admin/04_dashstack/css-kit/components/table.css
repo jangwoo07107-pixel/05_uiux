@@ -1,0 +1,14 @@
+/* 참고: "DashStack - Free Admin Dashboard UI Kit" by Seju (Figma Community, CC BY 4.0). 값을 읽어 새로 작성 */
+.ds-filter { display: flex; flex-wrap: wrap; width: fit-content; max-width: 100%; border: 1px solid var(--ds-line); border-radius: 10px; background: var(--ds-surface); }
+.ds-filter > * { display: flex; align-items: center; min-height: 68px; padding: 0 24px; border: 0; border-right: 1px solid var(--ds-line); background: none; color: inherit; font: inherit; font-weight: 700; }
+.ds-filter > :last-child { border-right: 0; color: var(--ds-danger); }
+.ds-table-wrap { overflow-x: auto; border: 1px solid var(--ds-line); border-radius: var(--ds-radius-lg); background: var(--ds-surface); }
+.ds-table { width: 100%; border-collapse: collapse; text-align: left; white-space: nowrap; }
+.ds-table th { height: 48px; padding: 0 30px; font-weight: 800; text-transform: uppercase; }
+.ds-table td { height: 76px; padding: 0 30px; border-top: 1px solid var(--ds-line); font-weight: 600; }
+
+.ds-table--boxedhead thead th { background: var(--ds-head); }
+.ds-thumb { width: 60px; height: 60px; border-radius: 8px; background: var(--ds-field); }
+.ds-swatches { display: inline-flex; gap: 8px; }
+.ds-swatches i { width: 16px; height: 16px; border-radius: 50%; background: var(--c, var(--ds-text)); }
+.ds-pager { display: flex; justify-content: space-between; align-items: center; gap: 12px; }

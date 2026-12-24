@@ -1,0 +1,10 @@
+/* 참고: "DashStack - Free Admin Dashboard UI Kit" by Seju (Figma Community, CC BY 4.0). 값을 읽어 새로 작성 */
+/* 상태 라벨: 같은 색 20% 바탕 + 같은 색 글자. 대비가 낮아 가이드에는 그대로 쓰지 않는다 */
+.ds-label { --tone: var(--ds-info); display: inline-flex; align-items: center; justify-content: center; min-width: 93px; height: 27px; border-radius: 4.5px; background: color-mix(in srgb, var(--tone) 20%, transparent); color: var(--tone); font-size: 12px; font-weight: 700; }
+.ds-label--completed { --tone: var(--ds-success); }
+.ds-label--processing { --tone: var(--ds-info); }
+.ds-label--rejected { --tone: var(--ds-danger); }
+.ds-label--hold { --tone: var(--ds-warning); }
+.ds-label--transit { --tone: var(--ds-transit); }
+
+.ds-tag { --tone: var(--ds-success); display: inline-block; padding: 3px 10px; border-radius: 3px; background: color-mix(in srgb, var(--tone) 20%, transparent); color: var(--tone); font-size: 12px; font-weight: 600; }

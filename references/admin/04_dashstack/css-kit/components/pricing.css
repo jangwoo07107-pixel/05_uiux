@@ -1,0 +1,5 @@
+/* 참고: "DashStack - Free Admin Dashboard UI Kit" by Seju (Figma Community, CC BY 4.0). 값을 읽어 새로 작성 */
+.ds-plan { display: grid; justify-items: center; gap: 16px; text-align: center; }
+.ds-plan__price { font-size: 40px; font-weight: 800; color: var(--ds-primary); }
+.ds-plan ul { width: 100%; margin: 0; padding: 24px 0; list-style: none; border-block: 1px solid var(--ds-line); line-height: 2.6; font-size: 16px; }
+.ds-plan li.is-off { opacity: 0.4; text-decoration: line-through; } /* 취소선: 색만으로 구분하지 않도록 더함 */

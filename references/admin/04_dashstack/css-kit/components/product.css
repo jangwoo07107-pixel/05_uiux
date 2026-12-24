@@ -1,0 +1,6 @@
+/* 참고: "DashStack - Free Admin Dashboard UI Kit" by Seju (Figma Community, CC BY 4.0). 값을 읽어 새로 작성 */
+.ds-product { overflow: hidden; border-radius: var(--ds-radius-lg); background: var(--ds-surface); box-shadow: var(--ds-shadow); }
+.ds-product__media { aspect-ratio: 361 / 317; background: var(--ds-field); }
+.ds-product__body { display: grid; justify-items: start; gap: 8px; padding: 24px; }
+.ds-product__price { color: var(--ds-primary); font-weight: 800; }
+.ds-rating { color: var(--ds-rating); letter-spacing: 2px; }

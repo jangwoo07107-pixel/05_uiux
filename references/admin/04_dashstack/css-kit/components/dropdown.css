@@ -1,0 +1,10 @@
+/* 참고: "DashStack - Free Admin Dashboard UI Kit" by Seju (Figma Community, CC BY 4.0). 값을 읽어 새로 작성 */
+.ds-menu { width: 205px; margin: 0; padding: 0; list-style: none; border-radius: var(--ds-radius-lg); background: var(--ds-surface); box-shadow: var(--ds-shadow); border: 1px solid var(--ds-line); overflow: hidden; }
+.ds-menu--wide { width: 254px; }
+.ds-menu__title { padding: 16px; border-bottom: 1px solid var(--ds-line); }
+.ds-menu li > button { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 44px; padding: 8px 16px; border: 0; border-bottom: 1px solid var(--ds-line); background: none; text-align: left; cursor: pointer; }
+.ds-menu li > button:hover { background: var(--ds-tint); }
+.ds-menu li:last-child > button { border-bottom: 0; }
+.ds-menu__icon { flex: none; width: 36px; height: 36px; border-radius: 50%; background: var(--c, var(--ds-chart-1)); }
+.ds-menu small { display: block; font-size: 12px; opacity: 0.6; }
+.ds-menu [aria-checked="true"]::after { content: "✓"; margin-left: auto; }

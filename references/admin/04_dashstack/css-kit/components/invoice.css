@@ -1,0 +1,5 @@
+/* 참고: "DashStack - Free Admin Dashboard UI Kit" by Seju (Figma Community, CC BY 4.0). 값을 읽어 새로 작성 */
+.ds-invoice__meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 24px; margin-bottom: 32px; line-height: 1.8; }
+.ds-invoice__total { display: flex; justify-content: flex-end; gap: 16px; padding: 24px 30px; font-weight: 800; }
+.ds-invoice__actions { display: flex; justify-content: flex-end; gap: 12px; }
+@media print { .ds-sidebar, .ds-topbar, .ds-invoice__actions { display: none !important; } .ds-shell { display: block; } }

@@ -1,0 +1,6 @@
+/* 참고: "DashStack - Free Admin Dashboard UI Kit" by Seju (Figma Community, CC BY 4.0). 값을 읽어 새로 작성 */
+/* <html data-ds-theme="dark"> 로 켭니다 */
+[data-ds-theme="dark"] {
+  --ds-text: #ffffff; --ds-text-label: #d5d5d5; --ds-bg: #1b2431; --ds-surface: #273142;
+  --ds-field: #323d4e; --ds-line: #313d4f; --ds-field-line: #313d4f; --ds-head: #323d4e; --ds-soft: #323d4e; --ds-bubble: #323d4e; --ds-chart-track: #323d4e;
+}

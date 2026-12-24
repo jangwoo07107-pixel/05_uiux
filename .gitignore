@@ -25,3 +25,6 @@ showcase/images/*
 
 # GitHub Pages용으로 만든 파일 (tools/build-pages.js)
 _site/
+
+# Figma에서 복사한 원본 CSS: 값만 정리해 기록하고 원본은 올리지 않음
+references/admin/*/raw/

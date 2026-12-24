@@ -1,0 +1,9 @@
+/* 참고: "DashStack - Free Admin Dashboard UI Kit" by Seju (Figma Community, CC BY 4.0). 값을 읽어 새로 작성 */
+.ds-chat { display: grid; grid-template-rows: auto 1fr auto; min-height: 560px; padding: 0; }
+.ds-chat__head, .ds-chat__input { display: flex; align-items: center; gap: 12px; padding: 16px 24px; border-bottom: 1px solid var(--ds-line); }
+.ds-chat__input { border: 0; border-top: 1px solid var(--ds-line); }
+.ds-chat__input input { flex: 1; min-width: 0; height: 40px; border: 0; background: none; }
+.ds-chat__body { display: flex; flex-direction: column; gap: 24px; padding: 24px; }
+.ds-bubble { align-self: flex-start; max-width: min(400px, 85%); padding: 16px; border-radius: 8px; background: var(--ds-bubble); line-height: 1.7; }
+.ds-bubble--me { align-self: flex-end; background: var(--ds-primary); color: var(--ds-on-primary); }
+.ds-bubble time { display: block; text-align: right; font-size: 12px; opacity: 0.7; }

@@ -1,0 +1,8 @@
+/* 참고: "DashStack - Free Admin Dashboard UI Kit" by Seju (Figma Community, CC BY 4.0). 값을 읽어 새로 작성 */
+.ds { margin: 0; font-family: var(--ds-font); font-size: 14px; color: var(--ds-text); background: var(--ds-bg); }
+.ds *, .ds *::before, .ds *::after { box-sizing: border-box; }
+.ds [hidden] { display: none !important; }
+.ds :focus-visible { outline: 2px solid var(--ds-primary); outline-offset: 2px; } /* 원본에 없는 상태 */
+.ds h1, .ds h2, .ds h3, .ds p { margin: 0; }
+.ds button, .ds input, .ds textarea, .ds select { font: inherit; color: inherit; }
+.ds-muted { opacity: 0.6; }

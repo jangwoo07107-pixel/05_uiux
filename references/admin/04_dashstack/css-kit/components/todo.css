@@ -1,0 +1,7 @@
+/* 참고: "DashStack - Free Admin Dashboard UI Kit" by Seju (Figma Community, CC BY 4.0). 값을 읽어 새로 작성 */
+.ds-todo { display: grid; gap: 24px; margin: 0; padding: 0; list-style: none; }
+.ds-todo li { display: grid; grid-template-columns: auto minmax(0, 1fr) auto auto; gap: 24px; align-items: center; min-height: 92px; padding: 16px 30px; border: 1px solid var(--ds-line); border-radius: 12px; background: var(--ds-surface); font-size: 16px; }
+.ds-todo li:has(input:checked) { border-color: var(--ds-primary); background: var(--ds-primary); color: var(--ds-on-primary); }
+.ds-todo li:has(input:checked) .ds-title-task { text-decoration: line-through; } /* 더함 */
+.ds-todo input { width: 29px; height: 29px; margin: 0; }
+.ds-round { width: 32px; height: 32px; border: 1px solid var(--ds-chip-line); border-radius: 50%; background: none; cursor: pointer; }

@@ -1,0 +1,14 @@
+/* 참고: "DashStack - Free Admin Dashboard UI Kit" by Seju (Figma Community, CC BY 4.0). 값을 읽어 새로 작성 */
+.ds-popover { width: 521px; max-width: 100%; padding: 24px; border-radius: var(--ds-radius-xl); background: var(--ds-surface); box-shadow: var(--ds-shadow); }
+.ds-popover h3 { margin: 0 0 20px; font-size: 18px; font-weight: 700; }
+.ds-chips { display: flex; flex-wrap: wrap; gap: 16px; padding-bottom: 24px; border-bottom: 1px solid var(--ds-line); }
+.ds-chip { width: 147px; height: 34px; border: 1px solid var(--ds-chip-line); border-radius: 17px; background: none; color: inherit; font: inherit; cursor: pointer; }
+.ds-chip[aria-pressed="true"] { border-color: var(--ds-primary); background: var(--ds-primary); color: var(--ds-on-primary); }
+
+/* 날짜 고르기 */
+.ds-datepicker { width: 385px; max-width: 100%; }
+.ds-datepicker__head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; font-weight: 700; }
+.ds-days { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; text-align: center; }
+.ds-days button { height: 36px; border: 0; border-radius: 12px; background: none; cursor: pointer; }
+.ds-days button[aria-pressed="true"] { background: var(--ds-primary); color: var(--ds-on-primary); }
+.ds-popover > p { margin: 16px 0; }

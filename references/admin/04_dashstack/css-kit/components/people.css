@@ -1,0 +1,5 @@
+/* 참고: "DashStack - Free Admin Dashboard UI Kit" by Seju (Figma Community, CC BY 4.0). 값을 읽어 새로 작성 */
+.ds-person { display: grid; justify-items: center; gap: 6px; padding: 24px 16px; border-radius: 18px; background: var(--ds-surface); box-shadow: var(--ds-shadow); text-align: center; overflow-wrap: anywhere; }
+.ds-person__avatar { width: 110px; height: 110px; margin-bottom: 12px; border-radius: 50%; background: var(--ds-field); }
+.ds-person--photo { padding: 0 0 20px; overflow: hidden; }
+.ds-person--photo .ds-person__photo { width: 100%; height: 276px; margin-bottom: 8px; background: var(--ds-field); }

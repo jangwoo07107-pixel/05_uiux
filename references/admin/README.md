@@ -12,3 +12,6 @@
 분석 방법은 `extract-design-system` 스킬과 같습니다. 양식은 `references\_template\`을 씁니다.
 
 캡처(`*\screenshots\`)는 저작물이라 Git에 올리지 않습니다 (`.gitignore`).
+
+## 추가 관찰
+- `04_dashstack\`: DashStack UI Kit by Seju (Figma Community, CC BY 4.0). 부품별 CSS와 비교 기록. 가이드 반영 전

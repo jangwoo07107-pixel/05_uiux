@@ -1,0 +1,14 @@
+/* 참고: "DashStack - Free Admin Dashboard UI Kit" by Seju (Figma Community, CC BY 4.0). 값을 읽어 새로 작성 */
+.ds-cal__bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 24px; }
+.ds-cal__month { font-size: 20px; font-weight: 700; }
+.ds-cal__scroll { overflow-x: auto; }
+.ds-cal { width: 100%; min-width: 620px; border-collapse: collapse; table-layout: fixed; }
+.ds-cal th { height: 48px; background: var(--ds-head); font-size: 12px; font-weight: 800; }
+.ds-cal td { height: 96px; padding: 8px 0 0; border: 1px solid var(--ds-line); text-align: right; vertical-align: top; }
+.ds-cal td > span { padding-right: 10px; }
+.ds-cal td.is-out { color: var(--ds-chip-line); background: repeating-linear-gradient(135deg, transparent 0 7px, var(--ds-line) 7px 8px); }
+.ds-event { --c: var(--ds-event-1); display: block; margin-top: 18px; padding: 10px 8px; border-left: 4px solid var(--c); background: color-mix(in srgb, var(--c) 18%, transparent); text-align: left; font-size: 12px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ds-agenda { margin: 0; padding: 0; list-style: none; }
+.ds-agenda li { display: grid; grid-template-columns: 36px minmax(0, 1fr); gap: 12px; padding: 16px 0; border-top: 1px solid var(--ds-line); font-size: 12px; }
+.ds-faces { display: flex; gap: 6px; margin-top: 8px; }
+.ds-faces i { width: 24px; height: 24px; border-radius: 50%; background: var(--ds-field); border: 1px solid var(--ds-line); }

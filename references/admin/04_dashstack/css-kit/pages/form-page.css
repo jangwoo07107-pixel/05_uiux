@@ -1,0 +1,5 @@
+/* 참고: "DashStack - Free Admin Dashboard UI Kit" by Seju (Figma Community, CC BY 4.0). 값을 읽어 새로 작성 */
+/* 입력·설정 화면: 흰 카드 가운데에 그림 → 2열 칸 → 큰 버튼 */
+.ds-formpage { display: grid; gap: 40px; justify-items: center; padding: 60px 30px; }
+.ds-formpage .ds-form { width: min(780px, 100%); }
+@media (max-width: 767px) { .ds-formpage { padding: 32px 16px; } }
