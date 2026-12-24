@@ -26,6 +26,14 @@ node .claude/skills/extract-design-system/scripts/extract.js references/<폴더>
 ## 4. 정리 (raw-extract.json → 양식 파일)
 `raw-extract.json`은 원재료다. 많이 쓰인 값이 곧 디자인 시스템의 값일 가능성이 높지만, 그대로 옮기지 말고 판단해서 정리한다.
 
+`raw-extract.json` 구조 (페이지마다):
+- `viewports.1440` / `viewports.390`: `frequency`(값별 사용 횟수), `components`(버튼·입력창·제목·링크·헤더 견본)
+- `css.rootFontSize`: rem 기준 크기. 10px이면 1rem = 10px이므로 rem 값을 px로 바꿀 때 주의한다
+- `css.variables`: CSS 변수 이름 → `{ value: 브라우저가 계산한 최종 값, from: 다른 변수를 가리키면 그 원래 식 }`. `from`이 있으면 의미·컴포넌트 변수, 없으면 기본값(색상표·단계)
+- `css.breakpoints`: @media 화면 폭 기준과 사용 횟수
+- 파일이 크므로 통째로 읽지 말고 `node -e`로 필요한 부분만 골라 본다. 정규식에 `\d`를 쓰면 셸 따옴표 때문에 깨지기 쉬우니 `[0-9]`를 쓴다
+- 컴포넌트 안에서만 정의된 변수(예: 버튼 높이)는 최종 값이 비어 있을 수 있다. 그럴 때는 `from`이 가리키는 기본 변수의 값을 찾아 계산한다
+
 - **tokens.json**
   - 색상: `backgroundColor`·`textColor` 상위 값과 버튼 배경색을 보고 주 색상·배경·글자색을 정한다. CSS 변수 이름(`--color-primary` 등)이 있으면 그 이름을 근거로 쓴다.
   - 글꼴: `fontFamily` 1위, `typeCombo`로 제목·본문 크기 단계를 정한다.

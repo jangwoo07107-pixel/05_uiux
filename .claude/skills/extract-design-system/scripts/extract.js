@@ -105,29 +105,46 @@ function collectInPage() {
 }
 
 // CSS 파일 내용에서 CSS 변수와 @media 화면 폭 기준을 뽑는다
+// CSS 파일 내용에서 CSS 변수 이름과 정의(원래 적힌 값), @media 화면 폭 기준을 뽑는다
 function parseCss(cssTexts) {
-  const vars = {};
+  const defs = {};
   const breakpoints = {};
   for (const css of cssTexts) {
     for (const m of css.matchAll(/(--[\w-]+)\s*:\s*([^;}]+)/g)) {
-      const name = m[1];
-      if (!vars[name]) vars[name] = m[2].trim().slice(0, 120);
+      if (!defs[m[1]]) defs[m[1]] = m[2].trim().slice(0, 160);
     }
     for (const m of css.matchAll(/@media[^{]*?(min|max)-width\s*:\s*([\d.]+(px|em|rem))/g)) {
       const key = `${m[1]}-width: ${m[2]}`;
       breakpoints[key] = (breakpoints[key] || 0) + 1;
     }
   }
-  const varEntries = Object.entries(vars);
   return {
-    cssVariableCount: varEntries.length,
-    // 너무 많으면 색·글꼴·간격 관련 이름 위주로 300개까지만
-    cssVariables: Object.fromEntries(
-      varEntries
-        .sort((a, b) => Number(/color|font|space|spacing|radius|shadow|size|gap/i.test(b[0])) - Number(/color|font|space|spacing|radius|shadow|size|gap/i.test(a[0])))
-        .slice(0, 300)
-    ),
+    defs,
     breakpoints: Object.entries(breakpoints).sort((a, b) => b[1] - a[1]).map(([value, uses]) => ({ value, uses })),
+  };
+}
+
+// 브라우저 안에서 실행: 변수 이름 목록을 받아 html 요소 기준 최종 값을 계산한다
+// (변수가 다른 변수를 가리켜도 브라우저가 끝까지 따라가서 실제 값을 알려 줌)
+function resolveVarsInPage(names) {
+  const found = new Set(names);
+  // 같은 출처 스타일시트에서 이름 더 찾기 (media 안쪽 규칙 포함)
+  const walk = (rules) => {
+    for (const r of rules) {
+      if (r.style) for (const p of r.style) if (p.startsWith('--')) found.add(p);
+      if (r.cssRules) walk(r.cssRules);
+    }
+  };
+  for (const sh of document.styleSheets) { try { walk(sh.cssRules); } catch (e) { /* 다른 출처: 건너뜀 */ } }
+  const s = getComputedStyle(document.documentElement);
+  const out = {};
+  for (const n of [...found].sort()) {
+    const v = s.getPropertyValue(n).trim();
+    if (v) out[n] = v;
+  }
+  return {
+    rootFontSize: s.fontSize, // rem 기준 크기 (보통 16px, 62.5%면 10px)
+    vars: out,
   };
 }
 
@@ -146,7 +163,6 @@ async function main() {
   for (const url of urls) {
     const name = pageName(url);
     const pageResult = { url, name, viewports: {} };
-    let cssTexts = [];
 
     for (const vp of VIEWPORTS) {
       const context = await browser.newContext({
@@ -185,12 +201,32 @@ async function main() {
 
       // <style> 태그 안의 CSS도 포함
       css.push(...(await page.$$eval('style', (els) => els.map((e) => e.textContent))));
-      if (vp.name === '1440') cssTexts = css;
+      if (vp.name === '1440') {
+        const parsed = parseCss(css);
+        const resolved = await page.evaluate(resolveVarsInPage, Object.keys(parsed.defs));
+        // 원래 적힌 값이 var(--...)면 '별칭(다른 변수를 가리킴)', 아니면 '기본값'
+        // html 요소에서 값을 계산하지 못한 변수(컴포넌트 안에서만 정의된 것)도 원래 식을 남긴다
+        const variables = {};
+        const allNames = [...new Set([...Object.keys(resolved.vars), ...Object.keys(parsed.defs)])].sort();
+        for (const n of allNames) {
+          const value = resolved.vars[n];
+          const def = parsed.defs[n];
+          const entry = {};
+          if (value !== undefined) entry.value = value;
+          if (def && (value === undefined || def.startsWith('var('))) entry.from = def;
+          variables[n] = entry;
+        }
+        pageResult.css = {
+          rootFontSize: resolved.rootFontSize,
+          cssVariableCount: Object.keys(variables).length,
+          breakpoints: parsed.breakpoints,
+          variables,
+        };
+      }
 
       pageResult.viewports[vp.name] = await page.evaluate(collectInPage);
       await context.close();
     }
-    pageResult.css = parseCss(cssTexts);
     output.pages.push(pageResult);
   }
 

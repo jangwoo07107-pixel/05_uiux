@@ -1,7 +1,7 @@
 # 진행 기록
 
 ## 현재 단계
-1단계(폴더 구조), 2단계(도구 설치), 3단계(프로젝트 스킬)까지 마쳤습니다.
+4단계(사이트 확정)를 마치고 5단계(사이트별 분석)를 진행 중입니다. 3곳 중 KRDS 첫 화면 분석을 마쳤습니다.
 
 ## 지금까지 정한 것
 - `references`(관찰 기록)와 `guide`(내 기준)를 나눈다.
@@ -19,11 +19,17 @@
 | 추출 스크립트 | `.claude\skills\extract-design-system\scripts\extract.js` |
 
 ## 다음 할 일
-1. Git 시작 (`git init`) 및 첫 커밋
-2. 참고 사이트 첫 3곳 확정 (후보: 토스, KRDS, Stripe)
-3. 첫 사이트를 스킬로 분석하고, F12로 직접 결과를 확인하며 원리 익히기
+1. KRDS 결과를 F12로 직접 확인해 보기 (버튼 상태는 Force state로)
+2. (선택) KRDS 추가 페이지 분석: 디자인 스타일 > 색상·타이포그래피, 컴포넌트 > 버튼·텍스트 입력 필드
+3. 02 토스 분석
+4. 03 Stripe 분석
 
 ## 변경 기록
+### 2026-12-24 (KRDS 분석)
+- 참고 사이트 3곳 확정: 01 KRDS → 02 토스 → 03 Stripe
+- `references\01_krds\` 작성: tokens.json, components.md, notes.md, meta.md, raw-extract.json
+  - 주 색상 #256ef4, 글꼴 Pretendard GOV, 본문 17px·줄간격 1.5, 간격 8px 기준, 화면 폭 기준 768·1024px
+- 추출 스크립트 개선: CSS 변수의 최종 값을 브라우저에 직접 물어 계산하도록 변경 (변수가 다른 변수를 가리키는 구조에서도 실제 색상 값을 얻음). 변수 저장 개수 제한 제거, `rootFontSize` 추가. SKILL.md에 결과 파일 구조 설명 추가
 ### 2026-12-24 (스킬)
 - 프로젝트 스킬 `extract-design-system` 생성
   - `extract.js`: PC 1440px·모바일 390px 캡처, 색상·글꼴·간격·모서리·그림자 사용 빈도, 버튼·입력창·제목 견본, CSS 변수, @media 화면 폭 기준을 `raw-extract.json`으로 저장
