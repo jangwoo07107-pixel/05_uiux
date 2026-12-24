@@ -21,7 +21,7 @@
 | 커머스 · 사전예약 · 펀딩 | 카드 그리드 `hero--shelf` | 마감 카운트다운 `hero--countdown` | 슬라이드 배너 `hero--slide` | 적용 |
 | 의료 · 뷰티 · 웰니스 | 예약창 `hero--booking` | 사진 모자이크 `hero--mosaic` | 대표 인물 `hero--person` | 적용 |
 | 로컬매장 · 인테리어 · F&B | 움직이는 배경 `hero--motion` | 벽돌식 갤러리 `hero--masonry` | 영업정보·지도 `hero--store` | 적용 |
-| 이벤트 · 세미나 · 전시 | 대형 타이포 | 일정·장소 포스터 | 마퀴(멈춤 버튼) | 후보 |
+| 이벤트 · 세미나 · 전시 | 대형 타이포 `hero--type` | 일정·장소 포스터 `hero--poster` | 마퀴 `hero--marquee` | 적용 |
 
 "후보"는 그 업종을 분석하면서 확정합니다.
 

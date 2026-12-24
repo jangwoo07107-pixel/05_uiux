@@ -1,0 +1,296 @@
+{
+  "390": {
+    "title": "서울디자인페스티벌 – Seoul Design Festival",
+    "pageHeight": 2003,
+    "header": {
+      "height": 60,
+      "position": "fixed",
+      "buttons": [],
+      "visibleLinks": []
+    },
+    "menu": [
+      {
+        "label": "SDF",
+        "sub": [
+          "Overview",
+          "Archive",
+          "Brand List",
+          "Curated & Special Exhibitions",
+          "DK × SDF International Confere",
+          "Biz-matching Program",
+          "Seoul Design Spot"
+        ]
+      },
+      {
+        "label": "Exhibit",
+        "sub": [
+          "Design Brand",
+          "Young Designer Promotion"
+        ]
+      },
+      {
+        "label": "Visit",
+        "sub": [
+          "Ticket",
+          "Travel & Stay"
+        ]
+      },
+      {
+        "label": "News",
+        "sub": [
+          "Notice",
+          "Download",
+          "Press"
+        ]
+      },
+      {
+        "label": "BDF ⁠ (새 창) (new tab)",
+        "sub": [
+          "BDF ⁠ (새 창) (new tab)"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "order": 1,
+        "top": 70,
+        "height": 314,
+        "bg": "#ffffff",
+        "title": "서울디자인페스티벌 26.11.26(목) - 26.11.29(일) COEX Hall A 서울",
+        "titleSize": "18px",
+        "titleFont": "neue-haas-grotesk-display",
+        "buttons": [],
+        "images": 7,
+        "cards": 5,
+        "inputs": 0
+      },
+      {
+        "order": 2,
+        "top": 394,
+        "height": 608,
+        "bg": "#ffffff",
+        "title": "디자인 브랜드 참가 신청",
+        "titleSize": "24px",
+        "titleFont": "neue-haas-grotesk-display",
+        "buttons": [],
+        "images": 4,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 3,
+        "top": 1012,
+        "height": 400,
+        "bg": "#ffffff",
+        "title": "디자인하우스 50년 특별전 <막 포스터 컬래버레이션 프로젝트>",
+        "titleSize": "20px",
+        "titleFont": "neue-haas-grotesk-display",
+        "buttons": [],
+        "images": 10,
+        "cards": 8,
+        "inputs": 0
+      }
+    ],
+    "footer": {
+      "height": 545,
+      "bg": "#ffffff",
+      "has": {
+        "사업자등록번호": true,
+        "대표자": true,
+        "주소": true,
+        "전화": false,
+        "개인정보처리방침": false,
+        "이용약관": false,
+        "통신판매업": true,
+        "원격평생교육원": false
+      },
+      "links": [
+        "Contact",
+        "Privacy",
+        "Instagram",
+        "Youtube"
+      ]
+    },
+    "colors": {
+      "text": [
+        "#000000 ×49",
+        "#c02b0a ×1",
+        "#ffffff ×1"
+      ],
+      "bg": [
+        "#ffffff ×22",
+        "#00e43d ×1",
+        "#000000 ×1"
+      ],
+      "button": [
+        "#ffffff ×5",
+        "#000000 ×1"
+      ]
+    },
+    "fonts": {
+      "all": [
+        "neue-haas-grotesk-display ×52"
+      ],
+      "heading": "neue-haas-grotesk-display",
+      "bodySize": [
+        "20px ×13",
+        "16px ×13",
+        "13.8861px ×7",
+        "16.65px ×6"
+      ]
+    }
+  },
+  "1440": {
+    "title": "서울디자인페스티벌 – Seoul Design Festival",
+    "pageHeight": 3297,
+    "header": {
+      "height": 900,
+      "position": "fixed",
+      "buttons": [],
+      "visibleLinks": [
+        "Login",
+        "SDF",
+        "Exhibit",
+        "Visit",
+        "News",
+        "BDF ⁠ (새 창)",
+        "EN",
+        "KDF"
+      ]
+    },
+    "menu": [
+      {
+        "label": "SDF",
+        "sub": [
+          "Overview",
+          "Archive",
+          "Brand List",
+          "Curated & Special Exhibitions",
+          "DK × SDF International Confere",
+          "Biz-matching Program",
+          "Seoul Design Spot"
+        ]
+      },
+      {
+        "label": "Exhibit",
+        "sub": [
+          "Design Brand",
+          "Young Designer Promotion"
+        ]
+      },
+      {
+        "label": "Visit",
+        "sub": [
+          "Ticket",
+          "Travel & Stay"
+        ]
+      },
+      {
+        "label": "News",
+        "sub": [
+          "Notice",
+          "Download",
+          "Press"
+        ]
+      },
+      {
+        "label": "BDF ⁠ (새 창)",
+        "sub": [
+          "BDF ⁠ (새 창)"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "order": 1,
+        "top": 10,
+        "height": 880,
+        "bg": "#ffffff",
+        "title": "서울디자인페스티벌",
+        "titleSize": "44px",
+        "titleFont": "neue-haas-grotesk-display",
+        "buttons": [],
+        "images": 7,
+        "cards": 5,
+        "inputs": 0
+      },
+      {
+        "order": 2,
+        "top": 900,
+        "height": 978,
+        "bg": "#ffffff",
+        "title": "디자인 브랜드 참가 신청",
+        "titleSize": "48px",
+        "titleFont": "neue-haas-grotesk-display",
+        "buttons": [],
+        "images": 4,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 3,
+        "top": 1888,
+        "height": 880,
+        "bg": "#ffffff",
+        "title": "디자인하우스 50년 특별전 <막 포스터 컬래버레이션 프로젝트>",
+        "titleSize": "48px",
+        "titleFont": "neue-haas-grotesk-display",
+        "buttons": [],
+        "images": 10,
+        "cards": 8,
+        "inputs": 0
+      }
+    ],
+    "footer": {
+      "height": 509,
+      "bg": "#ffffff",
+      "has": {
+        "사업자등록번호": true,
+        "대표자": true,
+        "주소": true,
+        "전화": false,
+        "개인정보처리방침": false,
+        "이용약관": false,
+        "통신판매업": true,
+        "원격평생교육원": false
+      },
+      "links": [
+        "Contact",
+        "Privacy",
+        "Instagram",
+        "Youtube"
+      ]
+    },
+    "colors": {
+      "text": [
+        "#000000 ×59",
+        "#c02b0a ×1",
+        "#ffffff ×1"
+      ],
+      "bg": [
+        "#ffffff ×22",
+        "#00e43d ×1",
+        "#000000 ×1"
+      ],
+      "button": [
+        "#ffffff ×5",
+        "#000000 ×1"
+      ]
+    },
+    "fonts": {
+      "all": [
+        "neue-haas-grotesk-display ×61"
+      ],
+      "heading": "neue-haas-grotesk-display",
+      "bodySize": [
+        "24px ×14",
+        "48px ×13",
+        "28px ×11",
+        "30.4px ×7"
+      ]
+    }
+  },
+  "name": "02_designfestival",
+  "url": "https://seoul.designfestival.co.kr/",
+  "scannedAt": "2026-12-24T12:23:12.348Z"
+}

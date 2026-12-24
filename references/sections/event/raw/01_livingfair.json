@@ -1,0 +1,231 @@
+{
+  "390": {
+    "title": "서울리빙디자인페어",
+    "pageHeight": 2802,
+    "header": {
+      "height": 64,
+      "position": "fixed",
+      "buttons": [],
+      "visibleLinks": []
+    },
+    "menu": [],
+    "sections": [
+      {
+        "order": 1,
+        "top": 64,
+        "height": 359,
+        "bg": "#ffffff",
+        "title": "",
+        "titleSize": "",
+        "titleFont": "",
+        "buttons": [],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 2,
+        "top": 602,
+        "height": 987,
+        "bg": "#eeeeee",
+        "title": "관람 / 예매",
+        "titleSize": "20px",
+        "titleFont": "IBMPlexSansKR",
+        "buttons": [
+          "관람 / 예매",
+          "2027 부스 참가",
+          "2026 Floor Plan",
+          "공지사항"
+        ],
+        "images": 4,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 3,
+        "top": 1768,
+        "height": 404,
+        "bg": "#eeeeee",
+        "title": "Newsletter",
+        "titleSize": "30px",
+        "titleFont": "IBMPlexSansKR",
+        "buttons": [
+          "구독하기"
+        ],
+        "images": 0,
+        "cards": 3,
+        "inputs": 2
+      }
+    ],
+    "footer": null,
+    "colors": {
+      "text": [
+        "#171717 ×22"
+      ],
+      "bg": [
+        "#ffffff ×11",
+        "#eeeeee ×9",
+        "#6ec2ff ×4"
+      ],
+      "button": [
+        "#ffffff ×2",
+        "#6ec2ff ×1"
+      ]
+    },
+    "fonts": {
+      "all": [
+        "IBMPlexSansKR ×22"
+      ],
+      "heading": "IBMPlexSansKR",
+      "bodySize": [
+        "16px ×11",
+        "20px ×5",
+        "18px ×4",
+        "30px ×1"
+      ]
+    }
+  },
+  "1440": {
+    "title": "서울리빙디자인페어",
+    "pageHeight": 2854,
+    "header": {
+      "height": 80,
+      "position": "fixed",
+      "buttons": [],
+      "visibleLinks": [
+        "EN"
+      ]
+    },
+    "menu": [],
+    "sections": [
+      {
+        "order": 1,
+        "top": 80,
+        "height": 468,
+        "bg": "#ffffff",
+        "title": "",
+        "titleSize": "",
+        "titleFont": "",
+        "buttons": [],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 2,
+        "top": 548,
+        "height": 187,
+        "bg": "#eeeeee",
+        "title": "",
+        "titleSize": "",
+        "titleFont": "",
+        "buttons": [],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 3,
+        "top": 829,
+        "height": 562,
+        "bg": "#eeeeee",
+        "title": "관람 / 예매",
+        "titleSize": "20px",
+        "titleFont": "IBMPlexSansKR",
+        "buttons": [
+          "관람 / 예매",
+          "2027 부스 참가",
+          "2026 Floor Plan",
+          "공지사항"
+        ],
+        "images": 5,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 4,
+        "top": 1390,
+        "height": 187,
+        "bg": "#eeeeee",
+        "title": "",
+        "titleSize": "",
+        "titleFont": "",
+        "buttons": [],
+        "images": 0,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 5,
+        "top": 1578,
+        "height": 187,
+        "bg": "#eeeeee",
+        "title": "years",
+        "titleSize": "16px",
+        "titleFont": "IBMPlexSansKR",
+        "buttons": [],
+        "images": 0,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 6,
+        "top": 1765,
+        "height": 187,
+        "bg": "#eeeeee",
+        "title": "",
+        "titleSize": "",
+        "titleFont": "",
+        "buttons": [],
+        "images": 0,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 7,
+        "top": 1952,
+        "height": 468,
+        "bg": "#eeeeee",
+        "title": "Newsletter",
+        "titleSize": "36px",
+        "titleFont": "IBMPlexSansKR",
+        "buttons": [
+          "구독하기"
+        ],
+        "images": 0,
+        "cards": 3,
+        "inputs": 2
+      }
+    ],
+    "footer": null,
+    "colors": {
+      "text": [
+        "#171717 ×30"
+      ],
+      "bg": [
+        "#ffffff ×11",
+        "#eeeeee ×8",
+        "#6ec2ff ×4"
+      ],
+      "button": [
+        "#ffffff ×2",
+        "#6ec2ff ×1"
+      ]
+    },
+    "fonts": {
+      "all": [
+        "IBMPlexSansKR ×30"
+      ],
+      "heading": "IBMPlexSansKR",
+      "bodySize": [
+        "18px ×15",
+        "20px ×9",
+        "16px ×4",
+        "36px ×1"
+      ]
+    }
+  },
+  "name": "01_livingfair",
+  "url": "https://livingdesignfair.co.kr/",
+  "scannedAt": "2026-12-24T12:23:04.936Z"
+}

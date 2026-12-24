@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="ko" data-brand="ink" data-mmenu="combined">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>[예시] 참가 신청 · 결 디자인 세미나</title>
+  <link rel="stylesheet" href="../guide/tokens/tokens.css">
+  <link rel="stylesheet" href="../guide/tokens/base.css">
+  <link rel="stylesheet" href="../guide/components/components.css">
+  <link rel="stylesheet" href="../guide/patterns/sections.css">
+  <link rel="stylesheet" href="../guide/components/motion.css">
+  <link rel="stylesheet" href="../guide/components/mobile-menu.css">
+  <script src="../guide/components/components.js" defer></script>
+  <script src="../guide/components/motion.js" defer></script>
+  <script src="../guide/components/mobile-menu.js" defer></script>
+  <style>
+    /* 예시 전용: 모바일 메뉴 고르기 */
+    .mmenu-picker { display: flex; flex-basis: 100%; align-items: center; gap: var(--space-2); }
+    .mmenu-picker .field__input { width: auto; }
+    @media (min-width: 1024px) { .mmenu-picker { display: none; } }
+  </style>
+</head>
+<!-- 디자인 가이드 적용 예시. 행사·연사·가격·장소는 모두 가상이다. 순서: guide/patterns/industries/event-landing.md -->
+<body class="has-cta-bar">
+  <a class="skip-link" href="#main">본문 바로가기</a>
+
+  <header class="site-header" data-progress>
+    <div class="container site-header__inner">
+      <a class="site-header__logo" href="#main">결 세미나</a>
+      <div class="site-header__actions">
+        <span class="badge badge--neutral" style="align-self: center;">가상 예시 화면</span>
+        <button class="btn btn--ghost btn--sm" type="button" data-motion-toggle aria-pressed="false">효과 꺼짐</button>
+        <a class="btn btn--outline btn--md btn--hide-mobile" href="#apply">참가 신청</a>
+        <button class="site-header__menu-btn mmenu-open" type="button" data-dialog-open="mmenu" aria-label="전체 메뉴 열기">
+          <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <dialog class="mmenu" id="mmenu" aria-label="전체 메뉴" data-dismissable>
+    <div class="mmenu__head">
+      <button class="btn btn--ghost btn--md" type="button" data-mmenu-back hidden>‹ 뒤로</button>
+      <strong class="mmenu__title">메뉴</strong>
+      <button class="btn btn--ghost btn--md" type="button" data-dialog-close>닫기</button>
+    </div>
+    <nav aria-label="모바일 메뉴">
+      <ul class="mmenu__groups">
+        <li><button class="mmenu__group" type="button">행사</button><ul class="mmenu__sub"><li><a href="#program">시간표</a></li><li><a href="#speakers">연사</a></li></ul></li>
+        <li><button class="mmenu__group" type="button">참가</button><ul class="mmenu__sub"><li><a href="#tickets">참가권</a></li><li><a href="#visit">오시는 길</a></li><li><a href="#faq">자주 묻는 질문</a></li><li><a href="#apply">참가 신청</a></li></ul></li>
+      </ul>
+    </nav>
+  </dialog>
+
+  <nav class="tabbar" aria-label="아래 주 메뉴">
+    <a href="#program"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18v10H3zM12 14.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg>시간표</a>
+    <a href="#speakers" data-only="tabbar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 20c1-4 4-5 8-5s7 1 8 5"/></svg>연사</a>
+    <a href="#tickets"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16M4 12h16M4 19h10"/></svg>참가권</a>
+    <a href="#visit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"/></svg>위치</a>
+    <button type="button" data-only="combined" data-dialog-open="mmenu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>전체</button>
+    <a class="tabbar__cta" href="#apply"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>참가 신청</a>
+  </nav>
+
+  <main id="main" data-cards="lift">
+    <div class="container" role="group" aria-label="히어로 스타일 비교 (예시 전용)" style="display: flex; flex-wrap: wrap; gap: var(--space-2); align-items: center; padding-block: var(--space-3);">
+      <span class="text-subdued">히어로 스타일</span>
+      <button class="btn btn--sm btn--soft" type="button" data-hero="hero--type" aria-pressed="true">대형 타이포</button>
+      <button class="btn btn--sm btn--ghost" type="button" data-hero="hero--poster" aria-pressed="false">일정 포스터</button>
+      <button class="btn btn--sm btn--ghost" type="button" data-hero="hero--marquee" aria-pressed="false">흐르는 글자</button>
+      <label class="mmenu-picker"><span class="text-subdued">모바일 메뉴</span>
+        <select class="field__input" data-mmenu-select>
+          <option value="slide">슬라이드</option><option value="full">풀스크린</option><option value="dropdown">드롭다운</option><option value="accordion">아코디언</option><option value="drill">드릴 메뉴</option><option value="tabbar">하단 탭바</option><option value="combined" selected>복합형</option>
+        </select>
+      </label>
+    </div>
+
+    <section class="hero hero--type" id="top" aria-labelledby="h-hero">
+      <div class="hero__marquee" aria-hidden="true"><p><span>브랜딩 · UX · 공간 · 디자인 토큰 · </span><span>브랜딩 · UX · 공간 · 디자인 토큰 · </span><span>브랜딩 · UX · 공간 · 디자인 토큰 · </span><span>브랜딩 · UX · 공간 · 디자인 토큰 · </span></p></div>
+      <button class="btn btn--outline btn--md hero__pause" type="button" aria-pressed="false">흐름 멈춤</button>
+      <div class="container hero__inner">
+        <div class="hero__copy" data-enter>
+          <p class="section-heading__eyebrow" id="event-state">결 디자인 세미나 (가상) · 참가 신청 중</p>
+          <h1 class="hero__title" id="h-hero">혼자서도<br><span class="hero__mark">디자인하는 법</span></h1>
+          <p class="hero__desc">2027년 3월 20일(토) 13시, 결홀. 작은 팀에서 바로 써 볼 수 있는 발표 네 개.</p>
+          <div class="btn-group btn-group--stack-mobile">
+            <a class="btn btn--solid btn--xl" href="#tickets">참가 신청 <span class="btn__arrow" aria-hidden="true"></span></a>
+            <a class="btn btn--soft btn--xl" href="#program">시간표 보기</a>
+          </div>
+        </div>
+        <figure class="hero__media" hidden></figure>
+        <div class="hero__poster"><span>결 디자인 세미나</span><strong>3.20</strong><span>2027년 토요일 13:00~17:00<br>가상시 결홀 2층 · 결역 3번 출구</span></div>
+        <aside class="summary" aria-label="행사 한눈에 보기">
+          <dl class="summary__list">
+            <dt>날짜</dt><dd>3월 20일(토)</dd>
+            <dt>장소</dt><dd>결홀 2층</dd>
+            <dt>참가비</dt><dd>30,000원부터</dd>
+            <dt>마감</dt><dd>3월 12일(금)</dd>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <nav class="page-nav" aria-label="페이지 안 메뉴">
+      <ul class="container">
+        <li><a href="#program">시간표</a></li>
+        <li><a href="#speakers">연사</a></li>
+        <li><a href="#tickets">참가권</a></li>
+        <li><a href="#visit">오시는 길</a></li>
+        <li><a href="#faq">자주 묻는 질문</a></li>
+      </ul>
+    </nav>
+
+    <section class="section" id="program" aria-labelledby="h-program">
+      <div class="container container--narrow">
+        <div class="section-heading" data-reveal><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 7v5l3 2"/></svg></span><h2 class="section-heading__title" id="h-program">시간표</h2><p class="section-heading__desc">분야를 골라 볼 수 있습니다.</p></div>
+        <fieldset class="filters"><legend class="sr-only">분야</legend><label class="chip"><input type="radio" name="track" value="전체" checked>전체</label><label class="chip"><input type="radio" name="track" value="브랜딩">브랜딩</label><label class="chip"><input type="radio" name="track" value="UX">UX</label><label class="chip"><input type="radio" name="track" value="공간">공간</label></fieldset>
+        <ul class="session-list">
+          <li data-track="브랜딩"><strong>13:00</strong><div><h3 class="card__title">작은 팀의 브랜드 만들기</h3><p class="card__text">김다온 · 브랜드 디자이너</p></div><span class="track">브랜딩</span></li>
+          <li data-track="UX"><strong>14:00</strong><div><h3 class="card__title">버튼 하나를 고치기까지</h3><p class="card__text">이결 · 제품 디자이너</p></div><span class="track">UX</span></li>
+          <li data-track="공간"><strong>15:10</strong><div><h3 class="card__title">머무르고 싶은 매장</h3><p class="card__text">박새봄 · 공간 디자이너</p></div><span class="track">공간</span></li>
+          <li data-track="UX"><strong>16:10</strong><div><h3 class="card__title">디자인 토큰 시작하기</h3><p class="card__text">최누리 · UI 엔지니어</p></div><span class="track">UX</span></li>
+        </ul>
+      </div>
+    </section>
+    <section class="section section--subdued" id="speakers" aria-labelledby="h-speakers">
+      <div class="container">
+        <div class="section-heading" data-reveal><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 20c1-4 4-5 8-5s7 1 8 5"/></svg></span><h2 class="section-heading__title" id="h-speakers">연사</h2></div>
+        <ul class="speakers" data-reveal="stagger">
+          <li><img src="seminar-speaker1.svg" alt=""><h3 class="card__title">김다온 (가상)</h3><p class="card__text">브랜드 디자이너</p></li>
+          <li><img src="seminar-speaker2.svg" alt=""><h3 class="card__title">이결 (가상)</h3><p class="card__text">제품 디자이너</p></li>
+          <li><img src="seminar-speaker3.svg" alt=""><h3 class="card__title">박새봄 (가상)</h3><p class="card__text">공간 디자이너</p></li>
+          <li><img src="seminar-speaker4.svg" alt=""><h3 class="card__title">최누리 (가상)</h3><p class="card__text">UI 엔지니어</p></li>
+        </ul>
+      </div>
+    </section>
+    <section class="section" id="tickets" aria-labelledby="h-tickets">
+      <div class="container container--narrow">
+        <div class="section-heading" data-reveal><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18v3a2 2 0 0 0 0 4v3H3v-3a2 2 0 0 0 0-4zM15 7v10"/></svg></span><h2 class="section-heading__title" id="h-tickets">참가권</h2></div>
+        <div class="tickets">
+          <article><h3 class="card__title">일반</h3><p class="price">50,000원</p><ul class="checklist"><li>발표 4개</li><li>발표 자료</li></ul><a class="btn btn--solid btn--lg btn--block ticket-buy" href="#apply" data-ticket="일반">일반으로 신청 <span class="btn__arrow" aria-hidden="true"></span></a></article>
+          <article><h3 class="card__title">학생</h3><p class="price">30,000원</p><ul class="checklist"><li>발표 4개</li><li>발표 자료</li><li>현장에서 학생 확인</li></ul><a class="btn btn--outline btn--lg btn--block ticket-buy" href="#apply" data-ticket="학생">학생으로 신청</a></article>
+        </div>
+        <p class="source-note">부가세 포함. 3월 12일까지 전액 환불합니다. 가상 가격입니다.</p>
+      </div>
+    </section>
+    <section class="section section--subdued" id="visit" aria-labelledby="h-visit">
+      <div class="container">
+        <div class="split"><div><div class="section-heading" data-reveal><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6 7-11a7 7 0 1 0-14 0c0 5 7 11 7 11zM12 12a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/></svg></span><h2 class="section-heading__title" id="h-visit">오시는 길</h2></div><dl class="summary__list"><dt>날짜</dt><dd>2027년 3월 20일(토) 13:00~17:00</dd><dt>장소</dt><dd>가상시 결홀 2층</dd><dt>교통</dt><dd>결역 3번 출구에서 걸어서 5분</dd><dt>신청 마감</dt><dd>3월 12일(금)</dd></dl></div><img class="split__media" src="seminar-map.svg" alt="결홀 약도 (가상)"></div>
+      </div>
+    </section>
+    <section class="section" id="faq" aria-labelledby="h-faq">
+      <div class="container container--narrow">
+        <div class="section-heading" data-reveal><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM9.500 9.500a2.500 2.500 0 1 1 3.500 2.300c-.800.400-1 1-1 1.700M12 17v.5"/></svg></span><h2 class="section-heading__title" id="h-faq">자주 묻는 질문</h2></div>
+        <div class="accordion">
+          <details class="accordion__item" name="faq"><summary>누가 들으면 좋나요?</summary><div class="accordion__body">디자인을 시작한 지 오래되지 않았거나, 혼자 디자인을 맡은 분께 맞춰 준비했습니다.</div></details>
+          <details class="accordion__item" name="faq"><summary>취소할 수 있나요?</summary><div class="accordion__body">3월 12일까지 전액 환불합니다. 이후에는 다른 분께 양도할 수 있습니다.</div></details>
+          <details class="accordion__item" name="faq"><summary>자막이나 휠체어 좌석이 있나요?</summary><div class="accordion__body">실시간 자막을 제공합니다. 휠체어 좌석은 신청서에 적어 주세요 (가상 안내).</div></details>
+          <details class="accordion__item" name="faq"><summary>발표 자료를 받을 수 있나요?</summary><div class="accordion__body">행사 후 동의한 연사의 자료를 메일로 보냅니다.</div></details>
+        </div>
+      </div>
+    </section>
+    <section class="section section--subdued" id="apply" aria-labelledby="h-apply">
+      <div class="container contact">
+        <div class="section-heading" style="margin-bottom: 0;">
+          <span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4zM4 7l8 6 8-6"/></svg></span><p class="section-heading__eyebrow">3월 12일(금) 마감</p>
+          <h2 class="section-heading__title" id="h-apply">참가 신청</h2>
+          <p class="section-heading__desc">신청하시면 문자로 결제 방법을 안내합니다.</p>
+          <p>전화 상담 <a href="tel:000-0000-0000">000-0000-0000</a> (평일 10:00~18:00, 가상 번호)</p>
+        </div>
+        <form class="contact__form" id="apply-form" method="post" action="" data-validate>
+          <div class="field">
+            <label class="field__label" for="a-name">이름</label>
+            <input class="field__input field__input--xl" id="a-name" name="name" autocomplete="name" required data-error="이름을 입력해 주세요.">
+            <p class="field__error" id="a-name-err" hidden></p>
+          </div>
+          <div class="field">
+            <label class="field__label" for="a-phone">연락처</label>
+            <input class="field__input field__input--xl" id="a-phone" name="phone" type="tel" autocomplete="tel" inputmode="numeric" required pattern="[0-9\- ]{9,13}" data-error="숫자로 입력해 주세요. 예: 010-1234-5678">
+            <p class="field__error" id="a-phone-err" hidden></p>
+          </div>
+          <div class="field">
+            <label class="field__label" for="a-work">참가권과 요청 사항 <span class="text-subdued">(선택)</span></label>
+            <textarea class="field__input" id="a-work" name="work"></textarea>
+          </div>
+          <div class="field">
+            <label class="check"><input type="checkbox" id="a-agree" name="agree" required data-error="동의해야 신청할 수 있습니다."> 개인정보 수집·이용에 동의합니다 (필수)</label>
+            <p class="field__error" id="a-agree-err" hidden></p>
+            <p class="field__help">수집 항목: 이름, 연락처, 참가권 · 목적: 참가 안내 · 보관: 행사 후 1개월. 동의하지 않을 수 있으며, 그 경우 신청이 어렵습니다.</p>
+          </div>
+          <button class="btn btn--solid btn--xl btn--block" type="submit">참가 신청하기</button>
+          <div class="alert alert--info" id="apply-note" role="status" hidden>예시 화면이라 입력한 내용은 전송되지 않았습니다.</div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__top">
+        <div class="site-footer__brand">
+          <a class="site-header__logo" href="#main">결 세미나</a>
+          <p>디자인 가이드 적용을 보여 주는 <strong>가상 행사</strong>입니다. 연사, 가격, 장소, 연락처는 모두 지어낸 것입니다.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <aside class="cta-bar" aria-label="예약 바로가기" data-show-after="#top">
+    <div class="container cta-bar__inner">
+      <p class="cta-bar__text">3월 20일 · 신청 마감 3월 12일</p>
+      <a class="btn btn--solid" href="#apply">참가 신청</a>
+    </div>
+  </aside>
+
+  <script>
+    // 예시 화면: 분야 골라 보기, 참가권 → 신청서, 흐름 멈춤, 마감 뒤 잠금.
+    (() => {
+      document.querySelectorAll('input[name="track"]').forEach((r) => r.addEventListener('change', () => {
+        document.querySelectorAll('.session-list > li').forEach((li) => { li.hidden = r.value !== '전체' && li.dataset.track !== r.value; });
+      }));
+      document.querySelectorAll('.ticket-buy').forEach((a) => a.addEventListener('click', () => { document.getElementById('a-work').value = a.dataset.ticket + ' 참가권'; }));
+      const pause = document.querySelector('.hero__pause');
+      pause.addEventListener('click', () => {
+        const on = document.getElementById('top').classList.toggle('is-paused');
+        pause.setAttribute('aria-pressed', on);
+        pause.textContent = on ? '흐름 다시 시작' : '흐름 멈춤';
+      });
+      if (new Date() > new Date('2027-03-12T23:59:59+09:00')) {
+        document.getElementById('event-state').textContent = '결 디자인 세미나 (가상) · 신청 마감';
+        const b = document.querySelector('#apply-form button[type="submit"]');
+        b.disabled = true;
+        b.textContent = '신청이 마감되었습니다';
+      }
+    })();
+
+    // 예시 화면: 히어로 3가지 비교. 주소 뒤에 ?hero=poster 또는 ?hero=marquee 로도 연다.
+    (() => {
+      const hero = document.getElementById('top');
+      const buttons = [...document.querySelectorAll('[data-hero]')];
+      const show = (name) => {
+        hero.className = ('hero ' + name).trim();
+        buttons.forEach((b) => {
+          const on = b.dataset.hero === name;
+          b.setAttribute('aria-pressed', String(on));
+          b.classList.toggle('btn--soft', on);
+          b.classList.toggle('btn--ghost', !on);
+        });
+      };
+      buttons.forEach((b) => b.addEventListener('click', () => show(b.dataset.hero)));
+      const asked = 'hero--' + new URLSearchParams(location.search).get('hero');
+      if (buttons.some((b) => b.dataset.hero === asked)) show(asked);
+    })();
+
+    // 예시 화면: 검사를 통과해도 전송하지 않는다.
+    document.addEventListener('DOMContentLoaded', () => {
+      document.getElementById('apply-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        document.getElementById('apply-note').hidden = false;
+      });
+    });
+  </script>
+</body>
+</html>

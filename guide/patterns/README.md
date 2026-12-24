@@ -68,7 +68,7 @@
 | 의료 · 뷰티 · 웰니스 | `industries\medical-beauty-homepage.md`, `medical-beauty-landing.md` | **v1.0** (의원·뷰티 메인 관찰. 웰니스·예약 화면 미관찰) |
 | 교육 · 강의 · 코칭 | `industries\education-homepage.md`, `education-landing.md` | **v1.0** (성인 교육, 랜딩은 직무·취업 과정 중심) |
 | 로컬매장 · 인테리어 · F&B | `industries\local-fnb-homepage.md`, `local-fnb-landing.md` | **v1.0** (메인 관찰. 작은 가게·예약 흐름 미관찰) |
-| 이벤트 · 세미나 · 전시 | | 아직 없음 |
+| 이벤트 · 세미나 · 전시 | `industries\event-homepage.md`, `event-landing.md` | **v1.0** (메인 관찰. 접수·결제 미관찰) |
 
 새 업종을 분석할 때
 1. 3~5곳을 고르고 `tools\section-scan.js`로 분석 (`docs\method.md` "업종별 섹션 분석")
@@ -85,6 +85,7 @@
 | 커머스 | 보고 고름 | 제품 고르기 → 크기 다른 특징 칸 → 장면 모음 | `picker`, `bento`, `gallery` |
 | 의료·뷰티 | 고민을 확인하고 예약 | 고민 탭 → 비용 표 → 의료진 → 절차 → 시간·위치 | `tabs`, `people`, `timeline` |
 | 로컬·F&B | 메뉴 보고 방문·주문 | 메뉴판+주문 요약 → 공간 → 시간·위치 | `menu-board`, `order` |
+| 이벤트·세미나 | 일정 확인 후 신청 | 분야별 시간표 → 연사 → 참가권 → 길 | `session-list`, `tickets` |
 
 ## 업종과 상관없이 쓸 수 있는 원칙 (교육 분석에서 발견)
 `sections\` 문서의 근거가 된 관찰입니다.

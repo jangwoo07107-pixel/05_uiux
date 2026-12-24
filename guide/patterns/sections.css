@@ -127,8 +127,8 @@ html:has(.page-nav) { scroll-padding-top: calc(var(--header-height) + var(--cont
 .hero--full .hero__media img { width: 100%; height: 100%; aspect-ratio: auto; border-radius: 0; }
 .hero__media img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: var(--radius-2xl); background: var(--bg-muted); }
 @media (min-width: 1024px) {
-  .hero:not(.hero--center, .hero--full, .hero--bento, .hero--paths, .hero--expand, .hero--shelf, .hero--countdown, .hero--slide, .hero--booking, .hero--mosaic, .hero--person, .hero--motion, .hero--masonry, .hero--store) .hero__inner:has(.hero__media:not([hidden])) { row-gap: var(--space-4); }
-  .hero:not(.hero--center, .hero--full, .hero--bento, .hero--paths, .hero--expand, .hero--shelf, .hero--countdown, .hero--slide, .hero--booking, .hero--mosaic, .hero--person, .hero--motion, .hero--masonry, .hero--store) .hero__inner:has(.hero__media:not([hidden])) .hero__copy { grid-row: span 2; }
+  .hero:not(.hero--center, .hero--full, .hero--bento, .hero--paths, .hero--expand, .hero--shelf, .hero--countdown, .hero--slide, .hero--booking, .hero--mosaic, .hero--person, .hero--motion, .hero--masonry, .hero--store, .hero--type, .hero--poster, .hero--marquee) .hero__inner:has(.hero__media:not([hidden])) { row-gap: var(--space-4); }
+  .hero:not(.hero--center, .hero--full, .hero--bento, .hero--paths, .hero--expand, .hero--shelf, .hero--countdown, .hero--slide, .hero--booking, .hero--mosaic, .hero--person, .hero--motion, .hero--masonry, .hero--store, .hero--type, .hero--poster, .hero--marquee) .hero__inner:has(.hero__media:not([hidden])) .hero__copy { grid-row: span 2; }
 }
 
 /* ---------- 히어로 스타일 추가 3가지 (B2B·SaaS) ----------
@@ -318,3 +318,54 @@ html.motion-on .hero--motion .hero__pause { display: inline-flex; position: abso
 .qty { display: inline-flex; align-items: center; gap: var(--space-1); }
 .qty button { width: var(--control-lg); height: var(--control-lg); border: var(--border-width) solid var(--border-strong); border-radius: var(--radius-lg); background: var(--bg-base); color: var(--text-solid); font-size: var(--font-size-lg); cursor: pointer; }
 .qty output { min-width: 2em; text-align: center; font-weight: var(--font-weight-semibold); }
+
+/* ---------- 히어로 3가지 더 (이벤트·세미나) ---------- */
+.hero__poster, .hero__marquee { display: none; margin: 0; }
+.hero--type .hero__media, .hero--poster .hero__media, .hero--marquee .hero__media { display: none; }
+.hero__mark { background: var(--accent-100); color: var(--color-ink-900); padding: 0 .12em; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+
+/* 16) 대형 타이포 */
+.hero--type { padding-top: var(--space-10); }
+.hero--type .hero__inner { grid-template-columns: minmax(0, 1fr); gap: var(--space-10); }
+.hero--type .hero__title { font-size: clamp(2.5rem, 9vw, 7rem); line-height: 1.1; }
+.hero--type .hero__copy { max-width: none; }
+
+/* 17) 일정·장소 포스터: 날짜는 글자로 */
+.hero--poster { padding-top: var(--space-8); }
+.hero--poster .summary { display: none; }
+.hero--poster .hero__poster { display: grid; gap: var(--space-6); align-content: space-between; min-height: 420px; padding: var(--space-8); border-radius: var(--radius-2xl); background: var(--accent-100); color: var(--color-ink-900); }
+.hero__poster strong { font-size: clamp(4rem, 12vw, 8rem); line-height: 1; }
+.hero__poster span { font-size: var(--font-size-lg); font-weight: var(--font-weight-semibold); }
+
+/* 18) 마퀴: 흐르는 글자는 장식. 멈춤 버튼 필수 */
+.hero--marquee { padding-top: 0; }
+.hero--marquee .hero__inner { grid-template-columns: minmax(0, 1fr); justify-items: center; }
+.hero--marquee .hero__copy { align-items: center; text-align: center; max-width: 800px; }
+.hero--marquee .summary { display: none; }
+.hero--marquee .hero__marquee { display: block; overflow: hidden; margin-bottom: var(--space-12); padding: var(--space-4) 0; background: var(--accent-100); color: var(--color-ink-900); }
+.hero__marquee p { display: flex; width: max-content; margin: 0; font-size: clamp(2rem, 6vw, 4.5rem); font-weight: var(--font-weight-bold); white-space: nowrap; }
+.hero__marquee span { padding-right: .5em; }
+html.motion-on .hero__marquee p { animation: marquee 24s linear infinite; }
+html.motion-on .hero--marquee.is-paused .hero__marquee p { animation-play-state: paused; }
+@keyframes marquee { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { .hero__marquee p { animation: none !important; } }
+.hero--marquee .hero__pause { display: none; }
+html.motion-on .hero--marquee .hero__pause { display: inline-flex; margin: 0 auto var(--space-6); }
+
+/* ---------- 시간표, 연사, 참가권 ---------- */
+.session-list { margin: var(--space-6) 0 0; padding: 0; list-style: none; }
+.session-list > li { display: grid; gap: var(--space-2) var(--space-6); padding: var(--space-5, 20px) 0; border-bottom: var(--border-width) solid var(--border-subtle); }
+@media (min-width: 768px) { .session-list > li { grid-template-columns: 140px minmax(0, 1fr) auto; align-items: center; } }
+.session-list > li[hidden] { display: none; }
+.session-list h3, .session-list p { margin: 0; }
+.track { justify-self: start; padding: var(--space-1) var(--space-3); border: var(--border-width) solid var(--border-strong); border-radius: 999px; font-size: var(--font-size-sm); }
+.filters { display: flex; flex-wrap: wrap; gap: var(--space-2); margin: 0; padding: 0; border: 0; }
+.speakers { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-6); margin: 0; padding: 0; list-style: none; }
+@media (min-width: 1024px) { .speakers { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.speakers img { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: var(--radius-xl); margin-bottom: var(--space-3); }
+.tickets { display: grid; gap: var(--space-4); }
+@media (min-width: 768px) { .tickets { grid-template-columns: 1fr 1fr; } }
+.tickets > article { display: grid; gap: var(--space-3); align-content: start; padding: var(--space-8); border: var(--border-width-strong) dashed var(--border-strong); border-radius: var(--radius-2xl); background: var(--bg-base); }
+
+/* 넓은 화면에서 대형 타이포의 요약은 가로 한 줄 */
+@media (min-width: 1024px) { .hero--type .summary__list { grid-auto-flow: column; grid-template-columns: none; grid-template-rows: auto auto; justify-content: space-between; gap: var(--space-1) var(--space-6); } }

@@ -1,0 +1,375 @@
+{
+  "390": {
+    "title": "FECONF 2026",
+    "pageHeight": 4894,
+    "header": {
+      "height": 76,
+      "position": "fixed",
+      "buttons": [
+        {
+          "text": "See you next year!",
+          "bg": "#151515"
+        }
+      ],
+      "visibleLinks": [
+        "FECONF",
+        "SCHEDULE",
+        "EVENTS",
+        "SPONSORS",
+        "See you next year!"
+      ]
+    },
+    "menu": [],
+    "sections": [
+      {
+        "order": 1,
+        "top": 0,
+        "height": 3376,
+        "bg": "#ffffff",
+        "title": "FORWARD",
+        "titleSize": "72px",
+        "titleFont": "Archivo",
+        "buttons": [],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 2,
+        "top": 3376,
+        "height": 2870,
+        "bg": "#fafafd",
+        "title": "",
+        "titleSize": "",
+        "titleFont": "",
+        "buttons": [],
+        "images": 2,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 3,
+        "top": 6246,
+        "height": 1404,
+        "bg": "#ffffff",
+        "title": "SCHEDULE",
+        "titleSize": "48px",
+        "titleFont": "Special Gothic",
+        "buttons": [
+          "FullSchedule.png"
+        ],
+        "images": 1,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 4,
+        "top": 7650,
+        "height": 679,
+        "bg": "#fafafd",
+        "title": "EXPERIENCE",
+        "titleSize": "48px",
+        "titleFont": "Special Gothic",
+        "buttons": [],
+        "images": 5,
+        "cards": 5,
+        "inputs": 0
+      },
+      {
+        "order": 5,
+        "top": 8667,
+        "height": 901,
+        "bg": "#ffffff",
+        "title": "SPONSORS",
+        "titleSize": "42px",
+        "titleFont": "Special Gothic",
+        "buttons": [],
+        "images": 1,
+        "cards": 4,
+        "inputs": 0
+      },
+      {
+        "order": 6,
+        "top": 9567,
+        "height": 677,
+        "bg": "#fafafd",
+        "title": "FORWARD",
+        "titleSize": "48px",
+        "titleFont": "Special Gothic",
+        "buttons": [
+          "COPY",
+          "View on npm"
+        ],
+        "images": 6,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 7,
+        "top": 10581,
+        "height": 1448,
+        "bg": "#ffffff",
+        "title": "CODE OF CONDUCTS",
+        "titleSize": "48px",
+        "titleFont": "Special Gothic",
+        "buttons": [],
+        "images": 0,
+        "cards": 4,
+        "inputs": 0
+      },
+      {
+        "order": 8,
+        "top": 11692,
+        "height": 1143,
+        "bg": "#fafafd",
+        "title": "SHARE & CONTACT",
+        "titleSize": "48px",
+        "titleFont": "Special Gothic",
+        "buttons": [
+          "Copy link",
+          "Copy mail"
+        ],
+        "images": 2,
+        "cards": 3,
+        "inputs": 0
+      }
+    ],
+    "footer": {
+      "height": 300,
+      "bg": "#ffffff",
+      "has": {
+        "사업자등록번호": false,
+        "대표자": false,
+        "주소": false,
+        "전화": false,
+        "개인정보처리방침": false,
+        "이용약관": false,
+        "통신판매업": false,
+        "원격평생교육원": false
+      },
+      "links": []
+    },
+    "colors": {
+      "text": [
+        "#10183d ×32",
+        "#ffffff ×13",
+        "#10183d(0.42) ×8",
+        "#10183d(0.58) ×6",
+        "#151515 ×6",
+        "#10183d(0.56) ×4",
+        "#10183d(0.38) ×2",
+        "#10183d(0.46) ×1"
+      ],
+      "bg": [
+        "#ffffff ×12",
+        "#fafafd ×8",
+        "#0b0e1e ×5",
+        "#151515 ×1",
+        "#f1f1f4 ×1",
+        "#10183d(0.05) ×1"
+      ],
+      "button": [
+        "#151515 ×1"
+      ]
+    },
+    "fonts": {
+      "all": [
+        "Pretendard Variable ×86",
+        "Special Gothic ×20",
+        "JetBrains Mono ×10",
+        "Archivo ×4"
+      ],
+      "heading": "Pretendard Variable",
+      "bodySize": [
+        "18px ×38",
+        "13px ×30",
+        "48px ×10",
+        "14px ×8"
+      ]
+    }
+  },
+  "1440": {
+    "title": "FECONF 2026",
+    "pageHeight": 5219,
+    "header": {
+      "height": 84,
+      "position": "fixed",
+      "buttons": [],
+      "visibleLinks": [
+        "FECONF",
+        "SCHEDULE",
+        "EVENTS",
+        "SPONSORS",
+        "SEE YOU NEXT YEAR!"
+      ]
+    },
+    "menu": [],
+    "sections": [
+      {
+        "order": 1,
+        "top": 0,
+        "height": 3600,
+        "bg": "#ffffff",
+        "title": "FORWARD",
+        "titleSize": "149px",
+        "titleFont": "Archivo",
+        "buttons": [],
+        "images": 1,
+        "cards": 6,
+        "inputs": 0
+      },
+      {
+        "order": 2,
+        "top": 3600,
+        "height": 3060,
+        "bg": "#fafafd",
+        "title": "",
+        "titleSize": "",
+        "titleFont": "",
+        "buttons": [],
+        "images": 2,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 3,
+        "top": 6660,
+        "height": 1659,
+        "bg": "#ffffff",
+        "title": "SCHEDULE",
+        "titleSize": "80px",
+        "titleFont": "Special Gothic",
+        "buttons": [
+          "FullSchedule.png"
+        ],
+        "images": 1,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 4,
+        "top": 8319,
+        "height": 868,
+        "bg": "#fafafd",
+        "title": "EXPERIENCE",
+        "titleSize": "80px",
+        "titleFont": "Special Gothic",
+        "buttons": [],
+        "images": 5,
+        "cards": 5,
+        "inputs": 0
+      },
+      {
+        "order": 5,
+        "top": 9548,
+        "height": 830,
+        "bg": "#ffffff",
+        "title": "SPONSORS",
+        "titleSize": "80px",
+        "titleFont": "Special Gothic",
+        "buttons": [],
+        "images": 0,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 6,
+        "top": 10377,
+        "height": 734,
+        "bg": "#fafafd",
+        "title": "FORWARD EVER FOREVER BUDDY",
+        "titleSize": "80px",
+        "titleFont": "Special Gothic",
+        "buttons": [
+          "COPY",
+          "View on npm"
+        ],
+        "images": 8,
+        "cards": 7,
+        "inputs": 0
+      },
+      {
+        "order": 7,
+        "top": 11472,
+        "height": 1195,
+        "bg": "#ffffff",
+        "title": "CODE OF CONDUCTS",
+        "titleSize": "80px",
+        "titleFont": "Special Gothic",
+        "buttons": [],
+        "images": 0,
+        "cards": 4,
+        "inputs": 0
+      },
+      {
+        "order": 8,
+        "top": 12306,
+        "height": 913,
+        "bg": "#fafafd",
+        "title": "SHARE & CONTACT",
+        "titleSize": "80px",
+        "titleFont": "Special Gothic",
+        "buttons": [
+          "Copy link",
+          "Copy mail"
+        ],
+        "images": 2,
+        "cards": 3,
+        "inputs": 0
+      }
+    ],
+    "footer": {
+      "height": 377,
+      "bg": "#ffffff",
+      "has": {
+        "사업자등록번호": false,
+        "대표자": false,
+        "주소": false,
+        "전화": false,
+        "개인정보처리방침": false,
+        "이용약관": false,
+        "통신판매업": false,
+        "원격평생교육원": false
+      },
+      "links": []
+    },
+    "colors": {
+      "text": [
+        "#10183d ×29",
+        "#ffffff ×14",
+        "#10183d(0.42) ×8",
+        "#10183d(0.58) ×6",
+        "#151515 ×6",
+        "#10183d(0.56) ×4",
+        "#10183d(0.62) ×4",
+        "#10183d(0.36) ×4"
+      ],
+      "bg": [
+        "#ffffff ×12",
+        "#fafafd ×8",
+        "#0b0e1e ×5",
+        "#f1f1f4 ×1",
+        "#10183d(0.05) ×1"
+      ],
+      "button": []
+    },
+    "fonts": {
+      "all": [
+        "Pretendard Variable ×85",
+        "Special Gothic ×22",
+        "JetBrains Mono ×10",
+        "Archivo ×4"
+      ],
+      "heading": "Pretendard Variable",
+      "bodySize": [
+        "18px ×35",
+        "13px ×17",
+        "24px ×14",
+        "15px ×11"
+      ]
+    }
+  },
+  "name": "04_feconf",
+  "url": "https://2026.feconf.kr/",
+  "scannedAt": "2026-12-24T12:24:02.644Z"
+}

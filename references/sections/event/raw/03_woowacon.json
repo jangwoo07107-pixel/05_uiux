@@ -1,0 +1,316 @@
+{
+  "390": {
+    "title": "WOOWACON 2026 | 우아콘 2026",
+    "pageHeight": 5029,
+    "header": {
+      "height": 77,
+      "position": "fixed",
+      "buttons": [],
+      "visibleLinks": []
+    },
+    "menu": [
+      {
+        "label": "세션",
+        "sub": [
+          "세션"
+        ]
+      },
+      {
+        "label": "자주 하는 질문",
+        "sub": [
+          "자주 하는 질문"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "order": 1,
+        "top": 982,
+        "height": 1334,
+        "bg": "#ffffff",
+        "title": "오프닝 키노트",
+        "titleSize": "24px",
+        "titleFont": "Pretendard Variable",
+        "buttons": [
+          "키노트 오프닝 키노트 김범석 CEO ",
+          "트랙 G 멘토링 집중형 멘토링 소수의",
+          "트랙 D AI/ML 문화/교육 \"AI",
+          "트랙 E AI/ML 문화/교육 만들긴"
+        ],
+        "images": 143,
+        "cards": 36,
+        "inputs": 0
+      },
+      {
+        "order": 2,
+        "top": 2316,
+        "height": 820,
+        "bg": "#e6eef8",
+        "title": "오시는 길",
+        "titleSize": "28px",
+        "titleFont": "Pretendard Variable",
+        "buttons": [
+          "길 찾기 (새 창에서 열림)"
+        ],
+        "images": 5,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 3,
+        "top": 3136,
+        "height": 1208,
+        "bg": "#ffffff",
+        "title": "참가 신청",
+        "titleSize": "28px",
+        "titleFont": "Pretendard Variable",
+        "buttons": [],
+        "images": 18,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 4,
+        "top": 4344,
+        "height": 318,
+        "bg": "#ffffff",
+        "title": "WOOWACON 2026 공유하기",
+        "titleSize": "24px",
+        "titleFont": "Pretendard Variable",
+        "buttons": [
+          "카카오톡으로 공유",
+          "페이스북으로 공유 (새 창에서 열림)",
+          "X(트위터)로 공유 (새 창에서 열림",
+          "링크드인으로 공유 (새 창에서 열림)"
+        ],
+        "images": 5,
+        "cards": 0,
+        "inputs": 0
+      }
+    ],
+    "footer": {
+      "height": 368,
+      "bg": "#ffffff",
+      "has": {
+        "사업자등록번호": true,
+        "대표자": true,
+        "주소": true,
+        "전화": false,
+        "개인정보처리방침": true,
+        "이용약관": false,
+        "통신판매업": false,
+        "원격평생교육원": false
+      },
+      "links": [
+        "개인정보 처리방침",
+        "행동 지침",
+        "지난 우아콘 보기",
+        "우아한기술블로그 (새 창에서 열림)",
+        "우아한인재영입 (새 창에서 열림)"
+      ]
+    },
+    "colors": {
+      "text": [
+        "#000000 ×252",
+        "#ffffff ×78",
+        "#0059b2 ×42",
+        "#009999 ×40",
+        "#43a011 ×24",
+        "#7d8288 ×18",
+        "#eeeeee ×18",
+        "#767676 ×13"
+      ],
+      "bg": [
+        "#ffffff(0.4) ×140",
+        "#0cefd3 ×44",
+        "#f2f9ff ×42",
+        "#f2fffe ×40",
+        "#009999 ×25",
+        "#fbfff2 ×24",
+        "#1d8eff ×24",
+        "#0059b2 ×24"
+      ],
+      "button": [
+        "#0cefd3 ×25",
+        "#1d8eff ×24",
+        "#c7fd18 ×12",
+        "#e6eef8 ×12",
+        "#444444 ×5",
+        "#000000 ×3",
+        "#a8a8a8 ×1"
+      ]
+    },
+    "fonts": {
+      "all": [
+        "Pretendard Variable ×486"
+      ],
+      "heading": "Pretendard Variable",
+      "bodySize": [
+        "12px ×200",
+        "13px ×159",
+        "20px ×75",
+        "16px ×26"
+      ]
+    }
+  },
+  "1440": {
+    "title": "WOOWACON 2026 | 우아콘 2026",
+    "pageHeight": 4978,
+    "header": {
+      "height": 60,
+      "position": "fixed",
+      "buttons": [],
+      "visibleLinks": [
+        "세션",
+        "자주 하는 질문"
+      ]
+    },
+    "menu": [
+      {
+        "label": "세션",
+        "sub": [
+          "세션"
+        ]
+      },
+      {
+        "label": "자주 하는 질문",
+        "sub": [
+          "자주 하는 질문"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "order": 1,
+        "top": 968,
+        "height": 1414,
+        "bg": "#ffffff",
+        "title": "오프닝 키노트",
+        "titleSize": "24px",
+        "titleFont": "Pretendard Variable",
+        "buttons": [
+          "키노트 오프닝 키노트 김범석 CEO ",
+          "트랙 G 멘토링 집중형 멘토링 소수의",
+          "트랙 D AI/ML 문화/교육 \"AI",
+          "트랙 E AI/ML 문화/교육 만들긴"
+        ],
+        "images": 143,
+        "cards": 36,
+        "inputs": 0
+      },
+      {
+        "order": 2,
+        "top": 2382,
+        "height": 1124,
+        "bg": "#e6eef8",
+        "title": "오시는 길",
+        "titleSize": "48px",
+        "titleFont": "Pretendard Variable",
+        "buttons": [
+          "길 찾기 (새 창에서 열림)"
+        ],
+        "images": 5,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 3,
+        "top": 3506,
+        "height": 959,
+        "bg": "#ffffff",
+        "title": "참가 신청",
+        "titleSize": "48px",
+        "titleFont": "Pretendard Variable",
+        "buttons": [],
+        "images": 18,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 4,
+        "top": 4464,
+        "height": 372,
+        "bg": "#ffffff",
+        "title": "WOOWACON 2026 공유하기",
+        "titleSize": "40px",
+        "titleFont": "Pretendard Variable",
+        "buttons": [
+          "카카오톡으로 공유",
+          "페이스북으로 공유 (새 창에서 열림)",
+          "X(트위터)로 공유 (새 창에서 열림",
+          "링크드인으로 공유 (새 창에서 열림)"
+        ],
+        "images": 5,
+        "cards": 0,
+        "inputs": 0
+      }
+    ],
+    "footer": {
+      "height": 142,
+      "bg": "#ffffff",
+      "has": {
+        "사업자등록번호": true,
+        "대표자": true,
+        "주소": true,
+        "전화": false,
+        "개인정보처리방침": true,
+        "이용약관": false,
+        "통신판매업": false,
+        "원격평생교육원": false
+      },
+      "links": [
+        "개인정보 처리방침",
+        "행동 지침",
+        "지난 우아콘 보기",
+        "우아한기술블로그 (새 창에서 열림)",
+        "우아한인재영입 (새 창에서 열림)"
+      ]
+    },
+    "colors": {
+      "text": [
+        "#000000 ×394",
+        "#ffffff ×78",
+        "#0059b2 ×42",
+        "#009999 ×40",
+        "#43a011 ×24",
+        "#7d8288 ×18",
+        "#eeeeee ×18",
+        "#767676 ×13"
+      ],
+      "bg": [
+        "#ffffff(0.4) ×140",
+        "#0cefd3 ×44",
+        "#f2f9ff ×42",
+        "#f2fffe ×40",
+        "#009999 ×25",
+        "#fbfff2 ×24",
+        "#1d8eff ×24",
+        "#0059b2 ×24"
+      ],
+      "button": [
+        "#0cefd3 ×25",
+        "#1d8eff ×24",
+        "#c7fd18 ×12",
+        "#e6eef8 ×12",
+        "#444444 ×5",
+        "#000000 ×3",
+        "#a8a8a8 ×1"
+      ]
+    },
+    "fonts": {
+      "all": [
+        "Pretendard Variable ×628"
+      ],
+      "heading": "Pretendard Variable",
+      "bodySize": [
+        "13px ×286",
+        "12px ×199",
+        "20px ×75",
+        "18px ×40"
+      ]
+    }
+  },
+  "name": "03_woowacon",
+  "url": "https://woowacon.com/",
+  "scannedAt": "2026-12-24T12:23:52.671Z"
+}

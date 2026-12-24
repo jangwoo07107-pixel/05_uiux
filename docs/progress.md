@@ -72,6 +72,13 @@
 
 ## 변경 기록
 
+### 2026-12-24 (이벤트 · 세미나 업종 v1.0, 6개 업종 완료)
+
+- 관찰 5곳: 서울리빙디자인페어, 서울디자인페스티벌, 우아콘, FEConf, 서울국제도서전
+- `event-homepage.md`·`-landing.md`, 가상 세미나 `showcase\seminar-landing.html`, `ink` 색 세트
+- 히어로 `hero--type`·`--poster`·`--marquee`, 부품 `session-list`·`tickets`·`speakers`
+- 남은 것: 접수·결제 흐름, 실제 휴대폰·Safari 확인
+
 ### 2026-12-24 (로컬매장 · F&B 업종 v1.0)
 
 - 관찰 5곳: 성심당, 프릳츠, 선비꼬마김밥, 아파트멘터리, 집닥
