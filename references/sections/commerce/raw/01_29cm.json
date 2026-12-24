@@ -1,0 +1,1149 @@
+{
+  "390": {
+    "title": "모든 취향 곁에, 29CM",
+    "pageHeight": 12569,
+    "header": {
+      "height": 24,
+      "position": "static",
+      "buttons": [],
+      "visibleLinks": [
+        "장바구니"
+      ]
+    },
+    "menu": [
+      {
+        "label": "마이페이지",
+        "sub": [
+          "마이페이지"
+        ]
+      },
+      {
+        "label": "좋아요",
+        "sub": [
+          "좋아요"
+        ]
+      },
+      {
+        "label": "장바구니",
+        "sub": [
+          "장바구니"
+        ]
+      },
+      {
+        "label": "로그인/회원가입",
+        "sub": []
+      }
+    ],
+    "sections": [
+      {
+        "order": 1,
+        "top": 466,
+        "height": 643,
+        "bg": "#ffffff",
+        "title": "포근함을 더하는 순간",
+        "titleSize": "22px",
+        "titleFont": "29CM Editorial",
+        "buttons": [
+          "포근함을 더하는 순간 비터셀즈와 따뜻",
+          "클리어런스 비터셀즈 Essential",
+          "클리어런스 비터셀즈 Posy Fur ",
+          "클리어런스 비터셀즈 Reversibl"
+        ],
+        "images": 7,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 2,
+        "top": 1109,
+        "height": 643,
+        "bg": "#ffffff",
+        "title": "티파니 영과 마른파이브",
+        "titleSize": "22px",
+        "titleFont": "29CM Editorial",
+        "buttons": [
+          "티파니 영과 마른파이브 부드러운 겨울",
+          "클리어런스 마른파이브 [SET] 에어",
+          "클리어런스 마른파이브 [티파니 영 P"
+        ],
+        "images": 7,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 3,
+        "top": 1752,
+        "height": 643,
+        "bg": "#ffffff",
+        "title": "겨울 단독 브랜드 모음",
+        "titleSize": "22px",
+        "titleFont": "29CM Editorial",
+        "buttons": [
+          "겨울 단독 브랜드 모음 3개 브랜드를",
+          "클리어런스 기준 Arc Puffer ",
+          "클리어런스 기준 [2nd] SOFT "
+        ],
+        "images": 7,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 4,
+        "top": 2394,
+        "height": 643,
+        "bg": "#ffffff",
+        "title": "디스이즈네버댓의 한겨울",
+        "titleSize": "22px",
+        "titleFont": "29CM Editorial",
+        "buttons": [
+          "디스이즈네버댓의 한겨울 다운부터 플리",
+          "디스이즈네버댓 T-Logo Hoodi",
+          "디스이즈네버댓 PERTEX Vik H"
+        ],
+        "images": 7,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 5,
+        "top": 3037,
+        "height": 643,
+        "bg": "#ffffff",
+        "title": "한 해를 마무리하는 옷",
+        "titleSize": "22px",
+        "titleFont": "29CM Editorial",
+        "buttons": [
+          "한 해를 마무리하는 옷 비헤비어 시즌",
+          "클리어런스 비헤비어 DYED M-S ",
+          "클리어런스 비헤비어 BOILED WO",
+          "클리어런스 비헤비어 DYED MOLE"
+        ],
+        "images": 7,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 6,
+        "top": 3680,
+        "height": 643,
+        "bg": "#ffffff",
+        "title": "속부터 채우는 겨울",
+        "titleSize": "22px",
+        "titleFont": "29CM Editorial",
+        "buttons": [
+          "속부터 채우는 겨울 피부와 몸을 안에",
+          "연말선물상점 프로티원 [2통/단백질 ",
+          "연말선물상점 워커비 [보이스케어 키트",
+          "연말선물상점 소이프롬 식물성 고단백 "
+        ],
+        "images": 7,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 7,
+        "top": 4323,
+        "height": 643,
+        "bg": "#ffffff",
+        "title": "기다려온 신상과 재입고 소식",
+        "titleSize": "22px",
+        "titleFont": "29CM Editorial",
+        "buttons": [
+          "기다려온 신상과 재입고 소식 퐁드타블",
+          "연말선물상점 퐁드타블레 Sunday ",
+          "연말선물상점 퐁드타블레 Bloom h",
+          "연말선물상점 퐁드타블레 Bloom m"
+        ],
+        "images": 7,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 8,
+        "top": 4966,
+        "height": 643,
+        "bg": "#ffffff",
+        "title": "투슬래시포 연말 상점",
+        "titleSize": "22px",
+        "titleFont": "29CM Editorial",
+        "buttons": [
+          "투슬래시포 연말 상점 블러쉬부터 쿠션",
+          "연말선물상점 투슬래시포 스트로빙 페이",
+          "연말선물상점 투슬래시포 올 오버 페이",
+          "연말선물상점 투슬래시포 플래시 스팟 "
+        ],
+        "images": 7,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 9,
+        "top": 5609,
+        "height": 643,
+        "bg": "#ffffff",
+        "title": "에얼스×그라운드시소",
+        "titleSize": "22px",
+        "titleFont": "29CM Editorial",
+        "buttons": [
+          "에얼스×그라운드시소 아티스트의 세계를",
+          "에얼스 [아티스트 픽] 에얼스x권진아",
+          "에얼스 에얼스x권진아 퍼퓸 기프트 에",
+          "에얼스 녹턴 07 바디로션 300mL"
+        ],
+        "images": 7,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 10,
+        "top": 6251,
+        "height": 643,
+        "bg": "#ffffff",
+        "title": "겨울에도 선명한 발끝",
+        "titleSize": "22px",
+        "titleFont": "29CM Editorial",
+        "buttons": [
+          "겨울에도 선명한 발끝 추위 속에서 색",
+          "클리어런스 에이치비디 알투라 ALTU"
+        ],
+        "images": 7,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 11,
+        "top": 6894,
+        "height": 643,
+        "bg": "#ffffff",
+        "title": "한겨울에 꺼내 신는 부츠",
+        "titleSize": "22px",
+        "titleFont": "29CM Editorial",
+        "buttons": [
+          "한겨울에 꺼내 신는 부츠 올해 마지막",
+          "닥터마틴 [닥터마틴] 본사직영 제브잭",
+          "닥터마틴 [닥터마틴] 본사직영 로웰 "
+        ],
+        "images": 7,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 12,
+        "top": 7537,
+        "height": 643,
+        "bg": "#ffffff",
+        "title": "작은 손에 쥐어줄 첫 선물",
+        "titleSize": "22px",
+        "titleFont": "29CM Editorial",
+        "buttons": [
+          "작은 손에 쥐어줄 첫 선물 오브마이온",
+          "오브마이온 [29CM 단독/출산/백일"
+        ],
+        "images": 7,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 13,
+        "top": 8180,
+        "height": 643,
+        "bg": "#ffffff",
+        "title": "소중한 순간을 담아요",
+        "titleSize": "22px",
+        "titleFont": "29CM Editorial",
+        "buttons": [
+          "소중한 순간을 담아요 메린드레와 아이",
+          "메린드레 퐁퐁 스트라이프 바디수트+보",
+          "메린드레 타탄 체크 바디수트+보넷 s",
+          "메린드레 메린드레 테리빕 (크리스마스"
+        ],
+        "images": 7,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 14,
+        "top": 8823,
+        "height": 665,
+        "bg": "#ffffff",
+        "title": "포근한 겨울의 온기",
+        "titleSize": "22px",
+        "titleFont": "29CM Editorial",
+        "buttons": [
+          "포근한 겨울의 온기 호와스가 곰송이와",
+          "클리어런스 호와스 [5차리오더] Es",
+          "클리어런스 호와스 [곰송이Pick] "
+        ],
+        "images": 7,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 15,
+        "top": 9488,
+        "height": 665,
+        "bg": "#ffffff",
+        "title": "고요한 한 틈을 보내는 시간",
+        "titleSize": "22px",
+        "titleFont": "29CM Editorial",
+        "buttons": [
+          "고요한 한 틈을 보내는 시간 차를 중",
+          "조류와 틈 조류와 틈 서리 다도세트 ",
+          "조류와 틈 조류와 틈 시그니처 백차 ",
+          "조류와 틈 조류와 틈 시그니처 루이보"
+        ],
+        "images": 7,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 16,
+        "top": 10153,
+        "height": 643,
+        "bg": "#ffffff",
+        "title": "손끝에서 완성되는 결",
+        "titleSize": "22px",
+        "titleFont": "29CM Editorial",
+        "buttons": [
+          "손끝에서 완성되는 결 해튼의 해머링으",
+          "해튼 까멜리아 핸들 트레이 (적동,백",
+          "해튼 까멜리아 백동 항아리 2종/ C",
+          "해튼 까멜리아 굽접시 3종/ Came"
+        ],
+        "images": 7,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 17,
+        "top": 10796,
+        "height": 643,
+        "bg": "#ffffff",
+        "title": "오래 쓸수록 좋은 물건",
+        "titleSize": "22px",
+        "titleFont": "29CM Editorial",
+        "buttons": [
+          "오래 쓸수록 좋은 물건 장인의 손길이",
+          "카이 라이프스타일 TATAMINO 다"
+        ],
+        "images": 7,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 18,
+        "top": 11439,
+        "height": 643,
+        "bg": "#ffffff",
+        "title": "차가운 공기 속 온기를 더해요",
+        "titleSize": "22px",
+        "titleFont": "29CM Editorial",
+        "buttons": [
+          "차가운 공기 속 온기를 더해요 겨울에",
+          "클리어런스 네이키드서프클럽 [5차 리",
+          "클리어런스 네이키드서프클럽 [10차 "
+        ],
+        "images": 7,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 19,
+        "top": 12082,
+        "height": 643,
+        "bg": "#ffffff",
+        "title": "사우나 후의 편안한 휴식",
+        "titleSize": "22px",
+        "titleFont": "29CM Editorial",
+        "buttons": [
+          "사우나 후의 편안한 휴식 나를 위한 ",
+          "사우나잉 사우나잉 3종세트 (마스크+",
+          "사우나잉 사우나 에센셜오일 15ml ",
+          "사우나잉 사우나 헤어오일 50ml 9"
+        ],
+        "images": 7,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 20,
+        "top": 12725,
+        "height": 643,
+        "bg": "#ffffff",
+        "title": "코돌이와 마시는 겨울",
+        "titleSize": "22px",
+        "titleFont": "29CM Editorial",
+        "buttons": [
+          "코돌이와 마시는 겨울 스튜디오핸즈 빨",
+          "연말선물상점 스튜디오핸즈 [크리스마스",
+          "연말선물상점 스튜디오핸즈 [신년.새해"
+        ],
+        "images": 10,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 21,
+        "top": 13368,
+        "height": 643,
+        "bg": "#ffffff",
+        "title": "새해 식탁에 색 한 벌",
+        "titleSize": "22px",
+        "titleFont": "29CM Editorial",
+        "buttons": [
+          "새해 식탁에 색 한 벌 장듀보 라귀올",
+          "연말선물상점 장듀보 [SET] 라귀올",
+          "연말선물상점 장듀보 라귀올 미니 치즈"
+        ],
+        "images": 7,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 22,
+        "top": 14010,
+        "height": 643,
+        "bg": "#ffffff",
+        "title": "새해 상에 올릴 수저",
+        "titleSize": "22px",
+        "titleFont": "29CM Editorial",
+        "buttons": [
+          "새해 상에 올릴 수저 헤리터 수저와 ",
+          "연말선물상점 헤리터 헤리터X이스턴에디",
+          "헤리터 헤리터 연 코스터 (옥) 15",
+          "연말선물상점 헤리터 수 수저받침 클리"
+        ],
+        "images": 7,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 23,
+        "top": 14653,
+        "height": 643,
+        "bg": "#ffffff",
+        "title": "눈금이 새겨진 나무 도마",
+        "titleSize": "22px",
+        "titleFont": "29CM Editorial",
+        "buttons": [
+          "눈금이 새겨진 나무 도마 스튜디오 키",
+          "스튜디오 키위 룰러보드 M [눈금 도",
+          "스튜디오 키위 룰러오벌보드 L / 체",
+          "스튜디오 키위 룰러오벌보드 S / 체"
+        ],
+        "images": 7,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 24,
+        "top": 15296,
+        "height": 643,
+        "bg": "#ffffff",
+        "title": "새 학기를 준비하는 설렘",
+        "titleSize": "22px",
+        "titleFont": "29CM Editorial",
+        "buttons": [
+          "새 학기를 준비하는 설렘 다가올 새 ",
+          "마리떼 키즈 KIDS CLASSIC "
+        ],
+        "images": 7,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 25,
+        "top": 15939,
+        "height": 643,
+        "bg": "#ffffff",
+        "title": "나를 감싸는 수건의 온기",
+        "titleSize": "22px",
+        "titleFont": "29CM Editorial",
+        "buttons": [
+          "나를 감싸는 수건의 온기 연말의 여유",
+          "연말선물상점 코토나 [선물포장] 모어",
+          "연말선물상점 코토나 코토나 배스 앳 ",
+          "연말선물상점 코토나 [선물포장] 페이"
+        ],
+        "images": 7,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 26,
+        "top": 16582,
+        "height": 665,
+        "bg": "#ffffff",
+        "title": "몸과 마음을 달래는 시간",
+        "titleSize": "22px",
+        "titleFont": "29CM Editorial",
+        "buttons": [
+          "몸과 마음을 달래는 시간 뜨거운 열기",
+          "레이지사우나클럽 에어메쉬 사우나 방석",
+          "레이지사우나클럽 레이지사우나클럽 - "
+        ],
+        "images": 10,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 27,
+        "top": 17247,
+        "height": 643,
+        "bg": "#ffffff",
+        "title": "감도로 채운 겨울 순간",
+        "titleSize": "22px",
+        "titleFont": "29CM Editorial",
+        "buttons": [
+          "감도로 채운 겨울 순간 일상에 스며드",
+          "연말선물상점 지비에이치 HOT BOT",
+          "연말선물상점 지비에이치 PAJAMAS",
+          "연말선물상점 지비에이치 LONG AP"
+        ],
+        "images": 7,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 28,
+        "top": 17890,
+        "height": 643,
+        "bg": "#ffffff",
+        "title": "잠들기 전 누리는 작은 여유",
+        "titleSize": "22px",
+        "titleFont": "29CM Editorial",
+        "buttons": [
+          "잠들기 전 누리는 작은 여유 남성도 ",
+          "자주 [JAJU/자주] 남 JAJU ",
+          "자주 [JAJU/자주] 남 밍크 플리",
+          "자주 [JAJU/자주] 남 코지 파자"
+        ],
+        "images": 7,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 29,
+        "top": 18533,
+        "height": 665,
+        "bg": "#ffffff",
+        "title": "시간이 쌓인 색감의 깊이",
+        "titleSize": "22px",
+        "titleFont": "29CM Editorial",
+        "buttons": [
+          "시간이 쌓인 색감의 깊이 깊이 있는 ",
+          "러스틱클럽 VINTAGE WASHED",
+          "러스틱클럽 VINTAGE MELANG"
+        ],
+        "images": 7,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 30,
+        "top": 19198,
+        "height": 643,
+        "bg": "#ffffff",
+        "title": "포근함을 겹쳐 입는 날",
+        "titleSize": "22px",
+        "titleFont": "29CM Editorial",
+        "buttons": [
+          "포근함을 겹쳐 입는 날 아이와 함께 ",
+          "보나츠 토스티 뽀덕 스노우 슈트 13",
+          "보나츠 토스티 피그뽀 스노우 슈트 1",
+          "보나츠 페이보릿 코지 뽀덕 보넷 36"
+        ],
+        "images": 7,
+        "cards": 3,
+        "inputs": 0
+      }
+    ],
+    "footer": {
+      "height": 417,
+      "bg": "#000000",
+      "has": {
+        "사업자등록번호": false,
+        "대표자": false,
+        "주소": false,
+        "전화": false,
+        "개인정보처리방침": true,
+        "이용약관": true,
+        "통신판매업": true,
+        "원격평생교육원": false
+      },
+      "links": [
+        "서비스 가입 사실 확인",
+        "오프라인 매장안내",
+        "29CM 온라인스토어 바로가기",
+        "사업자정보확인",
+        "개인정보처리방침",
+        "이용약관",
+        "분쟁해결기준",
+        "회사 소개",
+        "인재채용",
+        "안전거래센터",
+        "입점 및 제휴 문의"
+      ]
+    },
+    "colors": {
+      "text": [
+        "#1f1f1f ×422",
+        "#f4f4f4 ×190",
+        "#8a8a8a ×106",
+        "#ff4800 ×69",
+        "#000000 ×60",
+        "#ffffff ×58",
+        "#ffffff(0.5) ×10",
+        "#ffffff(0.38) ×9"
+      ],
+      "bg": [
+        "#f7f7f7 ×219",
+        "#000000(0.06) ×150",
+        "#1f1f1f ×45",
+        "#ffffff(0.19) ×4",
+        "#ffffff ×3",
+        "#ff4800 ×1",
+        "#000000 ×1",
+        "#ffffff(0.75) ×1"
+      ],
+      "button": [
+        "#ffffff(0.19) ×4",
+        "#ff4800 ×1",
+        "#ffffff ×1"
+      ]
+    },
+    "fonts": {
+      "all": [
+        "29CM Editorial ×936"
+      ],
+      "heading": null,
+      "bodySize": [
+        "12px ×225",
+        "10px ×195",
+        "13px ×158",
+        "32px ×95"
+      ]
+    }
+  },
+  "1440": {
+    "title": "모든 취향 곁에, 29CM",
+    "pageHeight": 12693,
+    "header": {
+      "height": 28,
+      "position": "static",
+      "buttons": [
+        {
+          "text": "로그인/회원가입",
+          "bg": "#ffffff"
+        }
+      ],
+      "visibleLinks": [
+        "마이페이지",
+        "좋아요",
+        "장바구니",
+        "로그인/회원가입"
+      ]
+    },
+    "menu": [
+      {
+        "label": "마이페이지",
+        "sub": [
+          "마이페이지"
+        ]
+      },
+      {
+        "label": "좋아요",
+        "sub": [
+          "좋아요"
+        ]
+      },
+      {
+        "label": "장바구니",
+        "sub": [
+          "장바구니"
+        ]
+      },
+      {
+        "label": "로그인/회원가입",
+        "sub": []
+      }
+    ],
+    "sections": [
+      {
+        "order": 1,
+        "top": 248,
+        "height": 718,
+        "bg": "#ffffff",
+        "title": "",
+        "titleSize": "",
+        "titleFont": "",
+        "buttons": [],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 2,
+        "top": 966,
+        "height": 718,
+        "bg": "#ffffff",
+        "title": "",
+        "titleSize": "",
+        "titleFont": "",
+        "buttons": [],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 3,
+        "top": 1684,
+        "height": 718,
+        "bg": "#ffffff",
+        "title": "",
+        "titleSize": "",
+        "titleFont": "",
+        "buttons": [],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 4,
+        "top": 2403,
+        "height": 718,
+        "bg": "#ffffff",
+        "title": "",
+        "titleSize": "",
+        "titleFont": "",
+        "buttons": [],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 5,
+        "top": 3121,
+        "height": 718,
+        "bg": "#ffffff",
+        "title": "",
+        "titleSize": "",
+        "titleFont": "",
+        "buttons": [],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 6,
+        "top": 3839,
+        "height": 718,
+        "bg": "#ffffff",
+        "title": "",
+        "titleSize": "",
+        "titleFont": "",
+        "buttons": [],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 7,
+        "top": 4557,
+        "height": 718,
+        "bg": "#ffffff",
+        "title": "",
+        "titleSize": "",
+        "titleFont": "",
+        "buttons": [],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 8,
+        "top": 5275,
+        "height": 718,
+        "bg": "#ffffff",
+        "title": "",
+        "titleSize": "",
+        "titleFont": "",
+        "buttons": [],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 9,
+        "top": 5994,
+        "height": 718,
+        "bg": "#ffffff",
+        "title": "",
+        "titleSize": "",
+        "titleFont": "",
+        "buttons": [],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 10,
+        "top": 6712,
+        "height": 718,
+        "bg": "#ffffff",
+        "title": "",
+        "titleSize": "",
+        "titleFont": "",
+        "buttons": [],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 11,
+        "top": 7430,
+        "height": 718,
+        "bg": "#ffffff",
+        "title": "",
+        "titleSize": "",
+        "titleFont": "",
+        "buttons": [],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 12,
+        "top": 8148,
+        "height": 718,
+        "bg": "#ffffff",
+        "title": "",
+        "titleSize": "",
+        "titleFont": "",
+        "buttons": [],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 13,
+        "top": 8866,
+        "height": 718,
+        "bg": "#ffffff",
+        "title": "",
+        "titleSize": "",
+        "titleFont": "",
+        "buttons": [],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 14,
+        "top": 9584,
+        "height": 718,
+        "bg": "#ffffff",
+        "title": "",
+        "titleSize": "",
+        "titleFont": "",
+        "buttons": [],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 15,
+        "top": 10303,
+        "height": 718,
+        "bg": "#ffffff",
+        "title": "",
+        "titleSize": "",
+        "titleFont": "",
+        "buttons": [],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 16,
+        "top": 11021,
+        "height": 718,
+        "bg": "#ffffff",
+        "title": "",
+        "titleSize": "",
+        "titleFont": "",
+        "buttons": [],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 17,
+        "top": 11739,
+        "height": 718,
+        "bg": "#ffffff",
+        "title": "",
+        "titleSize": "",
+        "titleFont": "",
+        "buttons": [],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 18,
+        "top": 12457,
+        "height": 718,
+        "bg": "#ffffff",
+        "title": "",
+        "titleSize": "",
+        "titleFont": "",
+        "buttons": [],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 19,
+        "top": 13175,
+        "height": 718,
+        "bg": "#ffffff",
+        "title": "",
+        "titleSize": "",
+        "titleFont": "",
+        "buttons": [],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 20,
+        "top": 13894,
+        "height": 718,
+        "bg": "#ffffff",
+        "title": "",
+        "titleSize": "",
+        "titleFont": "",
+        "buttons": [],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 21,
+        "top": 14612,
+        "height": 718,
+        "bg": "#ffffff",
+        "title": "",
+        "titleSize": "",
+        "titleFont": "",
+        "buttons": [],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 22,
+        "top": 15330,
+        "height": 718,
+        "bg": "#ffffff",
+        "title": "",
+        "titleSize": "",
+        "titleFont": "",
+        "buttons": [],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 23,
+        "top": 16048,
+        "height": 718,
+        "bg": "#ffffff",
+        "title": "",
+        "titleSize": "",
+        "titleFont": "",
+        "buttons": [],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 24,
+        "top": 16766,
+        "height": 718,
+        "bg": "#ffffff",
+        "title": "",
+        "titleSize": "",
+        "titleFont": "",
+        "buttons": [],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 25,
+        "top": 17485,
+        "height": 718,
+        "bg": "#ffffff",
+        "title": "",
+        "titleSize": "",
+        "titleFont": "",
+        "buttons": [],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 26,
+        "top": 18203,
+        "height": 718,
+        "bg": "#ffffff",
+        "title": "",
+        "titleSize": "",
+        "titleFont": "",
+        "buttons": [],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 27,
+        "top": 18921,
+        "height": 718,
+        "bg": "#ffffff",
+        "title": "",
+        "titleSize": "",
+        "titleFont": "",
+        "buttons": [],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 28,
+        "top": 19639,
+        "height": 718,
+        "bg": "#ffffff",
+        "title": "",
+        "titleSize": "",
+        "titleFont": "",
+        "buttons": [],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 29,
+        "top": 20357,
+        "height": 718,
+        "bg": "#ffffff",
+        "title": "",
+        "titleSize": "",
+        "titleFont": "",
+        "buttons": [],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 30,
+        "top": 21075,
+        "height": 718,
+        "bg": "#ffffff",
+        "title": "",
+        "titleSize": "",
+        "titleFont": "",
+        "buttons": [],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      }
+    ],
+    "footer": {
+      "height": 445,
+      "bg": "#ffffff",
+      "has": {
+        "사업자등록번호": true,
+        "대표자": true,
+        "주소": true,
+        "전화": true,
+        "개인정보처리방침": true,
+        "이용약관": true,
+        "통신판매업": true,
+        "원격평생교육원": false
+      },
+      "links": [
+        "[무신사스토어/29CM/솔드아웃] 무",
+        "[공지] 2027년 29CM 회원 등",
+        "[공지] AI 에이전트 등 자동화된 ",
+        "[공지] 무배당발 '바로 교환' 서비",
+        "[공지] 현대카드 M포인트 사용 서비",
+        "회사 소개",
+        "인재채용",
+        "상시 할인 혜택",
+        "주문배송",
+        "취소/교환/반품 내역",
+        "상품리뷰 내역",
+        "증빙서류발급",
+        "회원정보수정",
+        "나의 멤버십 등급",
+        "적립금 현황",
+        "쿠폰",
+        "입점 및 제휴 문의",
+        "상품 Q&A내역",
+        "공지사항",
+        "고객의 소리",
+        "개인정보 처리방침",
+        "이용약관",
+        "분쟁해결기준",
+        "안전거래센터",
+        "결제대행 위탁사",
+        "사업자정보확인",
+        "1660-2929",
+        "customer@29cm.co.kr",
+        "서비스 가입 사실 확인"
+      ]
+    },
+    "colors": {
+      "text": [
+        "#1f1f1f ×88",
+        "#000000 ×37",
+        "#6a6a6a ×14",
+        "#ff4800 ×12",
+        "#8a8a8a ×12",
+        "#ffffff ×10",
+        "#cccccc ×4",
+        "#b4b4b4 ×1"
+      ],
+      "bg": [
+        "#000000(0.06) ×25",
+        "#f7f7f7 ×18",
+        "#1f1f1f ×9",
+        "#ffffff ×4",
+        "#000000 ×4",
+        "#b4b4b4 ×1"
+      ],
+      "button": [
+        "#000000 ×4",
+        "#ffffff ×2",
+        "#b4b4b4 ×1"
+      ]
+    },
+    "fonts": {
+      "all": [
+        "29CM Editorial ×178"
+      ],
+      "heading": "29CM Editorial",
+      "bodySize": [
+        "12px ×54",
+        "10px ×52",
+        "13px ×29",
+        "16px ×16"
+      ]
+    }
+  },
+  "name": "01_29cm",
+  "url": "https://www.29cm.co.kr/",
+  "scannedAt": "2026-12-24T11:37:14.611Z"
+}

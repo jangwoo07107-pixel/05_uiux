@@ -62,4 +62,10 @@
   .motion-on [data-cards="lift"] .card:hover, .motion-on [data-cards="lift"] .card:focus-within { translate: 0 -6px; box-shadow: var(--shadow-lg); border-color: var(--border-brand); }
 }
 
+/* 페이지 안 이동 (Smooth scroll). 효과를 끄거나 "움직임 줄이기"면 바로 이동 */
+html.motion-on { scroll-behavior: smooth; }
+
+/* 넘기는 배너는 버튼으로 넘길 때 부드럽게 */
+.motion-on .carousel__track { scroll-behavior: smooth; }
+
 @media print { [data-reveal], [data-reveal] > * { opacity: 1 !important; transform: none !important; } }

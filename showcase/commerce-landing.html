@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="ko" data-brand="rose" data-mmenu="combined">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>[예시] 보온 텀블러 사전예약 · 모락</title>
+  <link rel="stylesheet" href="../guide/tokens/tokens.css">
+  <link rel="stylesheet" href="../guide/tokens/base.css">
+  <link rel="stylesheet" href="../guide/components/components.css">
+  <link rel="stylesheet" href="../guide/patterns/sections.css">
+  <link rel="stylesheet" href="../guide/components/motion.css">
+  <link rel="stylesheet" href="../guide/components/mobile-menu.css">
+  <script src="../guide/components/components.js" defer></script>
+  <script src="../guide/components/motion.js" defer></script>
+  <script src="../guide/components/mobile-menu.js" defer></script>
+  <style>
+    /* 예시 전용: 모바일 메뉴 고르기 */
+    .mmenu-picker { display: flex; flex-basis: 100%; align-items: center; gap: var(--space-2); }
+    .mmenu-picker .field__input { width: auto; }
+    @media (min-width: 1024px) { .mmenu-picker { display: none; } }
+  </style>
+</head>
+<!-- 디자인 가이드 적용 예시. 브랜드·제품·수치·가격은 모두 가상이다. 순서: guide/patterns/industries/commerce-landing.md -->
+<body class="has-cta-bar">
+  <a class="skip-link" href="#main">본문 바로가기</a>
+
+  <header class="site-header" data-progress>
+    <div class="container site-header__inner">
+      <a class="site-header__logo" href="#main">모락</a>
+      <div class="site-header__actions">
+        <span class="badge badge--neutral" style="align-self: center;">가상 예시 화면</span>
+        <button class="btn btn--ghost btn--sm" type="button" data-motion-toggle aria-pressed="false">효과 꺼짐</button>
+        <a class="btn btn--outline btn--md btn--hide-mobile" href="#apply">사전예약</a>
+        <button class="site-header__menu-btn mmenu-open" type="button" data-dialog-open="mmenu" aria-label="전체 메뉴 열기">
+          <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <dialog class="mmenu" id="mmenu" aria-label="전체 메뉴" data-dismissable>
+    <div class="mmenu__head">
+      <button class="btn btn--ghost btn--md" type="button" data-mmenu-back hidden>‹ 뒤로</button>
+      <strong class="mmenu__title">메뉴</strong>
+      <button class="btn btn--ghost btn--md" type="button" data-dialog-close>닫기</button>
+    </div>
+    <nav aria-label="모바일 메뉴">
+      <ul class="mmenu__groups">
+        <li><button class="mmenu__group" type="button">제품</button><ul class="mmenu__sub"><li><a href="#features">특징</a></li><li><a href="#pricing">구성·가격</a></li><li><a href="#status">예약 현황</a></li></ul></li>
+        <li><button class="mmenu__group" type="button">예약 안내</button><ul class="mmenu__sub"><li><a href="#schedule">일정</a></li><li><a href="#refund">결제·환불</a></li><li><a href="#faq">자주 묻는 질문</a></li><li><a href="#apply">사전예약</a></li></ul></li>
+      </ul>
+    </nav>
+  </dialog>
+
+  <nav class="tabbar" aria-label="아래 주 메뉴">
+    <a href="#features"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16M4 12h16M4 19h10"/></svg>특징</a>
+    <a href="#status" data-only="tabbar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 20c1-4 4-5 8-5s7 1 8 5"/></svg>현황</a>
+    <a href="#pricing"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18v10H3zM12 14.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg>가격</a>
+    <a href="#schedule"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"/></svg>일정</a>
+    <button type="button" data-only="combined" data-dialog-open="mmenu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>전체</button>
+    <a class="tabbar__cta" href="#apply"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>사전예약</a>
+  </nav>
+
+  <main id="main" data-cards="lift">
+    <div class="container" role="group" aria-label="히어로 스타일 비교 (예시 전용)" style="display: flex; flex-wrap: wrap; gap: var(--space-2); align-items: center; padding-block: var(--space-3);">
+      <span class="text-subdued">히어로 스타일</span>
+      <button class="btn btn--sm btn--soft" type="button" data-hero="hero--shelf" aria-pressed="true">카드 그리드</button>
+      <button class="btn btn--sm btn--ghost" type="button" data-hero="hero--countdown" aria-pressed="false">카운트다운</button>
+      <button class="btn btn--sm btn--ghost" type="button" data-hero="hero--slide" aria-pressed="false">슬라이드 배너</button>
+      <label class="mmenu-picker"><span class="text-subdued">모바일 메뉴</span>
+        <select class="field__input" data-mmenu-select>
+          <option value="slide">슬라이드</option><option value="full">풀스크린</option><option value="dropdown">드롭다운</option><option value="accordion">아코디언</option><option value="drill">드릴 메뉴</option><option value="tabbar">하단 탭바</option><option value="combined" selected>복합형</option>
+        </select>
+      </label>
+    </div>
+
+    <section class="hero hero--shelf" id="top" aria-labelledby="h-hero">
+      <div class="container hero__inner">
+        <div class="hero__copy" data-enter>
+          <p class="section-heading__eyebrow">사전예약 · 1월 31일(일) 마감</p>
+          <h1 class="hero__title" id="h-hero">아침에 담은 커피가<br>점심에도 따뜻하게</h1>
+          <p class="hero__desc">새로 나오는 보온 텀블러 모락. 예약하면 정가보다 7,000원 낮게 받습니다.</p>
+          <div class="btn-group btn-group--stack-mobile">
+            <a class="btn btn--solid btn--xl" href="#apply">사전예약 신청 <span class="btn__arrow" aria-hidden="true"></span></a>
+            <a class="btn btn--soft btn--xl" href="#pricing">구성과 가격 보기</a>
+          </div>
+        </div>
+        <div class="hero__count"><span>예약 마감까지</span><span class="hero__count-value" data-countdown="2027-01-31">1월 31일</span><span class="text-subdued">2027년 1월 31일(일) 자정에 마감합니다</span></div>
+        <div class="hero__slides" data-carousel role="group" aria-label="모락 소개 배너">
+          <ul class="carousel__track" tabindex="0" aria-label="배너 3장">
+            <li><img src="mug-rose.svg" alt=""><p>출근길: 한 손에 들어오는 473mL</p></li>
+            <li><img src="mug-sand.svg" alt=""><p>책상: 새지 않는 잠금 뚜껑</p></li>
+            <li><img src="mug-navy.svg" alt=""><p>퇴근 후: 분리해서 씻기</p></li>
+          </ul>
+          <div class="carousel__nav"><button class="btn btn--outline btn--md" type="button" data-slide="-1" aria-label="이전 배너">‹</button><span><span data-slide-now>1</span> / 3</span><button class="btn btn--outline btn--md" type="button" data-slide="1" aria-label="다음 배너">›</button></div>
+        </div>
+        <div class="hero__shelf" data-reveal="stagger">
+          <article class="card"><img src="mug-rose.svg" alt="로즈 색 텀블러 그림"><div class="card__body"><h2 class="card__title">로즈</h2><p class="card__text">따뜻한 붉은빛</p><a class="btn btn--outline btn--md btn--block" href="#apply">로즈 예약 <span class="btn__arrow" aria-hidden="true"></span></a></div></article>
+          <article class="card"><img src="mug-sand.svg" alt="샌드 색 텀블러 그림"><div class="card__body"><h2 class="card__title">샌드</h2><p class="card__text">어디에나 어울리는 베이지</p><a class="btn btn--outline btn--md btn--block" href="#apply">샌드 예약 <span class="btn__arrow" aria-hidden="true"></span></a></div></article>
+          <article class="card"><img src="mug-navy.svg" alt="네이비 색 텀블러 그림"><div class="card__body"><h2 class="card__title">네이비</h2><p class="card__text">때가 덜 타는 남색</p><a class="btn btn--outline btn--md btn--block" href="#apply">네이비 예약 <span class="btn__arrow" aria-hidden="true"></span></a></div></article>
+        </div>
+        <figure class="hero__media"><img src="mug-rose.svg" alt="로즈 색 텀블러 그림"></figure>
+        <aside class="summary" aria-label="예약 한눈에 보기">
+          <dl class="summary__list">
+            <dt>예약가</dt><dd>25,000원 (정가 32,000원)</dd>
+            <dt>마감</dt><dd><time datetime="2027-01-31">1월 31일(일)</time></dd>
+            <dt>발송</dt><dd>3월 둘째 주 예정</dd>
+            <dt>결제</dt><dd>2월 1일 안내 후</dd>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <nav class="page-nav" aria-label="페이지 안 메뉴">
+      <ul class="container">
+        <li><a href="#features">특징</a></li>
+        <li><a href="#pricing">구성·가격</a></li>
+        <li><a href="#status">예약 현황</a></li>
+        <li><a href="#schedule">일정</a></li>
+        <li><a href="#refund">결제·환불</a></li>
+        <li><a href="#faq">자주 묻는 질문</a></li>
+      </ul>
+    </nav>
+
+    <section class="section section--subdued" id="problem" aria-labelledby="h-problem">
+      <div class="container">
+        <div class="section-heading" data-reveal><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l9 16H3zM12 10v5M12 17.500v.5"/></svg></span><h2 class="section-heading__title" id="h-problem">텀블러를 쓰다 말게 되는 이유</h2></div>
+        <div class="card-grid card-grid--3" data-reveal="stagger">
+          <article class="card"><div class="card__body"><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 7v5l3 2"/></svg></span><h3 class="card__title">“한 시간이면 식어요”</h3><p class="card__text">회의 다녀오면 미지근합니다.</p></div></article>
+          <article class="card"><div class="card__body"><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l1 12H5zM9 8a3 3 0 0 1 6 0"/></svg></span><h3 class="card__title">“가방에서 새요”</h3><p class="card__text">노트북 옆에 넣기가 겁납니다.</p></div></article>
+          <article class="card"><div class="card__body"><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16l-2 11H6zM8 8c0-3 2-4 4-4s4 1 4 4"/></svg></span><h3 class="card__title">“씻기가 귀찮아요”</h3><p class="card__text">뚜껑 틈에 손이 닿지 않습니다.</p></div></article>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="features" aria-labelledby="h-features">
+      <div class="container">
+        <div class="section-heading" data-reveal><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14V5a2 2 0 0 1 4 0v9a4 4 0 1 1-4 0zM12 11v6"/></svg></span><h2 class="section-heading__title" id="h-features">모락은 이렇게 다릅니다</h2></div>
+        <div class="card-grid card-grid--3" data-reveal="stagger">
+          <article class="card"><div class="card__body"><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14V5a2 2 0 0 1 4 0v9a4 4 0 1 1-4 0zM12 11v6"/></svg></span><h3 class="card__title">이중 진공 단열</h3><p class="card__text">시제품 시험: 90℃ 물이 6시간 뒤 58℃ (실내 22℃, 뚜껑 닫음 · 가상 수치)</p></div></article>
+          <article class="card"><div class="card__body"><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 11h12v9H6zM8.500 11V8a3.500 3.500 0 0 1 7 0v3"/></svg></span><h3 class="card__title">잠금 뚜껑</h3><p class="card__text">누르고 돌려 잠급니다. 눕혀 넣어도 새지 않게 설계했습니다.</p></div></article>
+          <article class="card"><div class="card__body"><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3s6 6.500 6 11a6 6 0 0 1-12 0c0-4.500 6-11 6-11z"/></svg></span><h3 class="card__title">분리 세척</h3><p class="card__text">뚜껑이 세 조각으로 나뉘어 구석까지 씻습니다.</p></div></article>
+        </div>
+      </div>
+    </section>
+    <section class="section section--subdued" id="pricing" aria-labelledby="h-pricing">
+      <div class="container">
+        <div class="section-heading" data-reveal><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4zM8 10l1.500 4L12 10l2.500 4L16 10M7 12h10"/></svg></span><h2 class="section-heading__title" id="h-pricing">구성과 예약가</h2></div>
+        <div class="card-grid card-grid--3" data-reveal="stagger">
+          <article class="card"><div class="card__body"><h3 class="card__title">한 개</h3><p class="price">25,000원 <small><s>32,000원</s></small></p><ul class="checklist"><li>473mL 텀블러</li><li>색 1가지 선택</li></ul><a class="btn btn--outline btn--md btn--block" href="#apply">예약하기</a></div></article>
+          <article class="card plan--featured"><div class="card__body"><span class="badge badge--neutral">예약 혜택이 큰 구성</span><h3 class="card__title">두 개</h3><p class="price">46,000원 <small><s>64,000원</s></small></p><ul class="checklist"><li>색 2가지 선택</li><li>세척 솔 1개</li></ul><a class="btn btn--solid btn--md btn--block" href="#apply">예약하기</a></div></article>
+          <article class="card"><div class="card__body"><h3 class="card__title">세 개</h3><p class="price">66,000원 <small><s>96,000원</s></small></p><ul class="checklist"><li>세 가지 색 모두</li><li>세척 솔 1개</li><li>여분 고무링</li></ul><a class="btn btn--outline btn--md btn--block" href="#apply">예약하기</a></div></article>
+        </div>
+        <p class="source-note">부가세 포함, 배송비 3,000원(5만 원 이상 무료). 가상 가격입니다.</p>
+      </div>
+    </section>
+    <section class="section" id="status" aria-labelledby="h-status">
+      <div class="container container--narrow">
+        <div class="section-heading" data-reveal><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16M7 17v-6M12 17V6M17 17v-9"/></svg></span><h2 class="section-heading__title" id="h-status">지금 예약 현황</h2></div>
+        <ul class="bars">
+          <li>생산에 필요한 수량 500개<i style="--w: 100%"></i></li>
+          <li>지금까지 예약 312개 (62%)<i style="--w: 62%"></i></li>
+        </ul>
+        <p class="source-note">2026년 12월 24일 오전 9시 기준의 가상 수치입니다. 500개에 못 미치면 생산하지 않고, 결제한 금액은 전액 환불합니다.</p>
+      </div>
+    </section>
+    <section class="section section--subdued" id="schedule" aria-labelledby="h-schedule">
+      <div class="container">
+        <div class="section-heading" data-reveal><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"/></svg></span><h2 class="section-heading__title" id="h-schedule">언제 무엇을 하나요</h2></div>
+        <ol class="timeline" data-reveal="stagger">
+          <li><time datetime="2027-01-31">~ 1월 31일</time><div><h3 class="card__title">예약 접수</h3><p class="card__text">신청만 합니다. 결제는 아직 없습니다.</p></div></li>
+          <li><time datetime="2027-02-01">2월 1일</time><div><h3 class="card__title">결제 안내</h3><p class="card__text">문자로 결제 주소를 보냅니다. 기한은 2월 7일입니다.</p></div></li>
+          <li><time datetime="2027-02-10">2월 중</time><div><h3 class="card__title">생산</h3><p class="card__text">진행 사진을 두 번 보내 드립니다.</p></div></li>
+          <li><time datetime="2027-03-08">3월 둘째 주</time><div><h3 class="card__title">발송</h3><p class="card__text">늦어지면 새 날짜를 알리고 환불을 선택할 수 있습니다.</p></div></li>
+        </ol>
+      </div>
+    </section>
+    <section class="section" id="refund" aria-labelledby="h-refund">
+      <div class="container">
+        <div class="section-heading" data-reveal><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.500 8-8 9-4.500-1-8-4-8-9V6zM8.500 12l2.500 2.500 4.500-5"/></svg></span><h2 class="section-heading__title" id="h-refund">결제·배송·환불</h2></div>
+        <div class="card-grid card-grid--3" data-reveal="stagger">
+          <article class="card"><div class="card__body"><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4zM8 10l1.500 4L12 10l2.500 4L16 10M7 12h10"/></svg></span><h3 class="card__title">결제 시점</h3><p class="card__text">2월 1일 안내 뒤에 결제합니다.</p></div></article>
+          <article class="card"><div class="card__body"><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.500 8-8 9-4.500-1-8-4-8-9V6zM8.500 12l2.500 2.500 4.500-5"/></svg></span><h3 class="card__title">환불</h3><p class="card__text">발송 전 전액. 받은 뒤에는 7일 안에 교환·반품 (사용한 제품 제외).</p></div></article>
+          <article class="card"><div class="card__body"><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4zM4 7l8 6 8-6"/></svg></span><h3 class="card__title">문의</h3><p class="card__text">평일 10~18시, 000-0000-0000 (가상 번호)</p></div></article>
+        </div>
+        <p class="source-note">실제 판매에서는 사업자 정보와 적용 법령에 맞는 환불 조건을 적습니다.</p>
+      </div>
+    </section>
+    <section class="section section--subdued" id="faq" aria-labelledby="h-faq">
+      <div class="container container--narrow">
+        <div class="section-heading" data-reveal><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM9.500 9.500a2.500 2.500 0 1 1 3.500 2.300c-.800.400-1 1-1 1.700M12 17v.5"/></svg></span><h2 class="section-heading__title" id="h-faq">자주 묻는 질문</h2></div>
+        <div class="accordion">
+          <details class="accordion__item" name="faq"><summary>지금 결제하나요?</summary><div class="accordion__body">아니요. 신청만 받습니다. 결제 안내는 2월 1일에 보내 드리고, 안내받은 뒤 결제하지 않으면 자동으로 취소됩니다.</div></details>
+          <details class="accordion__item" name="faq"><summary>취소할 수 있나요?</summary><div class="accordion__body">결제 전에는 언제든, 결제 후에는 발송 전까지 전액 환불합니다.</div></details>
+          <details class="accordion__item" name="faq"><summary>언제 받나요?</summary><div class="accordion__body">2027년 3월 둘째 주 발송 예정입니다. 늦어지면 문자로 알리고, 원하시면 환불합니다.</div></details>
+          <details class="accordion__item" name="faq"><summary>사양이 바뀔 수 있나요?</summary><div class="accordion__body">생산 전 시제품 기준이라 색감과 무게가 조금 다를 수 있습니다. 큰 변경은 미리 알립니다.</div></details>
+          <details class="accordion__item" name="faq"><summary>식기세척기에 넣어도 되나요?</summary><div class="accordion__body">뚜껑은 가능하고, 본체는 손세척을 권합니다.</div></details>
+        </div>
+      </div>
+    </section>
+    <section class="section section--subdued" id="apply" aria-labelledby="h-apply">
+      <div class="container contact">
+        <div class="section-heading" style="margin-bottom: 0;">
+          <span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4zM4 7l8 6 8-6"/></svg></span><p class="section-heading__eyebrow">1월 31일(일) 마감</p>
+          <h2 class="section-heading__title" id="h-apply">지금은 결제 없이 예약만</h2>
+          <p class="section-heading__desc">2월 1일에 결제 안내를 문자로 보냅니다.</p>
+          <p>전화 상담 <a href="tel:000-0000-0000">000-0000-0000</a> (평일 10:00~18:00, 가상 번호)</p>
+        </div>
+        <form class="contact__form" id="apply-form" method="post" action="" data-validate>
+          <div class="field">
+            <label class="field__label" for="a-name">이름</label>
+            <input class="field__input field__input--xl" id="a-name" name="name" autocomplete="name" required data-error="이름을 입력해 주세요.">
+            <p class="field__error" id="a-name-err" hidden></p>
+          </div>
+          <div class="field">
+            <label class="field__label" for="a-phone">연락처</label>
+            <input class="field__input field__input--xl" id="a-phone" name="phone" type="tel" autocomplete="tel" inputmode="numeric" required pattern="[0-9\- ]{9,13}" data-error="숫자로 입력해 주세요. 예: 010-1234-5678">
+            <p class="field__error" id="a-phone-err" hidden></p>
+          </div>
+          <div class="field">
+            <label class="field__label" for="a-work">원하는 구성과 색 <span class="text-subdued">(선택)</span></label>
+            <textarea class="field__input" id="a-work" name="work"></textarea>
+          </div>
+          <div class="field">
+            <label class="check"><input type="checkbox" id="a-agree" name="agree" required data-error="동의해야 신청할 수 있습니다."> 개인정보 수집·이용에 동의합니다 (필수)</label>
+            <p class="field__error" id="a-agree-err" hidden></p>
+            <p class="field__help">수집 항목: 이름, 연락처, 선택한 구성 · 목적: 예약 안내 · 보관: 발송 완료 후 3개월. 동의하지 않을 수 있으며, 그 경우 신청이 어렵습니다.</p>
+          </div>
+          <button class="btn btn--solid btn--xl btn--block" type="submit">사전예약 신청하기</button>
+          <div class="alert alert--info" id="apply-note" role="status" hidden>예시 화면이라 입력한 내용은 전송되지 않았습니다.</div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__top">
+        <div class="site-footer__brand">
+          <a class="site-header__logo" href="#main">모락</a>
+          <p>디자인 가이드 적용을 보여 주는 <strong>가상 브랜드</strong>입니다. 제품, 수치, 가격, 일정, 연락처는 모두 지어낸 것입니다.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <aside class="cta-bar" aria-label="예약 바로가기" data-show-after="#top">
+    <div class="container cta-bar__inner">
+      <p class="cta-bar__text">모락 · 1월 31일 마감</p>
+      <a class="btn btn--solid" href="#apply">사전예약</a>
+    </div>
+  </aside>
+
+  <script>
+    // 예시 화면: 히어로 3가지 비교. 주소 뒤에 ?hero=countdown 또는 ?hero=slide 로도 연다.
+    (() => {
+      const hero = document.getElementById('top');
+      const buttons = [...document.querySelectorAll('[data-hero]')];
+      const show = (name) => {
+        hero.className = ('hero ' + name).trim();
+        buttons.forEach((b) => {
+          const on = b.dataset.hero === name;
+          b.setAttribute('aria-pressed', String(on));
+          b.classList.toggle('btn--soft', on);
+          b.classList.toggle('btn--ghost', !on);
+        });
+      };
+      buttons.forEach((b) => b.addEventListener('click', () => show(b.dataset.hero)));
+      const asked = 'hero--' + new URLSearchParams(location.search).get('hero');
+      if (buttons.some((b) => b.dataset.hero === asked)) show(asked);
+    })();
+
+    // 예시 화면: 검사를 통과해도 전송하지 않는다.
+    document.addEventListener('DOMContentLoaded', () => {
+      document.getElementById('apply-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        document.getElementById('apply-note').hidden = false;
+      });
+    });
+  </script>
+</body>
+</html>

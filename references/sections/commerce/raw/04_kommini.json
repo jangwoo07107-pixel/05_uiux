@@ -1,0 +1,381 @@
+{
+  "390": {
+    "title": "콤미니 KOMMINI",
+    "pageHeight": 4124,
+    "header": {
+      "height": 86,
+      "position": "absolute",
+      "buttons": [],
+      "visibleLinks": [
+        "오늘 출고 마감까지 03:19:29",
+        "지금 전 상품 무료배송",
+        "오늘 출고 마감까지 03:19:29",
+        "노리 시카",
+        "트리오",
+        "PDRN"
+      ]
+    },
+    "menu": [
+      {
+        "label": "SHOP",
+        "sub": [
+          "SHOP"
+        ]
+      },
+      {
+        "label": "ABOUT",
+        "sub": [
+          "ABOUT"
+        ]
+      },
+      {
+        "label": "COMMUNITY",
+        "sub": [
+          "COMMUNITY"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "order": 1,
+        "top": 42,
+        "height": 583,
+        "bg": "#ffffff",
+        "title": "",
+        "titleSize": "",
+        "titleFont": "",
+        "buttons": [],
+        "images": 4,
+        "cards": 4,
+        "inputs": 0
+      },
+      {
+        "order": 2,
+        "top": 665,
+        "height": 467,
+        "bg": "#ffffff",
+        "title": "Most Loved",
+        "titleSize": "22px",
+        "titleFont": "Red Hat Display",
+        "buttons": [
+          "VIEW ALL"
+        ],
+        "images": 16,
+        "cards": 4,
+        "inputs": 4
+      },
+      {
+        "order": 3,
+        "top": 1172,
+        "height": 787,
+        "bg": "#ffffff",
+        "title": "Onigiri Nori Cica Pore Calming Gel Patch",
+        "titleSize": "24px",
+        "titleFont": "Red Hat Display",
+        "buttons": [],
+        "images": 2,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 4,
+        "top": 1999,
+        "height": 721,
+        "bg": "#ffffff",
+        "title": "All Products",
+        "titleSize": "22px",
+        "titleFont": "Red Hat Display",
+        "buttons": [
+          "VIEW ALL"
+        ],
+        "images": 16,
+        "cards": 4,
+        "inputs": 4
+      },
+      {
+        "order": 5,
+        "top": 2760,
+        "height": 210,
+        "bg": "#ffffff",
+        "title": "Follow Us",
+        "titleSize": "22px",
+        "titleFont": "Red Hat Display",
+        "buttons": [
+          "@kommini.everyday"
+        ],
+        "images": 6,
+        "cards": 6,
+        "inputs": 0
+      },
+      {
+        "order": 6,
+        "top": 3010,
+        "height": 675,
+        "bg": "#d2e7c6",
+        "title": "On It Get It",
+        "titleSize": "22px",
+        "titleFont": "Red Hat Display",
+        "buttons": [
+          "VIEW ALL"
+        ],
+        "images": 4,
+        "cards": 4,
+        "inputs": 4
+      }
+    ],
+    "footer": {
+      "height": 289,
+      "bg": "#f8f8f8",
+      "has": {
+        "사업자등록번호": true,
+        "대표자": true,
+        "주소": true,
+        "전화": true,
+        "개인정보처리방침": false,
+        "이용약관": false,
+        "통신판매업": true,
+        "원격평생교육원": false
+      },
+      "links": [
+        "BRAND",
+        "GUIDE",
+        "AGREEMENT",
+        "PRIVACY",
+        "INSTAGRAM",
+        "[사업자정보확인]",
+        "Developed by MaengSt"
+      ]
+    },
+    "colors": {
+      "text": [
+        "#000000 ×45",
+        "#0a0a0a ×39",
+        "#737373 ×20",
+        "#bbbbbb ×8",
+        "#999999 ×4",
+        "#ffffff ×2",
+        "#949494 ×1"
+      ],
+      "bg": [
+        "#d2e7c6 ×20",
+        "#ffffff ×17",
+        "#f8f8f8 ×17",
+        "#0a0a0a ×4",
+        "#ffffff(0.62) ×3",
+        "#000000(0.3) ×1"
+      ],
+      "button": [
+        "#f8f8f8 ×12",
+        "#ffffff ×8",
+        "#d2e7c6 ×2",
+        "#ffffff(0.62) ×2"
+      ]
+    },
+    "fonts": {
+      "all": [
+        "Red Hat Display ×115",
+        "Pretendard ×4"
+      ],
+      "heading": null,
+      "bodySize": [
+        "12px ×42",
+        "11px ×32",
+        "13px ×12",
+        "14px ×11"
+      ]
+    }
+  },
+  "1440": {
+    "title": "콤미니 KOMMINI",
+    "pageHeight": 5241,
+    "header": {
+      "height": 130,
+      "position": "fixed",
+      "buttons": [],
+      "visibleLinks": [
+        "WELCOME TO KOMMINI",
+        "WELCOME TO KOMMINI",
+        "WELCOME TO KOMMINI",
+        "SHOP",
+        "ABOUT",
+        "COMMUNITY",
+        "0",
+        "노리 시카",
+        "트리오",
+        "PDRN"
+      ]
+    },
+    "menu": [
+      {
+        "label": "SHOP",
+        "sub": [
+          "SHOP"
+        ]
+      },
+      {
+        "label": "ABOUT",
+        "sub": [
+          "ABOUT"
+        ]
+      },
+      {
+        "label": "COMMUNITY",
+        "sub": [
+          "COMMUNITY"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "order": 1,
+        "top": 170,
+        "height": 761,
+        "bg": "#ffffff",
+        "title": "",
+        "titleSize": "",
+        "titleFont": "",
+        "buttons": [],
+        "images": 14,
+        "cards": 12,
+        "inputs": 0
+      },
+      {
+        "order": 2,
+        "top": 981,
+        "height": 657,
+        "bg": "#ffffff",
+        "title": "Most Loved",
+        "titleSize": "28px",
+        "titleFont": "Red Hat Display",
+        "buttons": [
+          "VIEW ALL"
+        ],
+        "images": 8,
+        "cards": 4,
+        "inputs": 4
+      },
+      {
+        "order": 3,
+        "top": 1738,
+        "height": 736,
+        "bg": "#ffffff",
+        "title": "Onigiri Nori Cica Pore Calming Gel Patch",
+        "titleSize": "24px",
+        "titleFont": "Red Hat Display",
+        "buttons": [],
+        "images": 2,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 4,
+        "top": 2575,
+        "height": 657,
+        "bg": "#ffffff",
+        "title": "All Products",
+        "titleSize": "28px",
+        "titleFont": "Red Hat Display",
+        "buttons": [
+          "VIEW ALL"
+        ],
+        "images": 8,
+        "cards": 4,
+        "inputs": 4
+      },
+      {
+        "order": 5,
+        "top": 3332,
+        "height": 577,
+        "bg": "#f8f8f8",
+        "title": "Follow Us",
+        "titleSize": "24px",
+        "titleFont": "Red Hat Display",
+        "buttons": [
+          "@kommini.everyday"
+        ],
+        "images": 6,
+        "cards": 6,
+        "inputs": 0
+      },
+      {
+        "order": 6,
+        "top": 4009,
+        "height": 932,
+        "bg": "#d2e7c6",
+        "title": "On It Get It",
+        "titleSize": "24px",
+        "titleFont": "Red Hat Display",
+        "buttons": [
+          "VIEW ALL"
+        ],
+        "images": 4,
+        "cards": 4,
+        "inputs": 4
+      }
+    ],
+    "footer": {
+      "height": 180,
+      "bg": "#f8f8f8",
+      "has": {
+        "사업자등록번호": true,
+        "대표자": true,
+        "주소": true,
+        "전화": true,
+        "개인정보처리방침": false,
+        "이용약관": false,
+        "통신판매업": true,
+        "원격평생교육원": false
+      },
+      "links": [
+        "BRAND",
+        "GUIDE",
+        "AGREEMENT",
+        "PRIVACY",
+        "INSTAGRAM",
+        "[사업자정보확인]",
+        "Developed by MaengSt"
+      ]
+    },
+    "colors": {
+      "text": [
+        "#000000 ×48",
+        "#0a0a0a ×31",
+        "#737373 ×12",
+        "#525252 ×8",
+        "#bbbbbb ×8",
+        "#999999 ×7",
+        "#ffffff ×1",
+        "#949494 ×1"
+      ],
+      "bg": [
+        "#f8f8f8 ×21",
+        "#d2e7c6 ×19",
+        "#ffffff ×9",
+        "#0a0a0a ×4",
+        "#ffffff(0.85) ×2",
+        "#222222 ×1"
+      ],
+      "button": [
+        "#f8f8f8 ×12",
+        "#ffffff(0.85) ×2",
+        "#d2e7c6 ×1"
+      ]
+    },
+    "fonts": {
+      "all": [
+        "Red Hat Display ×114",
+        "Pretendard ×2"
+      ],
+      "heading": null,
+      "bodySize": [
+        "14px ×59",
+        "18px ×23",
+        "16px ×17",
+        "12px ×8"
+      ]
+    }
+  },
+  "name": "04_kommini",
+  "url": "https://kommini.com/",
+  "scannedAt": "2026-12-24T11:40:05.720Z"
+}

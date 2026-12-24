@@ -136,3 +136,24 @@
     });
   });
 })();
+
+/* 넘기는 배너: <div data-carousel> 안에 .carousel__track, [data-slide="-1|1"], [data-slide-now]. 자동 넘김 없음 */
+document.querySelectorAll('[data-carousel]').forEach((root) => {
+  const track = root.querySelector('.carousel__track');
+  const now = root.querySelector('[data-slide-now]');
+  const index = () => Math.round(track.scrollLeft / (track.clientWidth || 1));
+  root.querySelectorAll('[data-slide]').forEach((b) => b.addEventListener('click', () => {
+    const n = track.children.length;
+    const next = (index() + Number(b.dataset.slide) + n) % n;
+    track.scrollTo({ left: next * (track.clientWidth + parseFloat(getComputedStyle(track).columnGap || 0)) });
+  }));
+  track.addEventListener('scroll', () => { if (now) now.textContent = Math.min(index() + 1, track.children.length); }, { passive: true });
+});
+
+/* 마감까지 남은 날: <span data-countdown="2027-01-31">. HTML에는 날짜를 적어 둔다 */
+document.querySelectorAll('[data-countdown]').forEach((el) => {
+  const [y, m, d] = el.dataset.countdown.split('-').map(Number);
+  const today = new Date();
+  const left = Math.round((Date.UTC(y, m - 1, d) - Date.UTC(today.getFullYear(), today.getMonth(), today.getDate())) / 86400000);
+  el.textContent = left > 0 ? 'D-' + left : left === 0 ? '오늘 마감' : '마감';
+});

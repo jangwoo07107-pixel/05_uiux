@@ -1,0 +1,358 @@
+{
+  "390": {
+    "title": "칼로커트 : : Kalokut",
+    "pageHeight": 7760,
+    "header": {
+      "height": 80,
+      "position": "fixed",
+      "buttons": [],
+      "visibleLinks": [
+        "0"
+      ]
+    },
+    "menu": [],
+    "sections": [
+      {
+        "order": 1,
+        "top": 0,
+        "height": 819,
+        "bg": "#ffffff",
+        "title": "",
+        "titleSize": "",
+        "titleFont": "",
+        "buttons": [],
+        "images": 4,
+        "cards": 4,
+        "inputs": 0
+      },
+      {
+        "order": 2,
+        "top": 819,
+        "height": 844,
+        "bg": "#ffffff",
+        "title": "필요한 만큼 나에게 맞는 구성으로",
+        "titleSize": "32px",
+        "titleFont": "Pretendard",
+        "buttons": [],
+        "images": 42,
+        "cards": 42,
+        "inputs": 0
+      },
+      {
+        "order": 3,
+        "top": 1663,
+        "height": 844,
+        "bg": "#000000",
+        "title": "",
+        "titleSize": "",
+        "titleFont": "",
+        "buttons": [],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 4,
+        "top": 4364,
+        "height": 192,
+        "bg": "#ffffff",
+        "title": "WHATS YOUR KALOKUT WHATS YOUR KALOKUT WHATS YOUR K",
+        "titleSize": "13px",
+        "titleFont": "Pretendard",
+        "buttons": [],
+        "images": 0,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 5,
+        "top": 4556,
+        "height": 759,
+        "bg": "#ffffff",
+        "title": "나에게 맞는 칼로커트는?",
+        "titleSize": "32px",
+        "titleFont": "Pretendard",
+        "buttons": [
+          "BUY NOW"
+        ],
+        "images": 4,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 6,
+        "top": 5316,
+        "height": 707,
+        "bg": "#ffffff",
+        "title": "각자의 일상에서 이어지고 있는 칼로커트",
+        "titleSize": "32px",
+        "titleFont": "Pretendard",
+        "buttons": [
+          "한달반째 복용 후 총3키로 빠졌어요.",
+          "말해뭐해 칼로커트 정말최고입니다 다들",
+          "한참 고민하다 골랐는데 지금은 하나도",
+          "복용한지 한달 좀 넘었고 한달분 재구"
+        ],
+        "images": 20,
+        "cards": 10,
+        "inputs": 0
+      },
+      {
+        "order": 7,
+        "top": 6023,
+        "height": 844,
+        "bg": "#ffffff",
+        "title": "칼로커트가 전하는 브랜드 스토리",
+        "titleSize": "32px",
+        "titleFont": "Pretendard",
+        "buttons": [
+          "VIEW MORE"
+        ],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      }
+    ],
+    "footer": {
+      "height": 809,
+      "bg": "#ffffff",
+      "has": {
+        "사업자등록번호": true,
+        "대표자": true,
+        "주소": true,
+        "전화": true,
+        "개인정보처리방침": false,
+        "이용약관": true,
+        "통신판매업": true,
+        "원격평생교육원": false
+      },
+      "links": [
+        "이용약관",
+        "개인정보취급방침",
+        "이용안내",
+        "[사업자정보확인]"
+      ]
+    },
+    "colors": {
+      "text": [
+        "#f30164 ×132",
+        "#ffffff ×128",
+        "#999999 ×65",
+        "#000000 ×58",
+        "#000000(0.6) ×10",
+        "#000000(0.8) ×1",
+        "#000000(0.3) ×1"
+      ],
+      "bg": [
+        "#000000(0.3) ×21",
+        "#f6f6f6 ×20",
+        "#ffffff ×14",
+        "#000000 ×4",
+        "#999999 ×4",
+        "#d9d9d9 ×2",
+        "#f30164 ×2"
+      ],
+      "button": [
+        "#f6f6f6 ×20",
+        "#ffffff ×2",
+        "#f30164 ×1",
+        "#d9d9d9 ×1"
+      ]
+    },
+    "fonts": {
+      "all": [
+        "Montserrat ×261",
+        "Pretendard ×134"
+      ],
+      "heading": "Pretendard",
+      "bodySize": [
+        "64px ×256",
+        "12px ×70",
+        "14px ×47",
+        "32px ×6"
+      ]
+    }
+  },
+  "1440": {
+    "title": "칼로커트 : : Kalokut",
+    "pageHeight": 7678,
+    "header": {
+      "height": 80,
+      "position": "fixed",
+      "buttons": [],
+      "visibleLinks": [
+        "ALL",
+        "칼로커트",
+        "부스터워터",
+        "EVENT",
+        "로그인",
+        "회원가입",
+        "0"
+      ]
+    },
+    "menu": [],
+    "sections": [
+      {
+        "order": 1,
+        "top": 0,
+        "height": 900,
+        "bg": "#ffffff",
+        "title": "",
+        "titleSize": "",
+        "titleFont": "",
+        "buttons": [],
+        "images": 18,
+        "cards": 18,
+        "inputs": 0
+      },
+      {
+        "order": 2,
+        "top": 900,
+        "height": 900,
+        "bg": "#ffffff",
+        "title": "필요한 만큼 나에게 맞는 구성으로",
+        "titleSize": "62px",
+        "titleFont": "Pretendard",
+        "buttons": [],
+        "images": 42,
+        "cards": 42,
+        "inputs": 0
+      },
+      {
+        "order": 3,
+        "top": 1800,
+        "height": 900,
+        "bg": "#000000",
+        "title": "",
+        "titleSize": "",
+        "titleFont": "",
+        "buttons": [],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 4,
+        "top": 4680,
+        "height": 302,
+        "bg": "#ffffff",
+        "title": "WHATS YOUR KALOKUT WHATS YOUR KALOKUT WHATS YOUR K",
+        "titleSize": "13px",
+        "titleFont": "Pretendard",
+        "buttons": [],
+        "images": 0,
+        "cards": 4,
+        "inputs": 0
+      },
+      {
+        "order": 5,
+        "top": 4982,
+        "height": 829,
+        "bg": "#ffffff",
+        "title": "나에게 맞는 칼로커트는?",
+        "titleSize": "48px",
+        "titleFont": "Pretendard",
+        "buttons": [
+          "BUY NOW"
+        ],
+        "images": 4,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 6,
+        "top": 5811,
+        "height": 847,
+        "bg": "#ffffff",
+        "title": "각자의 일상에서 이어지고 있는 칼로커트",
+        "titleSize": "48px",
+        "titleFont": "Pretendard",
+        "buttons": [
+          "한달반째 복용 후 총3키로 빠졌어요.",
+          "말해뭐해 칼로커트 정말최고입니다 다들",
+          "한참 고민하다 골랐는데 지금은 하나도",
+          "복용한지 한달 좀 넘었고 한달분 재구"
+        ],
+        "images": 20,
+        "cards": 10,
+        "inputs": 0
+      },
+      {
+        "order": 7,
+        "top": 6658,
+        "height": 520,
+        "bg": "#ffffff",
+        "title": "칼로커트가 전하는 브랜드 스토리",
+        "titleSize": "48px",
+        "titleFont": "Pretendard",
+        "buttons": [
+          "VIEW MORE"
+        ],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      }
+    ],
+    "footer": {
+      "height": 501,
+      "bg": "#ffffff",
+      "has": {
+        "사업자등록번호": true,
+        "대표자": true,
+        "주소": true,
+        "전화": true,
+        "개인정보처리방침": false,
+        "이용약관": true,
+        "통신판매업": true,
+        "원격평생교육원": false
+      },
+      "links": [
+        "이용약관",
+        "개인정보취급방침",
+        "이용안내",
+        "[사업자정보확인]"
+      ]
+    },
+    "colors": {
+      "text": [
+        "#f30164 ×132",
+        "#ffffff ×128",
+        "#000000 ×65",
+        "#999999 ×62",
+        "#000000(0.6) ×10",
+        "#000000(0.8) ×1",
+        "#000000(0.3) ×1"
+      ],
+      "bg": [
+        "#000000(0.3) ×21",
+        "#f6f6f6 ×20",
+        "#ffffff ×12",
+        "#000000 ×3",
+        "#f30164 ×1",
+        "#d9d9d9 ×1"
+      ],
+      "button": [
+        "#f6f6f6 ×20",
+        "#ffffff ×2",
+        "#f30164 ×1",
+        "#d9d9d9 ×1"
+      ]
+    },
+    "fonts": {
+      "all": [
+        "Montserrat ×267",
+        "Pretendard ×132"
+      ],
+      "heading": "Pretendard",
+      "bodySize": [
+        "88px ×256",
+        "12px ×60",
+        "14px ×55",
+        "47.9952px ×7"
+      ]
+    }
+  },
+  "name": "05_kalokut",
+  "url": "https://kalokut-k.com/",
+  "scannedAt": "2026-12-24T11:40:30.045Z"
+}

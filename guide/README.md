@@ -26,7 +26,7 @@ KRDS(공공), 토스(국내 서비스), Stripe(해외 B2B)를 분석해서 만�
 | `components\components.js` | 모바일 메뉴, 모달, 탭, 토스트, 입력 검사 동작 (`components\interactive.md`) |
 | `foundations\*.md` | 색상, **컬러 조합**, 글자, **무료 웹폰트**, 여백·레이아웃, 모서리·그림자 설명과 이유 |
 | `components\*.md` | 컴포넌트별 사용 규칙과 HTML 예시 |
-| `patterns\` | 섹션 22종(`sections\`, `sections.css`) + **홈페이지 유형별 구성**(`page-types.md`) + 업종 가이드(교육, B2B·SaaS) |
+| `patterns\` | 섹션 22종(`sections\`, `sections.css`) + **홈페이지 유형별 구성**(`page-types.md`) + 업종 가이드(교육, B2B·SaaS, 커머스) |
 | `starter\landing.html` | 새 프로젝트 시작 화면 (섹션을 모두 담은 랜딩) |
 | `admin\` | **관리자 가이드**: 업무용 14px·36px 높이·촘촘함 3단계, `admin.css`, 화면 템플릿 7종 (`admin\README.md`) |
 

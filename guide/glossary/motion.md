@@ -61,6 +61,7 @@
 | 비교 막대 | Bar Grow | `.bars` | **추가** |
 | 제품 화면 | Scroll expand (`view()` timeline) | `hero--expand` | **추가** (지원 브라우저만) |
 | 아코디언 | Expand / Collapse | `.accordion` | 있음 |
+| 페이지 안 이동 | Smooth Scroll | `motion.css` (자동) | **추가** |
 | 숫자 | Count-up | `data-countup` | 있음 |
 
 **쓰지 않기로 한 것(기본값)**: Scrolljacking, 커스텀 커서, Glitch·Distortion, 멈춤 버튼 없는 Marquee. 필요한 프로젝트가 생기면 다시 봅니다.

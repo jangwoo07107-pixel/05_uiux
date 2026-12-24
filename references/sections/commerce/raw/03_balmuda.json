@@ -1,0 +1,334 @@
+{
+  "390": {
+    "title": "BALMUDA | 발뮤다",
+    "pageHeight": 5828,
+    "header": {
+      "height": 61,
+      "position": "static",
+      "buttons": [],
+      "visibleLinks": [
+        "전체카테고리",
+        "Home",
+        "Products",
+        "About",
+        "Support",
+        "Store"
+      ]
+    },
+    "menu": [
+      {
+        "label": "Home",
+        "sub": [
+          "Home"
+        ]
+      },
+      {
+        "label": "Products",
+        "sub": [
+          "Products"
+        ]
+      },
+      {
+        "label": "About",
+        "sub": [
+          "About"
+        ]
+      },
+      {
+        "label": "Support",
+        "sub": [
+          "Support"
+        ]
+      },
+      {
+        "label": "Store",
+        "sub": [
+          "Store"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "order": 1,
+        "top": 529,
+        "height": 2369,
+        "bg": "#ffffff",
+        "title": "나에게 맞는 Toaster 찾기",
+        "titleSize": "18px",
+        "titleFont": "Open Sans",
+        "buttons": [],
+        "images": 0,
+        "cards": 6,
+        "inputs": 0
+      },
+      {
+        "order": 2,
+        "top": 2915,
+        "height": 248,
+        "bg": "#ffffff",
+        "title": "발뮤다 서비스센터",
+        "titleSize": "18px",
+        "titleFont": "Open Sans",
+        "buttons": [
+          "발뮤다 서비스센터 02 ) 710-4",
+          "챗봇 상담 채널톡으로 궁금한 점을 해"
+        ],
+        "images": 0,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 3,
+        "top": 3208,
+        "height": 413,
+        "bg": "#f8f8f8",
+        "title": "News",
+        "titleSize": "21px",
+        "titleFont": "Open Sans",
+        "buttons": [
+          "최신 정보 및 안내",
+          "중요한 안내사항"
+        ],
+        "images": 0,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 4,
+        "top": 3621,
+        "height": 364,
+        "bg": "#ffffff",
+        "title": "유튜브, 인스타그램, 네이버 블로그, 페이스북 공식 계정 안내",
+        "titleSize": "13px",
+        "titleFont": "Open Sans",
+        "buttons": [
+          "자세히"
+        ],
+        "images": 4,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 5,
+        "top": 3985,
+        "height": 220,
+        "bg": "#ffffff",
+        "title": "발뮤다 스토리, 회원 한정 특별 혜택, 스토어 이벤트 정보 등을 전달합니다. 구독하기",
+        "titleSize": "17px",
+        "titleFont": "Open Sans",
+        "buttons": [
+          "구독하기"
+        ],
+        "images": 0,
+        "cards": 0,
+        "inputs": 0
+      }
+    ],
+    "footer": {
+      "height": 92,
+      "bg": "#333333",
+      "has": {
+        "사업자등록번호": false,
+        "대표자": false,
+        "주소": false,
+        "전화": false,
+        "개인정보처리방침": false,
+        "이용약관": false,
+        "통신판매업": false,
+        "원격평생교육원": false
+      },
+      "links": []
+    },
+    "colors": {
+      "text": [
+        "#999999 ×49",
+        "#333333 ×11",
+        "#666666 ×6",
+        "#222222 ×6",
+        "#039be5 ×6",
+        "#cccccc ×6",
+        "#000000 ×4",
+        "#bbbbbb ×3"
+      ],
+      "bg": [
+        "#ffffff ×13",
+        "#000000 ×4",
+        "#333333 ×2",
+        "#000000(0.8) ×1",
+        "#f8f8f8 ×1",
+        "#999999 ×1"
+      ],
+      "button": [
+        "#ffffff ×3",
+        "#999999 ×1"
+      ]
+    },
+    "fonts": {
+      "all": [
+        "Open Sans ×95"
+      ],
+      "heading": "Open Sans",
+      "bodySize": [
+        "12px ×37",
+        "14px ×36",
+        "18px ×8",
+        "16px ×5"
+      ]
+    }
+  },
+  "1440": {
+    "title": "BALMUDA | 발뮤다",
+    "pageHeight": 3936,
+    "header": {
+      "height": 100,
+      "position": "static",
+      "buttons": [],
+      "visibleLinks": [
+        "Home",
+        "Products",
+        "About",
+        "Support"
+      ]
+    },
+    "menu": [
+      {
+        "label": "Home",
+        "sub": [
+          "Home"
+        ]
+      },
+      {
+        "label": "Products",
+        "sub": [
+          "Products"
+        ]
+      },
+      {
+        "label": "About",
+        "sub": [
+          "About"
+        ]
+      },
+      {
+        "label": "Support",
+        "sub": [
+          "Support"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "order": 1,
+        "top": 965,
+        "height": 879,
+        "bg": "#ffffff",
+        "title": "나에게 맞는 Toaster 찾기",
+        "titleSize": "18px",
+        "titleFont": "Open Sans",
+        "buttons": [],
+        "images": 0,
+        "cards": 6,
+        "inputs": 0
+      },
+      {
+        "order": 2,
+        "top": 2050,
+        "height": 331,
+        "bg": "#ffffff",
+        "title": "News",
+        "titleSize": "26px",
+        "titleFont": "Open Sans",
+        "buttons": [
+          "최신 정보 및 안내",
+          "중요한 안내사항"
+        ],
+        "images": 0,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 3,
+        "top": 2381,
+        "height": 231,
+        "bg": "#ffffff",
+        "title": "공식 계정 유튜브, 인스타그램, 네이버 블로그, 페이스북 공식 계정 안내 제품등록 구매한 ",
+        "titleSize": "16px",
+        "titleFont": "Open Sans",
+        "buttons": [
+          "자세히"
+        ],
+        "images": 4,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 4,
+        "top": 2612,
+        "height": 418,
+        "bg": "#ffffff",
+        "title": "발뮤다 스토리, 회원 한정 특별 혜택, 스토어 이벤트 정보 등을 전달합니다. 구독하기",
+        "titleSize": "17px",
+        "titleFont": "Open Sans",
+        "buttons": [
+          "구독하기"
+        ],
+        "images": 0,
+        "cards": 0,
+        "inputs": 0
+      }
+    ],
+    "footer": {
+      "height": 0,
+      "bg": "#333333",
+      "has": {
+        "사업자등록번호": false,
+        "대표자": false,
+        "주소": false,
+        "전화": false,
+        "개인정보처리방침": false,
+        "이용약관": false,
+        "통신판매업": false,
+        "원격평생교육원": false
+      },
+      "links": []
+    },
+    "colors": {
+      "text": [
+        "#999999 ×51",
+        "#333333 ×11",
+        "#222222 ×6",
+        "#cccccc ×6",
+        "#000000 ×4",
+        "#ffffff ×2",
+        "#9a9a9a ×2",
+        "#bbbbbb ×1"
+      ],
+      "bg": [
+        "#ffffff ×7",
+        "#000000 ×4",
+        "#333333 ×2",
+        "#202020 ×1",
+        "#999999 ×1"
+      ],
+      "button": [
+        "#ffffff ×3",
+        "#999999 ×1"
+      ]
+    },
+    "fonts": {
+      "all": [
+        "Open Sans ×83"
+      ],
+      "heading": "Open Sans",
+      "bodySize": [
+        "14px ×35",
+        "13px ×28",
+        "18px ×8",
+        "16px ×3"
+      ]
+    }
+  },
+  "name": "03_balmuda",
+  "url": "https://www.balmuda.co.kr/",
+  "scannedAt": "2026-12-24T11:38:28.067Z"
+}

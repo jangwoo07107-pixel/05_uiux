@@ -72,6 +72,13 @@
 
 ## 변경 기록
 
+### 2026-12-24 (커머스 · 사전예약 · 펀딩 업종 v1.0)
+
+- 관찰 5곳(메인 화면): 29CM, 탬버린즈, 발뮤다, 콤미니, 칼로커트
+- `commerce-homepage.md`, `commerce-landing.md`, 가상 사전예약 랜딩 `showcase\commerce-landing.html`
+- 히어로 `hero--shelf`, `hero--countdown`, `hero--slide`. `components.js`에 `data-carousel`(자동 넘김 없음), `data-countdown`
+- 남은 것: 사전예약·펀딩 페이지, 상품 상세·결제 화면 관찰
+
 ### 2026-12-24 (아이콘)
 
 - `guide\foundations\icons.md`, `.icon`·`.icon-tile` 추가. B2B 랜딩의 섹션 제목, 탭, 카드에 적용
