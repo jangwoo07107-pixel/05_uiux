@@ -12,7 +12,16 @@
 | 폴더 | 내용 | 양식 |
 |---|---|---|
 | `sections\` | 섹션 하나씩 정의 (예: `hero.md`, `testimonial.md`) | `sections\_template.md` |
-| `industries\` | 업종별 페이지 구성 순서 (예: `education.md`) | `industries\_template.md` |
+| `industries\` | 업종별 **홈페이지**(메뉴 구조 + 메인·하위 페이지 섹션)와 **랜딩페이지**(한 페이지 설득 흐름)를 따로 정리 (예: `education-homepage.md`, `education-landing.md`) | `industries\_template-homepage.md`, `industries\_template-landing.md` |
+
+### 홈페이지와 랜딩페이지의 차이
+| | 홈페이지 | 랜딩페이지 |
+|---|---|---|
+| 페이지 | 여러 개 | 한 개 |
+| 메뉴 | 있음 (핵심은 메뉴 구조) | 없거나 최소 |
+| 목표 | 여러 가지 (알아보기, 비교, 문의, 로그인) | **하나** (신청, 상담, 구매) |
+| 방문 경로 | 검색, 직접 입력 | 광고, SNS, 문자 링크 |
+| 섹션 순서 원리 | 많이 찾는 정보 순 | 설득 흐름 순 (관심 → 신뢰 → 확신 → 행동) |
 
 관찰 기록(원재료)은 `references\sections\`에 따로 둡니다. references는 "본 것", guide는 "정한 것"입니다.
 
@@ -40,10 +49,14 @@
 
 | 순서 | 업종 | 파일 | 연결된 프로젝트 |
 |---|---|---|---|
-| 1 | 교육 (강의·학원·온라인 교육) | `education.md` | 01_ybedu-landing |
-| 2 | 창업·컨설팅 | `startup.md` | 03_changup4u-site |
-| 3 | B2B·파트너 모집 | `b2b.md` | 02_ybpartner-site |
+| 1 | 교육 (강의·학원·온라인 교육) | `education-homepage.md`, `education-landing.md` | 01_ybedu-landing |
+| 2 | 창업·컨설팅 | `startup-homepage.md`, `startup-landing.md` | 03_changup4u-site |
+| 3 | B2B·파트너 모집 | `b2b-homepage.md`, `b2b-landing.md` | 02_ybpartner-site |
 | 4 | (필요하면 추가) | | |
 
-## 진행 시점
-토스·Stripe 분석을 마치고 guide 1~2층을 확정한 다음에 시작합니다 (2026-12-24 결정).
+업종마다 3~5곳을 보고, 사이트를 볼 때 **메뉴 구조, 섹션, 색 조합, 글꼴을 한 번에** 기록합니다.
+
+## 진행 시점과 순서 (2026-12-24 결정)
+1. 1층 보강: 무료 웹폰트(`guide\foundations\fonts.md`) → 컬러 조합(`guide\foundations\color-combinations.md`)
+2. 업종 분석: 교육 → 창업 → B2B (업종마다 홈페이지 + 랜딩)
+3. 상시: 숏츠·SNS 요령 기록과 검증 (`references\trends\`), 통과한 것만 반영

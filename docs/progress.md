@@ -19,10 +19,18 @@
 | 추출 스크립트 | `.claude\skills\extract-design-system\scripts\extract.js` |
 
 ## 다음 할 일
-1. 쇼케이스 직접 열어 보기 (VS Code → `showcase\index.html` 우클릭 → Open with Live Server)
-2. 업종별 섹션 분석 시작 (3층, `guide\patterns\README.md`의 순서: 교육 → 창업 → B2B)
-3. 7단계: 01~04 프로젝트 중 하나에 가이드 적용해 보기 (추천: 01_ybedu-landing, 교육 섹션 분석과 함께)
-4. 필요해지면: 모달, 탭, 아코디언(FAQ) 컴포넌트 추가, 다크 모드
+1. 무료 웹폰트 정리 → `guide\foundations\fonts.md` (라이선스·한글 지원·굵기 확인, 제목+본문 조합 추천)
+2. 컬러 조합 → `guide\foundations\color-combinations.md` + `tokens.css` 브랜드 세트 추가 (대비 검사 통과 필수)
+3. 업종별 분석: 교육 → 창업 → B2B, 업종마다 홈페이지(메뉴·섹션) + 랜딩(섹션) 각 3~5곳
+4. 상시: 숏츠·SNS 요령 기록·검증 (`references\trends\tips.md`)
+5. 7단계: 01_ybedu-landing에 가이드 적용 (교육 분석 뒤)
+6. 필요해지면: 모달, 탭, 아코디언(FAQ) 컴포넌트, 다크 모드
+
+## 지금까지 정한 것 (가이드 범위 확장, 2026-12-24)
+- 가이드에 추가: 업종별 **홈페이지** 메뉴·섹션 구성, 업종별 **랜딩페이지** 섹션 구성, **컬러 조합**, **무료 웹폰트**
+- 홈페이지와 랜딩페이지는 따로 정리한다 (목표·메뉴·섹션 순서 원리가 다름)
+- 숏츠·SNS 요령은 **조건부**: `references\trends\`에 기록 → 접근성·근거·범용성·구현 기준으로 검증 → 통과한 것만 반영. Claude는 영상을 직접 볼 수 없어 제목·설명·자막 글과 사용자 요약으로 검증한다
+- 업종은 3개(교육, 창업, B2B), 업종당 3~5곳으로 시작
 
 ## 지금까지 정한 것 (6단계, 2026-12-24)
 - 주 색상: **B안** 바꿀 수 있는 구조 (`--brand-*`). 기본 파랑 #2257db, 예시 green·purple
@@ -35,6 +43,12 @@
 - 섹션 관찰 기록은 `references\sections\업종\`, 확정 기준은 `guide\patterns\`
 
 ## 변경 기록
+### 2026-12-24 (가이드 범위 확장 결정)
+- `guide\patterns\industries\` 양식을 홈페이지용(`_template-homepage.md`: 사이트맵, 메인·하위 페이지, 색·글꼴 경향)과 랜딩용(`_template-landing.md`: 설득 흐름, 신청 양식)으로 나눔
+- `guide\patterns\README.md`에 홈페이지·랜딩 차이표와 진행 순서 추가
+- `references\sections\_template.md`에 메뉴 구조, 색·글꼴 기록 칸 추가
+- `references\trends\` 생성: README(검증 기준·판정), tips.md(기록표)
+
 ### 2026-12-24 (6단계: 가이드 확정)
 - 코드: `guide\tokens\tokens.css`(3층 토큰, 색상표 6종, 브랜드 교체 구조, 다크 모드 자리), `guide\tokens\base.css`(Pretendard, 기본 요소, 레이아웃·접근성 도우미), `guide\components\components.css`(버튼, 입력창, 카드·배지, 섹션 제목, 헤더, 푸터)
 - 문서: `guide\README.md`(사용법, 핵심 값, 규칙 10가지), `guide\foundations\`(color, typography, spacing-layout, shape-elevation), `guide\components\`(button, input, card, section-heading, header-footer)
