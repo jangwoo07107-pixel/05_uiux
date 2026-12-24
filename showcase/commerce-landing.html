@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ko" data-brand="rose" data-mmenu="combined">
+<html lang="ko" data-brand="rust" data-mmenu="combined">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -47,7 +47,7 @@
     </div>
     <nav aria-label="모바일 메뉴">
       <ul class="mmenu__groups">
-        <li><button class="mmenu__group" type="button">제품</button><ul class="mmenu__sub"><li><a href="#features">특징</a></li><li><a href="#pricing">구성·가격</a></li><li><a href="#status">예약 현황</a></li></ul></li>
+        <li><button class="mmenu__group" type="button">제품</button><ul class="mmenu__sub"><li><a href="#pricing">고르기</a></li><li><a href="#features">특징</a></li><li><a href="#scenes">사용 장면</a></li><li><a href="#status">예약 현황</a></li></ul></li>
         <li><button class="mmenu__group" type="button">예약 안내</button><ul class="mmenu__sub"><li><a href="#schedule">일정</a></li><li><a href="#refund">결제·환불</a></li><li><a href="#faq">자주 묻는 질문</a></li><li><a href="#apply">사전예약</a></li></ul></li>
       </ul>
     </nav>
@@ -114,8 +114,9 @@
 
     <nav class="page-nav" aria-label="페이지 안 메뉴">
       <ul class="container">
+        <li><a href="#pricing">고르기</a></li>
         <li><a href="#features">특징</a></li>
-        <li><a href="#pricing">구성·가격</a></li>
+        <li><a href="#scenes">사용 장면</a></li>
         <li><a href="#status">예약 현황</a></li>
         <li><a href="#schedule">일정</a></li>
         <li><a href="#refund">결제·환불</a></li>
@@ -123,81 +124,71 @@
       </ul>
     </nav>
 
-    <section class="section section--subdued" id="problem" aria-labelledby="h-problem">
+    <section class="section" id="pricing" aria-labelledby="h-pricing">
       <div class="container">
-        <div class="section-heading" data-reveal><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l9 16H3zM12 10v5M12 17.500v.5"/></svg></span><h2 class="section-heading__title" id="h-problem">텀블러를 쓰다 말게 되는 이유</h2></div>
-        <div class="card-grid card-grid--3" data-reveal="stagger">
-          <article class="card"><div class="card__body"><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 7v5l3 2"/></svg></span><h3 class="card__title">“한 시간이면 식어요”</h3><p class="card__text">회의 다녀오면 미지근합니다.</p></div></article>
-          <article class="card"><div class="card__body"><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l1 12H5zM9 8a3 3 0 0 1 6 0"/></svg></span><h3 class="card__title">“가방에서 새요”</h3><p class="card__text">노트북 옆에 넣기가 겁납니다.</p></div></article>
-          <article class="card"><div class="card__body"><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16l-2 11H6zM8 8c0-3 2-4 4-4s4 1 4 4"/></svg></span><h3 class="card__title">“씻기가 귀찮아요”</h3><p class="card__text">뚜껑 틈에 손이 닿지 않습니다.</p></div></article>
+        <div class="picker">
+          <figure class="picker__media"><img id="pick-img" src="mug-rose.svg" alt="로즈 색 텀블러"></figure>
+          <div class="picker__panel">
+            <div class="section-heading" data-reveal><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4zM8 10l1.500 4L12 10l2.500 4L16 10M7 12h10"/></svg></span><h2 class="section-heading__title" id="h-pricing">색과 구성을 고르세요</h2></div>
+            <fieldset><legend>색</legend><label class="chip"><input type="radio" name="color" value="rose" checked>로즈</label><label class="chip"><input type="radio" name="color" value="sand">샌드</label><label class="chip"><input type="radio" name="color" value="navy">네이비</label></fieldset>
+            <fieldset><legend>구성</legend><label class="chip"><input type="radio" name="set" value="한 개" data-price="25,000원" data-list="32,000원">한 개</label><label class="chip"><input type="radio" name="set" value="두 개" checked data-price="46,000원" data-list="64,000원">두 개 + 세척 솔</label><label class="chip"><input type="radio" name="set" value="세 개" data-price="66,000원" data-list="96,000원">세 개 + 솔 + 고무링</label></fieldset>
+            <p class="price" aria-live="polite"><span id="pick-price">46,000원</span> <small>정가 <s id="pick-list">64,000원</s></small></p>
+            <a class="btn btn--solid btn--xl btn--block" id="pick-buy" href="#apply">이 구성으로 예약 <span class="btn__arrow" aria-hidden="true"></span></a>
+            <p class="source-note">부가세 포함, 배송비 3,000원(5만 원 이상 무료). 두 개 이상은 색을 신청서에 적어 주세요. 가상 가격입니다.</p>
+          </div>
         </div>
       </div>
     </section>
     <section class="section" id="features" aria-labelledby="h-features">
       <div class="container">
-        <div class="section-heading" data-reveal><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14V5a2 2 0 0 1 4 0v9a4 4 0 1 1-4 0zM12 11v6"/></svg></span><h2 class="section-heading__title" id="h-features">모락은 이렇게 다릅니다</h2></div>
-        <div class="card-grid card-grid--3" data-reveal="stagger">
-          <article class="card"><div class="card__body"><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14V5a2 2 0 0 1 4 0v9a4 4 0 1 1-4 0zM12 11v6"/></svg></span><h3 class="card__title">이중 진공 단열</h3><p class="card__text">시제품 시험: 90℃ 물이 6시간 뒤 58℃ (실내 22℃, 뚜껑 닫음 · 가상 수치)</p></div></article>
-          <article class="card"><div class="card__body"><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 11h12v9H6zM8.500 11V8a3.500 3.500 0 0 1 7 0v3"/></svg></span><h3 class="card__title">잠금 뚜껑</h3><p class="card__text">누르고 돌려 잠급니다. 눕혀 넣어도 새지 않게 설계했습니다.</p></div></article>
-          <article class="card"><div class="card__body"><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3s6 6.500 6 11a6 6 0 0 1-12 0c0-4.500 6-11 6-11z"/></svg></span><h3 class="card__title">분리 세척</h3><p class="card__text">뚜껑이 세 조각으로 나뉘어 구석까지 씻습니다.</p></div></article>
+        <div class="section-heading" data-reveal><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14V5a2 2 0 0 1 4 0v9a4 4 0 1 1-4 0zM12 11v6"/></svg></span><h2 class="section-heading__title" id="h-features">한 시간이면 식던 커피가 달라집니다</h2></div>
+        <div class="bento" data-reveal="stagger">
+          <div class="bento__big"><strong>58℃</strong><h3 class="card__title">6시간 뒤에도 따뜻하게</h3><p class="card__text">이중 진공 단열. 시제품 시험: 90℃ 물, 실내 22℃, 뚜껑 닫음 (가상 수치)</p></div>
+          <div><h3 class="card__title">새지 않는 잠금 뚜껑</h3><p class="card__text">누르고 돌려 잠급니다. 눕혀 넣어도 새지 않게 설계했습니다.</p></div>
+          <div><h3 class="card__title">세 조각 분리 세척</h3><p class="card__text">뚜껑 틈까지 씻습니다.</p></div>
         </div>
       </div>
     </section>
-    <section class="section section--subdued" id="pricing" aria-labelledby="h-pricing">
+    <section class="section section--subdued" id="scenes" aria-labelledby="h-scenes">
       <div class="container">
-        <div class="section-heading" data-reveal><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4zM8 10l1.500 4L12 10l2.500 4L16 10M7 12h10"/></svg></span><h2 class="section-heading__title" id="h-pricing">구성과 예약가</h2></div>
-        <div class="card-grid card-grid--3" data-reveal="stagger">
-          <article class="card"><div class="card__body"><h3 class="card__title">한 개</h3><p class="price">25,000원 <small><s>32,000원</s></small></p><ul class="checklist"><li>473mL 텀블러</li><li>색 1가지 선택</li></ul><a class="btn btn--outline btn--md btn--block" href="#apply">예약하기</a></div></article>
-          <article class="card plan--featured"><div class="card__body"><span class="badge badge--neutral">예약 혜택이 큰 구성</span><h3 class="card__title">두 개</h3><p class="price">46,000원 <small><s>64,000원</s></small></p><ul class="checklist"><li>색 2가지 선택</li><li>세척 솔 1개</li></ul><a class="btn btn--solid btn--md btn--block" href="#apply">예약하기</a></div></article>
-          <article class="card"><div class="card__body"><h3 class="card__title">세 개</h3><p class="price">66,000원 <small><s>96,000원</s></small></p><ul class="checklist"><li>세 가지 색 모두</li><li>세척 솔 1개</li><li>여분 고무링</li></ul><a class="btn btn--outline btn--md btn--block" href="#apply">예약하기</a></div></article>
-        </div>
-        <p class="source-note">부가세 포함, 배송비 3,000원(5만 원 이상 무료). 가상 가격입니다.</p>
+        <div class="section-heading" data-reveal><h2 class="section-heading__title" id="h-scenes">하루 어디에나</h2></div>
+        <ul class="gallery" data-reveal="stagger">
+          <li><img src="mug-rose.svg" alt="출근길"></li><li><img src="mug-sand.svg" alt="책상 위"></li><li><img src="mug-navy.svg" alt="회의실"></li><li><img src="mug-sand.svg" alt="퇴근 후"></li>
+        </ul>
       </div>
     </section>
     <section class="section" id="status" aria-labelledby="h-status">
-      <div class="container container--narrow">
-        <div class="section-heading" data-reveal><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16M7 17v-6M12 17V6M17 17v-9"/></svg></span><h2 class="section-heading__title" id="h-status">지금 예약 현황</h2></div>
-        <ul class="bars">
+      <div class="container">
+        <div class="sidehead"><div class="section-heading" data-reveal><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16M7 17v-6M12 17V6M17 17v-9"/></svg></span><h2 class="section-heading__title" id="h-status">지금 예약 현황</h2></div><div><ul class="bars">
           <li>생산에 필요한 수량 500개<i style="--w: 100%"></i></li>
           <li>지금까지 예약 312개 (62%)<i style="--w: 62%"></i></li>
         </ul>
-        <p class="source-note">2026년 12월 24일 오전 9시 기준의 가상 수치입니다. 500개에 못 미치면 생산하지 않고, 결제한 금액은 전액 환불합니다.</p>
+        <p class="source-note">2026년 12월 24일 오전 9시 기준의 가상 수치입니다. 500개에 못 미치면 생산하지 않고, 결제한 금액은 전액 환불합니다.</p></div></div>
       </div>
     </section>
     <section class="section section--subdued" id="schedule" aria-labelledby="h-schedule">
       <div class="container">
         <div class="section-heading" data-reveal><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"/></svg></span><h2 class="section-heading__title" id="h-schedule">언제 무엇을 하나요</h2></div>
-        <ol class="timeline" data-reveal="stagger">
-          <li><time datetime="2027-01-31">~ 1월 31일</time><div><h3 class="card__title">예약 접수</h3><p class="card__text">신청만 합니다. 결제는 아직 없습니다.</p></div></li>
-          <li><time datetime="2027-02-01">2월 1일</time><div><h3 class="card__title">결제 안내</h3><p class="card__text">문자로 결제 주소를 보냅니다. 기한은 2월 7일입니다.</p></div></li>
-          <li><time datetime="2027-02-10">2월 중</time><div><h3 class="card__title">생산</h3><p class="card__text">진행 사진을 두 번 보내 드립니다.</p></div></li>
-          <li><time datetime="2027-03-08">3월 둘째 주</time><div><h3 class="card__title">발송</h3><p class="card__text">늦어지면 새 날짜를 알리고 환불을 선택할 수 있습니다.</p></div></li>
+        <ol class="steps" data-reveal="stagger">
+          <li><h3 class="card__title">~1월 31일</h3><p class="card__text">예약 접수. 결제는 아직 없습니다.</p></li>
+          <li><h3 class="card__title">2월 1일</h3><p class="card__text">문자로 결제 안내. 기한 2월 7일</p></li>
+          <li><h3 class="card__title">2월 중</h3><p class="card__text">생산. 진행 사진 두 번</p></li>
+          <li><h3 class="card__title">3월 둘째 주</h3><p class="card__text">발송. 늦어지면 환불 선택 가능</p></li>
         </ol>
       </div>
     </section>
-    <section class="section" id="refund" aria-labelledby="h-refund">
+    <section class="section" id="faq" aria-labelledby="h-faq">
       <div class="container">
-        <div class="section-heading" data-reveal><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.500 8-8 9-4.500-1-8-4-8-9V6zM8.500 12l2.500 2.500 4.500-5"/></svg></span><h2 class="section-heading__title" id="h-refund">결제·배송·환불</h2></div>
-        <div class="card-grid card-grid--3" data-reveal="stagger">
-          <article class="card"><div class="card__body"><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4zM8 10l1.500 4L12 10l2.500 4L16 10M7 12h10"/></svg></span><h3 class="card__title">결제 시점</h3><p class="card__text">2월 1일 안내 뒤에 결제합니다.</p></div></article>
-          <article class="card"><div class="card__body"><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.500 8-8 9-4.500-1-8-4-8-9V6zM8.500 12l2.500 2.500 4.500-5"/></svg></span><h3 class="card__title">환불</h3><p class="card__text">발송 전 전액. 받은 뒤에는 7일 안에 교환·반품 (사용한 제품 제외).</p></div></article>
-          <article class="card"><div class="card__body"><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4zM4 7l8 6 8-6"/></svg></span><h3 class="card__title">문의</h3><p class="card__text">평일 10~18시, 000-0000-0000 (가상 번호)</p></div></article>
-        </div>
-        <p class="source-note">실제 판매에서는 사업자 정보와 적용 법령에 맞는 환불 조건을 적습니다.</p>
-      </div>
-    </section>
-    <section class="section section--subdued" id="faq" aria-labelledby="h-faq">
-      <div class="container container--narrow">
-        <div class="section-heading" data-reveal><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM9.500 9.500a2.500 2.500 0 1 1 3.500 2.300c-.800.400-1 1-1 1.700M12 17v.5"/></svg></span><h2 class="section-heading__title" id="h-faq">자주 묻는 질문</h2></div>
-        <div class="accordion">
+        <div class="split" style="align-items: start;"><div id="refund"><div class="section-heading" data-reveal><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.500 8-8 9-4.500-1-8-4-8-9V6zM8.500 12l2.500 2.500 4.500-5"/></svg></span><h2 class="section-heading__title" id="h-refund">결제·배송·환불</h2></div><ul class="checklist"><li>2월 1일 안내 뒤에 결제합니다.</li><li>발송 전에는 전액 환불합니다.</li><li>받은 뒤 7일 안에 교환·반품 (사용한 제품 제외)</li><li>문의 평일 10~18시, 000-0000-0000 (가상 번호)</li></ul><p class="source-note">실제 판매에서는 사업자 정보와 적용 법령에 맞는 조건을 적습니다.</p></div><div><div class="section-heading" data-reveal><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM9.500 9.500a2.500 2.500 0 1 1 3.500 2.300c-.800.400-1 1-1 1.700M12 17v.5"/></svg></span><h2 class="section-heading__title" id="h-faq">자주 묻는 질문</h2></div><div class="accordion">
           <details class="accordion__item" name="faq"><summary>지금 결제하나요?</summary><div class="accordion__body">아니요. 신청만 받습니다. 결제 안내는 2월 1일에 보내 드리고, 안내받은 뒤 결제하지 않으면 자동으로 취소됩니다.</div></details>
           <details class="accordion__item" name="faq"><summary>취소할 수 있나요?</summary><div class="accordion__body">결제 전에는 언제든, 결제 후에는 발송 전까지 전액 환불합니다.</div></details>
           <details class="accordion__item" name="faq"><summary>언제 받나요?</summary><div class="accordion__body">2027년 3월 둘째 주 발송 예정입니다. 늦어지면 문자로 알리고, 원하시면 환불합니다.</div></details>
           <details class="accordion__item" name="faq"><summary>사양이 바뀔 수 있나요?</summary><div class="accordion__body">생산 전 시제품 기준이라 색감과 무게가 조금 다를 수 있습니다. 큰 변경은 미리 알립니다.</div></details>
           <details class="accordion__item" name="faq"><summary>식기세척기에 넣어도 되나요?</summary><div class="accordion__body">뚜껑은 가능하고, 본체는 손세척을 권합니다.</div></details>
-        </div>
+        </div></div></div>
       </div>
     </section>
+
     <section class="section section--subdued" id="apply" aria-labelledby="h-apply">
       <div class="container contact">
         <div class="section-heading" style="margin-bottom: 0;">
@@ -252,6 +243,22 @@
   </aside>
 
   <script>
+    // 예시 화면: 고른 색·구성에 맞춰 사진, 가격, 신청서 내용을 바꾼다.
+    (() => {
+      const pick = () => {
+        const color = document.querySelector('input[name="color"]:checked');
+        const set = document.querySelector('input[name="set"]:checked');
+        const img = document.getElementById('pick-img');
+        img.src = 'mug-' + color.value + '.svg';
+        img.alt = color.parentElement.textContent + ' 색 텀블러';
+        document.getElementById('pick-price').textContent = set.dataset.price;
+        document.getElementById('pick-list').textContent = set.dataset.list;
+        return set.value + ' · ' + color.parentElement.textContent;
+      };
+      document.querySelectorAll('.picker input').forEach((i) => i.addEventListener('change', pick));
+      document.getElementById('pick-buy').addEventListener('click', () => { document.getElementById('a-work').value = pick(); });
+    })();
+
     // 예시 화면: 히어로 3가지 비교. 주소 뒤에 ?hero=countdown 또는 ?hero=slide 로도 연다.
     (() => {
       const hero = document.getElementById('top');

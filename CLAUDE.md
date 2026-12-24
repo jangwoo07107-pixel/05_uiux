@@ -37,6 +37,7 @@ UIUX 시스템이 잘 갖춰진 웹사이트를 분석해 디자인 시스템(�
 - 업종 분석: 미리 하지 않음. 교육 분석은 **방법 예시**이자 v1.0 기준. 새 프로젝트가 생기면 그 업종만 `tools\section-scan.js`로
 - 관리자: Polaris·Carbon·Ant Design 분석(`references\admin\`), 기본 높이 36px, 사이드 메뉴 흰색, `<html data-app="admin">`, 촘촘함 `data-density`
 
+- 랜딩 본문 배치도 업종마다 다르게 (`guide\patterns\README.md` "업종별 본문 배치")
 - 히어로: 업종마다 **3안**, **업종끼리 가능한 한 겹치지 않게** (교육: 좌우 분할·가운데·풀스크린 / B2B: 벤토·대상 선택·스크롤 확장 / 커머스: 카드 그리드·카운트다운·슬라이드). 배정표 `guide\glossary\by-industry.md`
 
 ## 참고 자료 규칙

@@ -120,6 +120,18 @@
   --color-rose-800: #821c3f;
   --color-rose-900: #5c142d;
 
+  /* 번트 오렌지 (커머스·이커머스). 근거: references/trends/color-guide.md */
+  --color-rust-50: #fff7ed;
+  --color-rust-100: #ffedd5;
+  --color-rust-200: #fed7aa;
+  --color-rust-300: #fdba74;
+  --color-rust-400: #fb923c;
+  --color-rust-500: #d9560b;
+  --color-rust-600: #9a3412;
+  --color-rust-700: #7c2d12;
+  --color-rust-800: #65250f;
+  --color-rust-900: #431907;
+
   /* 따뜻한 회색 (주황·로즈처럼 따뜻한 브랜드와 짝) */
   --color-stone-50:  #fafaf8;
   --color-stone-100: #f4f3f0;
@@ -179,7 +191,7 @@
 }
 
 /* 따뜻한 회색으로 바꾸는 묶음 (주황·로즈 세트에서 사용) */
-[data-brand="orange"], [data-brand="rose"], [data-neutral="warm"] {
+[data-brand="orange"], [data-brand="rose"], [data-brand="rust"], [data-neutral="warm"] {
   --neutral-50:  var(--color-stone-50);
   --neutral-100: var(--color-stone-100);
   --neutral-200: var(--color-stone-200);
@@ -227,6 +239,13 @@
   --brand-900: var(--color-teal-900);
   --accent-50: var(--color-rose-50); --accent-100: var(--color-rose-100);
   --accent-500: var(--color-rose-500); --accent-600: var(--color-rose-600);
+}
+/* 세트 7. 번트 오렌지 (구매·예약): 커머스 · 강조 피치 · 따뜻한 회색 · 섹션 배경 크림 */
+[data-brand="rust"] {
+  --brand-50: var(--color-rust-50); --brand-100: var(--color-rust-100); --brand-200: var(--color-rust-200); --brand-300: var(--color-rust-300); --brand-400: var(--color-rust-400); --brand-500: var(--color-rust-500); --brand-600: var(--color-rust-600); --brand-700: var(--color-rust-700); --brand-800: var(--color-rust-800); --brand-900: var(--color-rust-900);
+  --accent-50: var(--color-rust-100); --accent-100: var(--color-rust-200);
+  --accent-500: var(--color-rust-500); --accent-600: var(--color-rust-600);
+  --neutral-50: #fffbf5;
 }
 /* 세트 6. 로즈 (감성): 뷰티, 패션, 라이프스타일 · 강조 보라 · 따뜻한 회색 */
 [data-brand="rose"] {
