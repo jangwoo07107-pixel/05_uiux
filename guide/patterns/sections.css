@@ -11,6 +11,7 @@
 .hero__copy { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-5); }
 .hero__title { font-size: var(--font-size-display); line-height: var(--line-height-display); letter-spacing: var(--letter-spacing-display); }
 .hero__desc { font-size: var(--font-size-body-lg); color: var(--text-subdued); max-width: var(--text-max); }
+@media (max-width: 767px) { .hero__copy .btn-group--stack-mobile { align-self: stretch; } }
 
 /* 요약 카드: 결정에 필요한 정보 */
 .summary { display: grid; gap: var(--space-5); padding: var(--space-6); border: var(--border-width) solid var(--border-subtle); border-radius: var(--radius-xl); background: var(--bg-base); box-shadow: var(--shadow-md); }
@@ -85,3 +86,10 @@
 .timeline > li { display: grid; gap: var(--space-1); padding: var(--space-5) 0; border-bottom: var(--border-width) solid var(--border-subtle); }
 @media (min-width: 768px) { .timeline > li { grid-template-columns: 160px 1fr; gap: var(--space-6); } }
 .timeline time { font-weight: var(--font-weight-bold); color: var(--text-brand); font-variant-numeric: tabular-nums; }
+
+/* 페이지 안 메뉴: 긴 랜딩에서 헤더 아래 고정. 좁으면 옆으로 민다 */
+.page-nav { position: sticky; top: var(--header-height); z-index: var(--z-header); background: var(--bg-base); border-bottom: var(--border-width) solid var(--border-subtle); }
+.page-nav ul { display: flex; gap: var(--space-1); margin: 0 auto; padding-block: 0; list-style: none; overflow-x: auto; }
+.page-nav a { display: flex; flex: none; align-items: center; min-height: var(--control-lg); padding: 0 var(--space-3); white-space: nowrap; color: var(--text-subdued); font-weight: var(--font-weight-semibold); text-decoration: none; }
+.page-nav a:hover { color: var(--text-solid); }
+html:has(.page-nav) { scroll-padding-top: calc(var(--header-height) + var(--control-lg)); }

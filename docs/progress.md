@@ -71,6 +71,15 @@
 - 섹션 관찰 기록은 `references\sections\업종\`, 확정 기준은 `guide\patterns\`
 
 ## 변경 기록
+### 2026-12-24 (용어 사전과 움직임 부품)
+- `guide\glossary\`: 화면 이동·상단 메뉴, 첫 화면·레이아웃, 부품·창, 움직임(전환 12종 + UX in Motion 원칙 12), 업종별 추천 조합
+- `guide\components\motion.css`·`motion.js`: 등장, 시차, 숫자, 진행 선, 현재 위치, 늦게 나타나는 띠. 교육 랜딩 예시에 적용 ("효과 켜짐" 버튼으로 비교)
+- 용어 설명과 업종별 조합은 일반 원칙 (관찰 근거는 교육만)
+
+### 2026-12-24 (교육 랜딩 적용 예시)
+- `showcase\education-landing.html`: 가상 교육기관의 재직자 야간 과정. 랜딩 기준 v1.0 순서대로 만듦 (orange 세트)
+- 만들며 보완: 페이지 안 고정 메뉴 `.page-nav`, 모바일 히어로 버튼이 폭을 채우지 않던 것 수정 (`sections.css`)
+
 ### 2026-12-24 (교육 업종 가이드 v1.0)
 - 관찰 5곳 추가: `references\sections\education\` 07 서울디지털대 입학, 08 멋쟁이사자처럼, 09 Coursera, 10 리메인커리어, 11 매쓰플랫
 - `guide\patterns\industries\education-homepage.md`, `education-landing.md` v1.0: 유형 4가지, 메뉴·섹션·하위 페이지·기능·디자인 스타일

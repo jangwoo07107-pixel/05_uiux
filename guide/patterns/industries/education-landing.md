@@ -57,4 +57,5 @@
 - 입력 7개 이상, 회원가입 강요
 
 ## 7. 만들 때 쓰는 가이드 부품
-`summary`, `accordion`(커리큘럼·FAQ), `tabs`, `table`, `timeline`, `steps`, `stats` + `source-note`, `price`, `cta-bar`, `drawer`. 시작 화면: `..\..\starter\landing.html`
+`summary`, `accordion`(커리큘럼·FAQ), `tabs`, `table`, `timeline`, `steps`, `stats` + `source-note`, `price`, `cta-bar`, `drawer`. 페이지 안 탭은 `page-nav`. 시작 화면: `..\..\starter\landing.html`
+- **적용 예시**(가상 과정): `..\..\..\showcase\education-landing.html`

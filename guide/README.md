@@ -6,6 +6,9 @@ KRDS(공공), 토스(국내 서비스), Stripe(해외 B2B)를 분석해서 만�
 - 결정 근거: `references\03_stripe\notes.md`의 "3개 사이트 비교와 결정 제안"
 - 눈으로 보기: `showcase\index.html` (VS Code에서 Live Server로 열기)
 
+## 용어 사전
+화면·효과의 이름과 업종별 추천 조합: `glossary\README.md` · 움직임 부품: `components\motion.css`, `motion.js`
+
 ## 구조 (3층)
 
 ```

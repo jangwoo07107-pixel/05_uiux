@@ -1,0 +1,39 @@
+/* ==========================================================================
+   움직임 (motion.css)  ·  sections.css 다음에. motion.js와 함께 쓴다
+   이름과 쓰는 법: guide/glossary/motion.md
+   html.motion-on 일 때만 움직인다. JS가 없거나 "움직임 줄이기"면 그대로 보인다.
+   ========================================================================== */
+
+/* 스크롤 등장 · 시차 등장 (stagger) */
+.motion-on [data-reveal=""], .motion-on [data-reveal="stagger"] > * { opacity: 0; transform: translateY(16px); }
+.motion-on [data-reveal].is-in, .motion-on [data-reveal="stagger"].is-in > * { opacity: 1; transform: none; transition: opacity 400ms var(--ease), transform 400ms var(--ease); }
+.motion-on [data-reveal="stagger"].is-in > * { transition-delay: calc(var(--i, 0) * 80ms); }
+.motion-on [data-reveal]:focus-within, .motion-on [data-reveal="stagger"] > :focus-within { opacity: 1; transform: none; }
+
+/* 첫 화면 등장 */
+.motion-on [data-enter] > * { animation: motion-enter 500ms var(--ease) both; }
+.motion-on [data-enter] > :nth-child(2) { animation-delay: 80ms; }
+.motion-on [data-enter] > :nth-child(3) { animation-delay: 160ms; }
+.motion-on [data-enter] > :nth-child(4) { animation-delay: 240ms; }
+@keyframes motion-enter { from { opacity: 0; transform: translateY(12px); } }
+
+/* 진행 선: 헤더 아래 */
+.scroll-progress { display: none; position: absolute; left: 0; bottom: -1px; width: 100%; height: 3px; background: var(--action-solid); transform: scaleX(0); transform-origin: left; }
+.motion-on .scroll-progress { display: block; }
+
+/* 현재 위치 표시 */
+.page-nav a[aria-current] { color: var(--text-brand); box-shadow: inset 0 -2px 0 var(--border-brand); }
+
+/* CTA 띠 늦게 나타나기 */
+.motion-on .cta-bar[data-show-after] { transition: transform var(--duration) var(--ease), visibility var(--duration); }
+.motion-on .cta-bar[data-show-after].is-away { transform: translateY(100%); visibility: hidden; }
+
+/* 누름 반응 */
+.motion-on .btn:active { transform: scale(0.97); }
+
+/* 아코디언 펼침 (지원하는 브라우저만) */
+.motion-on { interpolate-size: allow-keywords; }
+.motion-on .accordion__item::details-content { block-size: 0; overflow: clip; transition: block-size var(--duration) var(--ease), content-visibility var(--duration) allow-discrete; }
+.motion-on .accordion__item[open]::details-content { block-size: auto; }
+
+@media print { [data-reveal], [data-reveal] > * { opacity: 1 !important; transform: none !important; } }

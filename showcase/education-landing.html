@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="ko" data-brand="orange">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>[예시] 퇴근 후 업무 자동화 12주 · 하루배움 아카데미</title>
+  <link rel="stylesheet" href="../guide/tokens/tokens.css">
+  <link rel="stylesheet" href="../guide/tokens/base.css">
+  <link rel="stylesheet" href="../guide/components/components.css">
+  <link rel="stylesheet" href="../guide/patterns/sections.css">
+  <link rel="stylesheet" href="../guide/components/motion.css">
+  <script src="../guide/components/components.js" defer></script>
+  <script src="../guide/components/motion.js" defer></script>
+</head>
+<!-- 디자인 가이드 적용 예시. 기관·과정·수치·후기는 모두 가상이다. 순서: guide/patterns/industries/education-landing.md -->
+<body class="has-cta-bar">
+  <a class="skip-link" href="#main">본문 바로가기</a>
+
+  <header class="site-header" data-progress>
+    <div class="container site-header__inner">
+      <a class="site-header__logo" href="#main">하루배움</a>
+      <div class="site-header__actions">
+        <span class="badge badge--neutral" style="align-self: center;">가상 예시 화면</span>
+        <button class="btn btn--ghost btn--sm" type="button" data-motion-toggle aria-pressed="false">효과 꺼짐</button>
+        <a class="btn btn--outline btn--md btn--hide-mobile" href="#apply">상담 신청</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="h-hero">
+      <div class="container hero__inner">
+        <div class="hero__copy" data-enter>
+          <p class="section-heading__eyebrow">재직자 야간 과정 · 2027년 3월 개강</p>
+          <h1 class="hero__title" id="h-hero">매일 하던 반복 업무,<br>퇴근 후 12주에<br>자동으로</h1>
+          <p class="hero__desc">보고서 취합, 신청 접수, 안내 메일처럼 손으로 하던 일을 직접 자동화합니다. 코딩 경험이 없어도 시작할 수 있습니다.</p>
+          <div class="btn-group btn-group--stack-mobile">
+            <a class="btn btn--solid btn--xl" href="#apply">상담 신청하기</a>
+            <a class="btn btn--soft btn--xl" href="#curriculum">커리큘럼 보기</a>
+          </div>
+        </div>
+        <aside class="summary" aria-label="과정 한눈에 보기">
+          <dl class="summary__list">
+            <dt>대상</dt><dd>엑셀을 업무에 쓰는 재직자</dd>
+            <dt>기간</dt><dd>12주 · 총 60시간</dd>
+            <dt>시간</dt><dd>화·목 19:30~22:00<br>과제 주 2시간 안팎</dd>
+            <dt>방식</dt><dd>온라인 실시간 (녹화 다시 보기)</dd>
+            <dt>정원</dt><dd>20명</dd>
+            <dt>비용</dt><dd>48만 원 (2/5까지 42만 원)</dd>
+            <dt>마감</dt><dd><time datetime="2027-02-19">2027년 2월 19일(금)</time></dd>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <nav class="page-nav" aria-label="페이지 안 메뉴">
+      <ul class="container">
+        <li><a href="#curriculum">커리큘럼</a></li>
+        <li><a href="#work">결과물</a></li>
+        <li><a href="#teacher">강사</a></li>
+        <li><a href="#pricing">비용</a></li>
+        <li><a href="#schedule">모집 안내</a></li>
+        <li><a href="#faq">자주 묻는 질문</a></li>
+      </ul>
+    </nav>
+
+    <section class="section" aria-labelledby="h-problem">
+      <div class="container">
+        <div class="section-heading" data-reveal><h2 class="section-heading__title" id="h-problem">이런 일, 이번 주에도 하셨나요?</h2></div>
+        <div class="card-grid card-grid--3" data-reveal="stagger">
+          <article class="card card--filled"><div class="card__body"><h3 class="card__title">“파일 여덟 개를 열어 복사해 붙여요”</h3><p class="card__text">부서별 자료를 모으는 데 반나절이 갑니다.</p></div></article>
+          <article class="card card--filled"><div class="card__body"><h3 class="card__title">“신청자에게 메일을 하나씩 보내요”</h3><p class="card__text">이름을 잘못 넣을까 봐 두 번씩 확인합니다.</p></div></article>
+          <article class="card card--filled"><div class="card__body"><h3 class="card__title">“배워 볼까 해도 코딩은 겁나요”</h3><p class="card__text">강의를 듣다 멈춘 적이 있습니다.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--subdued" aria-labelledby="h-result">
+      <div class="container">
+        <div class="section-heading" data-reveal><p class="section-heading__eyebrow">수료하면</p><h2 class="section-heading__title" id="h-result">내 업무 하나를 직접 바꿉니다</h2></div>
+        <div class="card-grid card-grid--3" data-reveal="stagger">
+          <article class="card"><div class="card__body"><h3 class="card__title">자료 취합</h3><p class="card__text">여러 시트를 한 번에 모으고, 빠진 항목을 표시합니다.</p></div></article>
+          <article class="card"><div class="card__body"><h3 class="card__title">접수와 안내</h3><p class="card__text">신청서를 받으면 확인 메일과 목록 정리가 따라옵니다.</p></div></article>
+          <article class="card"><div class="card__body"><h3 class="card__title">AI 도우미 활용</h3><p class="card__text">수식과 스크립트를 요청하고, 결과를 스스로 검증합니다.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="curriculum" aria-labelledby="h-curriculum">
+      <div class="container container--narrow">
+        <div class="section-heading" data-reveal><p class="section-heading__eyebrow">커리큘럼</p><h2 class="section-heading__title" id="h-curriculum">4단계, 단계마다 결과물 하나</h2></div>
+        <div class="accordion">
+          <details class="accordion__item" open><summary>1~3주 · 정리된 표 만들기</summary><div class="accordion__body"><dl class="summary__list"><dt>배우는 것</dt><dd>데이터 형식, 조회·조건 함수, 중복 제거</dd><dt>쓰는 곳</dt><dd>명단·실적 정리</dd><dt>도구</dt><dd>스프레드시트</dd><dt>결과물</dt><dd>내 업무용 관리 표</dd></dl></div></details>
+          <details class="accordion__item"><summary>4~6주 · 접수 자동화</summary><div class="accordion__body"><dl class="summary__list"><dt>배우는 것</dt><dd>입력 양식 설계, 자동 분류, 알림</dd><dt>쓰는 곳</dt><dd>신청·요청 접수</dd><dt>도구</dt><dd>온라인 설문, 자동화 도구</dd><dt>결과물</dt><dd>접수부터 확인 메일까지의 흐름</dd></dl></div></details>
+          <details class="accordion__item"><summary>7~9주 · AI와 함께 스크립트 쓰기</summary><div class="accordion__body"><dl class="summary__list"><dt>배우는 것</dt><dd>요청하는 법, 코드 읽기, 오류 확인, 개인정보 주의점</dd><dt>쓰는 곳</dt><dd>반복 편집, 정기 보고</dd><dt>도구</dt><dd>스프레드시트 스크립트, AI 도우미</dd><dt>결과물</dt><dd>주간 보고서 자동 생성</dd></dl></div></details>
+          <details class="accordion__item"><summary>10~12주 · 내 업무 프로젝트</summary><div class="accordion__body"><dl class="summary__list"><dt>배우는 것</dt><dd>업무 분석, 예외 처리, 사용 설명서</dd><dt>쓰는 곳</dt><dd>각자 고른 실제 업무 (가상 자료 사용)</dd><dt>도구</dt><dd>앞에서 배운 도구</dd><dt>결과물</dt><dd>동작하는 자동화 1개 + 설명서 1쪽</dd></dl></div></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--subdued" id="work" aria-labelledby="h-work">
+      <div class="container">
+        <div class="section-heading" data-reveal><p class="section-heading__eyebrow">결과물 예시</p><h2 class="section-heading__title" id="h-work">이런 것을 만듭니다</h2></div>
+        <div class="card-grid card-grid--3" data-reveal="stagger">
+          <article class="card"><div class="card__body"><span class="badge badge--neutral">총무</span><h3 class="card__title">비품 신청 접수함</h3><p class="card__text">신청 → 승인 요청 → 월말 집계</p></div></article>
+          <article class="card"><div class="card__body"><span class="badge badge--neutral">영업 지원</span><h3 class="card__title">지점 실적 취합표</h3><p class="card__text">8개 파일 → 요약 1장, 누락 표시</p></div></article>
+          <article class="card"><div class="card__body"><span class="badge badge--neutral">교육 담당</span><h3 class="card__title">수강 안내 메일</h3><p class="card__text">명단에서 일정별 안내를 예약 발송</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="h-week">
+      <div class="container">
+        <div class="section-heading" data-reveal><p class="section-heading__eyebrow">학습 방식</p><h2 class="section-heading__title" id="h-week">일주일은 이렇게 흘러갑니다</h2></div>
+        <ol class="steps" data-reveal="stagger">
+          <li><h3 class="card__title">화요일 수업</h3><p class="card__text">개념 30분, 나머지는 따라 만들기</p></li>
+          <li><h3 class="card__title">과제</h3><p class="card__text">주 2시간 안팎, 내 업무에 적용</p></li>
+          <li><h3 class="card__title">목요일 수업</h3><p class="card__text">과제 함께 고치기, 질문</p></li>
+          <li><h3 class="card__title">놓쳤다면</h3><p class="card__text">녹화를 수료 후 4주까지 다시 보기</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section--subdued" id="teacher" aria-labelledby="h-teacher">
+      <div class="container">
+        <div class="section-heading" data-reveal><p class="section-heading__eyebrow">강사</p><h2 class="section-heading__title" id="h-teacher">누가 가르치나요</h2></div>
+        <div class="card-grid card-grid--2" data-reveal="stagger">
+          <article class="card"><div class="card__body"><p class="card__eyebrow">주강사 (가상)</p><h3 class="card__title">김하루</h3><ul class="checklist"><li>사무 자동화 실무 8년</li><li>재직자 교육 40회 진행</li><li>담당: 1~9주 수업</li></ul></div></article>
+          <article class="card"><div class="card__body"><p class="card__eyebrow">실습 조교 (가상)</p><h3 class="card__title">이배움</h3><ul class="checklist"><li>이 과정 방식의 실습 지도 3년</li><li>평일 질문 게시판 답변 (다음 날까지)</li><li>담당: 과제 확인, 10~12주 프로젝트</li></ul></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="h-review">
+      <div class="container">
+        <div class="section-heading" data-reveal><p class="section-heading__eyebrow">후기 (화면 구성용 예시)</p><h2 class="section-heading__title" id="h-review">먼저 들은 사람의 이야기</h2></div>
+        <ul class="stats">
+          <li><span class="stats__value" data-countup>87%</span><span class="stats__label">수료율 (예시)</span></li>
+          <li><span class="stats__value" data-countup>4.6</span><span class="stats__label">만족도 5점 만점 (예시)</span></li>
+        </ul>
+        <p class="source-note">표기 방법 예: 2026년 가을 기수 수강 20명 중 80% 이상 출석하고 과제를 낸 사람의 비율. 만족도는 수료 설문 응답 기준. 이 숫자는 가상입니다.</p>
+        <div class="card-grid card-grid--2" data-reveal="stagger">
+          <figure class="quote card"><div class="card__body"><blockquote>“금요일 오후를 통째로 쓰던 취합이 버튼 하나로 끝납니다.”</blockquote><figcaption>예시 · 40대 총무 담당 · 2026년 가을 기수</figcaption></div></figure>
+          <figure class="quote card"><div class="card__body"><blockquote>“4주차가 고비였는데, 목요일에 과제를 같이 고쳐서 따라갔습니다.”</blockquote><figcaption>예시 · 30대 교육 담당 · 2026년 가을 기수</figcaption></div></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--subdued" id="pricing" aria-labelledby="h-price">
+      <div class="container">
+        <div class="section-heading" data-reveal><p class="section-heading__eyebrow">비용</p><h2 class="section-heading__title" id="h-price">실제로 내는 금액</h2></div>
+        <div class="table-scroll" tabindex="0" role="region" aria-label="비용 표">
+          <table class="table">
+            <thead><tr><th scope="col">구분</th><th scope="col">금액</th><th scope="col">조건</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">수강료</th><td>480,000원</td><td>12주 60시간, 교재 파일 포함</td></tr>
+              <tr><th scope="row">조기 신청</th><td>420,000원</td><td>2027년 2월 5일(금)까지 납부</td></tr>
+              <tr><th scope="row">추가 비용</th><td>없음</td><td>무료 도구만 사용. 컴퓨터와 인터넷은 본인 준비</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="source-note">환불 기준: 실제 운영 시 적용되는 법령과 약관에 맞게 여기에 적습니다.</p>
+      </div>
+    </section>
+
+    <section class="section" id="schedule" aria-labelledby="h-schedule">
+      <div class="container">
+        <div class="section-heading" data-reveal><p class="section-heading__eyebrow">모집 안내</p><h2 class="section-heading__title" id="h-schedule">일정과 신청 절차</h2></div>
+        <ol class="timeline" data-reveal="stagger">
+          <li><time datetime="2027-02-19">~ 2월 19일(금)</time><div><h3 class="card__title">신청 접수</h3><p class="card__text">상담 신청 후 영업일 1일 안에 전화드립니다.</p></div></li>
+          <li><time datetime="2027-02-23">2월 23일(화)</time><div><h3 class="card__title">수강 확정 안내</h3><p class="card__text">신청 순서대로 20명. 확정 후 3일 안에 납부합니다.</p></div></li>
+          <li><time datetime="2027-03-02">3월 2일(화)</time><div><h3 class="card__title">개강</h3><p class="card__text">수업 30분 전부터 접속 점검을 돕습니다.</p></div></li>
+          <li><time datetime="2027-05-20">5월 20일(목)</time><div><h3 class="card__title">수료 발표</h3><p class="card__text">공휴일 수업은 따로 날짜를 잡아 보강합니다.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section--subdued" id="faq" aria-labelledby="h-faq">
+      <div class="container container--narrow">
+        <div class="section-heading section-heading--center" data-reveal><h2 class="section-heading__title" id="h-faq">자주 묻는 질문</h2></div>
+        <div class="accordion">
+          <details class="accordion__item" name="faq"><summary>코딩을 전혀 몰라도 되나요?</summary><div class="accordion__body">됩니다. 스프레드시트에서 합계·정렬을 해 본 정도면 시작할 수 있습니다.</div></details>
+          <details class="accordion__item" name="faq"><summary>야근이 있으면 어떻게 하나요?</summary><div class="accordion__body">녹화를 다시 볼 수 있습니다. 수료에는 80% 이상 출석(녹화 시청 포함)과 과제가 필요합니다.</div></details>
+          <details class="accordion__item" name="faq"><summary>회사 자료로 실습해도 되나요?</summary><div class="accordion__body">권하지 않습니다. 개인정보와 회사 기밀은 빼고, 같은 모양의 가상 자료를 만들어 씁니다.</div></details>
+          <details class="accordion__item" name="faq"><summary>맥에서도 들을 수 있나요?</summary><div class="accordion__body">됩니다. 웹 브라우저에서 쓰는 도구로 진행합니다.</div></details>
+          <details class="accordion__item" name="faq"><summary>지원금을 받을 수 있나요?</summary><div class="accordion__body">이 과정은 국비 지원 과정이 아닙니다.</div></details>
+          <details class="accordion__item" name="faq"><summary>수료증이 자격증인가요?</summary><div class="accordion__body">아닙니다. 수료를 확인하는 증서이며 국가·민간 자격이 아닙니다.</div></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="apply" aria-labelledby="h-apply">
+      <div class="container contact">
+        <div class="section-heading" style="margin-bottom: 0;">
+          <p class="section-heading__eyebrow">2월 19일(금) 마감</p>
+          <h2 class="section-heading__title" id="h-apply">내 업무에 맞는지 먼저 상담하세요</h2>
+          <p class="section-heading__desc">회원가입 없이 신청합니다. 영업일 1일 안에 전화드립니다.</p>
+          <p>전화 상담 <a href="tel:000-0000-0000">000-0000-0000</a> (평일 10:00~18:00, 가상 번호)</p>
+        </div>
+        <form class="contact__form" id="apply-form" method="post" action="" data-validate>
+          <div class="field">
+            <label class="field__label" for="a-name">이름</label>
+            <input class="field__input field__input--xl" id="a-name" name="name" autocomplete="name" required data-error="이름을 입력해 주세요.">
+            <p class="field__error" id="a-name-err" hidden></p>
+          </div>
+          <div class="field">
+            <label class="field__label" for="a-phone">연락처</label>
+            <input class="field__input field__input--xl" id="a-phone" name="phone" type="tel" autocomplete="tel" inputmode="numeric" required pattern="[0-9\- ]{9,13}" data-error="숫자로 입력해 주세요. 예: 010-1234-5678">
+            <p class="field__error" id="a-phone-err" hidden></p>
+          </div>
+          <div class="field">
+            <label class="field__label" for="a-work">자동화하고 싶은 업무 <span class="text-subdued">(선택)</span></label>
+            <textarea class="field__input" id="a-work" name="work"></textarea>
+          </div>
+          <div class="field">
+            <label class="check"><input type="checkbox" id="a-agree" name="agree" required data-error="동의해야 신청할 수 있습니다."> 개인정보 수집·이용에 동의합니다 (필수)</label>
+            <p class="field__error" id="a-agree-err" hidden></p>
+            <p class="field__help">수집 항목: 이름, 연락처, 업무 내용 · 목적: 상담 연락 · 보관: 상담 종료 후 6개월. 동의하지 않을 수 있으며, 그 경우 신청이 어렵습니다.</p>
+          </div>
+          <button class="btn btn--solid btn--xl btn--block" type="submit">상담 신청하기</button>
+          <div class="alert alert--info" id="apply-note" role="status" hidden>예시 화면이라 입력한 내용은 전송되지 않았습니다.</div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__top">
+        <div class="site-footer__brand">
+          <a class="site-header__logo" href="#main">하루배움</a>
+          <p>디자인 가이드 적용을 보여 주는 <strong>가상 교육기관</strong>입니다. 과정, 강사, 수치, 후기, 연락처는 모두 지어낸 것입니다.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <aside class="cta-bar" aria-label="신청 바로가기" data-show-after="#top">
+    <div class="container cta-bar__inner">
+      <p class="cta-bar__text">업무 자동화 12주 · 2월 19일(금) 마감</p>
+      <a class="btn btn--solid" href="#apply">상담 신청</a>
+    </div>
+  </aside>
+
+  <script>
+    // 예시 화면: 검사를 통과해도 전송하지 않는다.
+    document.addEventListener('DOMContentLoaded', () => {
+      document.getElementById('apply-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        document.getElementById('apply-note').hidden = false;
+      });
+    });
+  </script>
+</body>
+</html>
