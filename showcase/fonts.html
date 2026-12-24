@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>무료 웹폰트 견본</title>
+  <link rel="stylesheet" href="../guide/tokens/tokens.css">
+  <link rel="stylesheet" href="../guide/tokens/base.css">
+  <link rel="stylesheet" href="../guide/components/components.css">
+
+  <!-- 견본용 글꼴 불러오기 (실제 프로젝트에서는 쓰는 글꼴 1~2개만 불러온다) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/sun-typeface/SUIT@2/fonts/variable/woff2/SUIT-Variable.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/wanteddev/wanted-sans@v1.0.3/packages/wanted-sans/fonts/webfonts/variable/split/WantedSansVariable.min.css">
+  <link rel="stylesheet" href="https://spoqa.github.io/spoqa-han-sans/css/SpoqaHanSansNeo.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=IBM+Plex+Sans+KR:wght@400;600;700&family=Nanum+Gothic:wght@400;700;800&family=Noto+Serif+KR:wght@400;700&family=Gowun+Batang:wght@400;700&family=Nanum+Myeongjo:wght@400;700&family=Gowun+Dodum&family=Black+Han+Sans&family=Inter:wght@400..700&display=swap">
+  <style>
+    @font-face { font-family: "GmarketSans"; font-weight: 300; font-display: swap; src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansLight.woff") format("woff"); }
+    @font-face { font-family: "GmarketSans"; font-weight: 500; font-display: swap; src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansMedium.woff") format("woff"); }
+    @font-face { font-family: "GmarketSans"; font-weight: 700; font-display: swap; src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansBold.woff") format("woff"); }
+
+    .fs-group + .fs-group { margin-top: var(--space-16); }
+    .fs-list { display: grid; gap: var(--space-4); }
+    .fs-item { border: 1px solid var(--border-subtle); border-radius: var(--radius-lg); padding: var(--space-6); background: var(--bg-base); }
+    .fs-head { display: flex; flex-wrap: wrap; gap: var(--space-2); align-items: center; margin-bottom: var(--space-4); }
+    .fs-name { font-family: var(--font-sans); font-size: var(--font-size-body); font-weight: 700; color: var(--text-solid); margin-right: var(--space-2); }
+    .fs-meta { font-size: var(--font-size-caption); color: var(--text-subdued); }
+    .fs-title { font-size: 32px; font-weight: 700; line-height: 1.3; letter-spacing: -0.02em; color: var(--text-solid); }
+    .fs-body { margin-top: var(--space-3); font-size: 16px; line-height: 1.6; color: var(--text-soft); max-width: 65ch; }
+    .fs-weights { margin-top: var(--space-3); display: flex; flex-wrap: wrap; gap: var(--space-4); font-size: 18px; color: var(--text-solid); }
+    .fs-status { font-size: 12px; }
+    .fs-pair { display: grid; gap: var(--space-4); grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); }
+    .fs-pair .fs-title { font-size: 28px; }
+  </style>
+</head>
+<body>
+  <main class="container section">
+    <div class="section-heading">
+      <p class="section-heading__eyebrow">guide/foundations/fonts.md</p>
+      <h1 class="section-heading__title">무료 웹폰트 견본. <span>모두 상업적으로 쓸 수 있는 SIL 오픈 폰트 라이선스(OFL) 글꼴입니다.</span></h1>
+      <p class="section-heading__desc">각 칸 오른쪽 위의 상태 표시는 이 화면에서 글꼴이 실제로 불러와졌는지 보여 줍니다.</p>
+    </div>
+
+    <section class="fs-group">
+      <h2 class="sc-title" style="font-size: var(--font-size-h3); margin-bottom: var(--space-4);">1. 본문용 고딕 (제목·본문 모두 가능)</h2>
+      <div class="fs-list" data-group="sans"></div>
+    </section>
+
+    <section class="fs-group">
+      <h2 style="font-size: var(--font-size-h3); margin-bottom: var(--space-4);">2. 제목용 (개성 있는 글꼴: 큰 글자에만)</h2>
+      <div class="fs-list" data-group="display"></div>
+    </section>
+
+    <section class="fs-group">
+      <h2 style="font-size: var(--font-size-h3); margin-bottom: var(--space-4);">3. 명조 (바탕체: 신뢰, 전통, 인문)</h2>
+      <div class="fs-list" data-group="serif"></div>
+    </section>
+
+    <section class="fs-group">
+      <h2 style="font-size: var(--font-size-h3); margin-bottom: var(--space-4);">4. 추천 조합 (제목 + 본문)</h2>
+      <div class="fs-pair" id="pairs"></div>
+    </section>
+  </main>
+
+  <script>
+    const fonts = [
+      // [그룹, 이름, font-family, 굵기 목록, 설명]
+      ['sans', 'Pretendard', '"Pretendard Variable"', [400, 600, 700], '가이드 기본. 가변 글꼴(굵기 자유), 영문·숫자가 깔끔함'],
+      ['sans', 'SUIT', '"SUIT Variable"', [400, 600, 800], '단정하고 현대적. 숫자 폭이 고름'],
+      ['sans', 'Wanted Sans', '"Wanted Sans Variable"', [400, 600, 700], '원티드 제작. 약간 넓고 부드러움'],
+      ['sans', 'Spoqa Han Sans Neo', '"Spoqa Han Sans Neo"', [400, 500, 700], '작은 글자에서도 또렷함'],
+      ['sans', 'Noto Sans KR', '"Noto Sans KR"', [400, 500, 700], '구글·어도비. 가장 무난하고 글자 수가 많음'],
+      ['sans', 'IBM Plex Sans KR', '"IBM Plex Sans KR"', [400, 600, 700], '기술·기업 느낌'],
+      ['sans', '나눔고딕', '"Nanum Gothic"', [400, 700, 800], '익숙하고 둥근 느낌. 굵기 종류가 적음'],
+      ['display', 'G마켓 산스', 'GmarketSans', [300, 500, 700], '굵고 힘 있는 제목. 본문에는 쓰지 않기'],
+      ['display', '검은고딕 (Black Han Sans)', '"Black Han Sans"', [400], '아주 두꺼운 제목 한 줄용. 굵기 1개'],
+      ['display', '고운돋움', '"Gowun Dodum"', [400], '손글씨 느낌 고딕. 따뜻함 (교육·육아)'],
+      ['serif', 'Noto Serif KR', '"Noto Serif KR"', [400, 700], '가장 무난한 명조'],
+      ['serif', '고운바탕', '"Gowun Batang"', [400, 700], '부드럽고 현대적인 명조'],
+      ['serif', '나눔명조', '"Nanum Myeongjo"', [400, 700], '익숙한 명조'],
+    ];
+    const title = '배움이 일이 되는 순간';
+    const body = '8주 과정으로 웹 기초부터 포트폴리오까지 완성합니다. 수강생 1,280명, 만족도 4.8점. ABC abc 0123456789';
+
+    const card = ([, name, fam, weights, desc]) => `
+      <article class="fs-item">
+        <div class="fs-head"><span class="fs-name">${name}</span><span class="badge badge--neutral">OFL</span>
+          <span class="fs-meta">${desc}</span><span class="fs-status badge" data-check='${fam}'>확인 중</span></div>
+        <div class="fs-title" style='font-family:${fam}, var(--font-sans)'>${title}</div>
+        <p class="fs-body" style='font-family:${fam}, var(--font-sans)'>${body}</p>
+        <div class="fs-weights" style='font-family:${fam}, var(--font-sans)'>${weights.map((w) => `<span style="font-weight:${w}">가나다 Aa ${w}</span>`).join('')}</div>
+      </article>`;
+    for (const g of ['sans', 'display', 'serif']) document.querySelector(`[data-group="${g}"]`).innerHTML = fonts.filter((f) => f[0] === g).map(card).join('');
+
+    const pairs = [
+      ['기본 (모든 업종)', '"Pretendard Variable"', 700, '"Pretendard Variable"'],
+      ['교육·브랜드 (힘 있는 제목)', 'GmarketSans', 700, '"Pretendard Variable"'],
+      ['교육·인문 (신뢰감)', '"Gowun Batang"', 700, '"Pretendard Variable"'],
+      ['창업·스타트업 (현대적)', '"SUIT Variable"', 800, '"SUIT Variable"'],
+      ['B2B·기술', '"IBM Plex Sans KR"', 700, '"Pretendard Variable"'],
+      ['따뜻함 (유아·생활)', '"Gowun Dodum"', 400, '"Pretendard Variable"'],
+    ];
+    document.getElementById('pairs').innerHTML = pairs.map(([label, h, hw, b]) => `
+      <article class="fs-item">
+        <div class="fs-head"><span class="fs-name">${label}</span></div>
+        <div class="fs-title" style='font-family:${h}, var(--font-sans); font-weight:${hw}'>${title}</div>
+        <p class="fs-body" style='font-family:${b}'>${body}</p>
+        <p class="fs-meta" style="margin-top:8px">제목 ${h.replace(/"/g, '')} ${hw} · 본문 ${b.replace(/"/g, '')} 400</p>
+      </article>`).join('');
+
+    // 글꼴이 실제로 불러와졌는지 확인
+    document.fonts.ready.then(async () => {
+      for (const el of document.querySelectorAll('[data-check]')) {
+        const fam = el.dataset.check;
+        try { await document.fonts.load(`16px ${fam}`, '가'); } catch (e) {}
+        const ok = document.fonts.check(`16px ${fam}`, '가') && [...document.fonts].some((f) => fam.includes(f.family.replace(/"/g, '')) && f.status === 'loaded');
+        el.textContent = ok ? '불러옴 ✓' : '불러오기 실패';
+        el.className = 'fs-status badge ' + (ok ? 'badge--success' : 'badge--danger');
+      }
+      document.body.dataset.fontsChecked = 'true';
+    });
+  </script>
+</body>
+</html>

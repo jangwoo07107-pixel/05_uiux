@@ -19,7 +19,7 @@
 | 추출 스크립트 | `.claude\skills\extract-design-system\scripts\extract.js` |
 
 ## 다음 할 일
-1. 무료 웹폰트 정리 → `guide\foundations\fonts.md` (라이선스·한글 지원·굵기 확인, 제목+본문 조합 추천)
+1. ~~무료 웹폰트 정리~~ (완료, `guide\foundations\fonts.md`)
 2. 컬러 조합 → `guide\foundations\color-combinations.md` + `tokens.css` 브랜드 세트 추가 (대비 검사 통과 필수)
 3. 업종별 분석: 교육 → 창업 → B2B, 업종마다 홈페이지(메뉴·섹션) + 랜딩(섹션) 각 3~5곳
 4. 상시: 숏츠·SNS 요령 기록·검증 (`references\trends\tips.md`)
@@ -43,6 +43,13 @@
 - 섹션 관찰 기록은 `references\sections\업종\`, 확정 기준은 `guide\patterns\`
 
 ## 변경 기록
+### 2026-12-24 (무료 웹폰트)
+- `guide\foundations\fonts.md` 작성: 13종 (본문 고딕 7, 제목용 3, 명조 3) + 영문 Inter, 추천 조합 6개, 쓰는 법, CDN 주소, 확인 출처
+  - 라이선스: 각 글꼴의 공식 라이선스 파일 원문(GitHub, google/fonts)과 G마켓 공식 페이지로 확인. 모두 SIL OFL 1.1 (상업적 사용 가능)
+- `showcase\fonts.html` 견본 페이지: Playwright로 13종 모두 불러오기 확인
+  - 확인 중 고친 것: 따옴표가 든 글꼴 이름이 HTML style 속성과 부딪혀 글꼴이 적용되지 않던 문제
+- `tokens.css`에 `--font-heading`, `--font-heading-weight` 추가, `base.css` 제목에 적용 (제목 글꼴만 바꿀 수 있게)
+
 ### 2026-12-24 (가이드 범위 확장 결정)
 - `guide\patterns\industries\` 양식을 홈페이지용(`_template-homepage.md`: 사이트맵, 메인·하위 페이지, 색·글꼴 경향)과 랜딩용(`_template-landing.md`: 설득 흐름, 신청 양식)으로 나눔
 - `guide\patterns\README.md`에 홈페이지·랜딩 차이표와 진행 순서 추가

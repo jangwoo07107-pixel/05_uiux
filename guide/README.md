@@ -20,7 +20,7 @@ KRDS(공공), 토스(국내 서비스), Stripe(해외 B2B)를 분석해서 만�
 | `tokens\tokens.css` | 디자인 토큰 (CSS 변수). **가이드의 핵심** |
 | `tokens\base.css` | HTML 요소 기본 모양, 글꼴, 레이아웃 도우미 |
 | `components\components.css` | 버튼, 입력창, 카드, 섹션 제목, 헤더, 푸터 |
-| `foundations\*.md` | 색상, 글자, 여백·레이아웃, 모서리·그림자 설명과 이유 |
+| `foundations\*.md` | 색상, 글자, **무료 웹폰트**, 여백·레이아웃, 모서리·그림자 설명과 이유 |
 | `components\*.md` | 컴포넌트별 사용 규칙과 HTML 예시 |
 | `patterns\` | 섹션·업종별 구성 (다음 단계) |
 
@@ -61,7 +61,10 @@ node tools\check-contrast.js css\my-project.css
 ```
 주의: `--brand-*`는 `:root`(html 요소)에서 바꿔야 합니다. 아래쪽 요소에서 바꾸면 버튼 색 등이 따라 바뀌지 않습니다.
 
-### 4. 다크 모드 (B안: 나중에)
+### 4. 글꼴 바꾸기
+기본은 Pretendard입니다. 제목만 바꾸려면 `--font-heading`, 전체를 바꾸려면 `--font-sans`를 덮어씁니다. 무료 글꼴 13종과 추천 조합은 `foundations\fonts.md`, 견본은 `showcase\fonts.html`에 있습니다.
+
+### 5. 다크 모드 (B안: 나중에)
 지금은 밝은 모드만 있습니다. 만들 때는 `tokens.css` 맨 아래 주석처럼 `:root[data-theme="dark"]`에서 2층 의미 이름의 연결만 바꿉니다. 컴포넌트 CSS는 고칠 필요가 없습니다.
 
 ## 핵심 값 한눈에

@@ -213,6 +213,8 @@
 :root {
   --font-sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont,
                system-ui, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+  --font-heading: var(--font-sans);  /* 제목 글꼴. 바꾸려면 guide/foundations/fonts.md 참고 */
+  --font-heading-weight: var(--font-weight-bold);
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 
   --font-weight-regular: 400;
