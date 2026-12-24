@@ -1,0 +1,49 @@
+/* ==========================================================================
+   모바일 메뉴 (mobile-menu.css)  ·  components.css, sections.css 다음에. mobile-menu.js와 함께
+   모양: <html data-mmenu="slide | full | dropdown | accordion | drill | tabbar | combined">
+   1024px 미만에서만 쓴다. 넓은 화면은 header 메뉴나 page-nav가 맡는다.
+   ========================================================================== */
+.mmenu, .tabbar { display: none; }
+
+@media (max-width: 1023px) {
+  /* 모바일에서는 옆으로 미는 page-nav 대신 메뉴를 쓴다 (JS가 없으면 page-nav가 남는다) */
+  .has-mmenu .page-nav { display: none; }
+  .has-mmenu { scroll-padding-top: calc(var(--header-height) + var(--space-4)); }
+
+  .mmenu[open] { display: flex; flex-direction: column; gap: var(--space-3); position: fixed; inset: 0 0 0 auto; width: min(320px, 85vw); height: 100%; max-height: 100%; max-width: none; margin: 0; padding: var(--space-4); border: 0; overflow-y: auto; background: var(--bg-base); color: var(--text-solid); box-shadow: var(--shadow-xl); animation: mmenu-side var(--duration) var(--ease); }
+  .mmenu::backdrop { background: var(--bg-dim); }
+  @keyframes mmenu-side { from { transform: translateX(100%); } }
+  @keyframes mmenu-fade { from { opacity: 0; transform: translateY(-8px); } }
+
+  /* 풀스크린 */
+  [data-mmenu="full"] .mmenu[open] { width: 100%; animation-name: mmenu-fade; }
+  [data-mmenu="full"] .mmenu__sub a { justify-content: center; font-size: var(--font-size-h4); }
+  [data-mmenu="full"] .mmenu__group { justify-content: center; }
+  /* 드롭다운: 머리말 아래로 내려옴 */
+  [data-mmenu="dropdown"] .mmenu[open] { inset: var(--header-height) 0 auto 0; width: 100%; height: auto; max-height: calc(100% - var(--header-height)); border-radius: 0 0 var(--radius-xl) var(--radius-xl); animation-name: mmenu-fade; }
+
+  .mmenu__head { display: flex; align-items: center; gap: var(--space-2); }
+  .mmenu__title { margin-right: auto; }
+  .mmenu__head [hidden] { display: none; }
+  .mmenu__groups, .mmenu__sub { display: grid; gap: 2px; margin: 0; padding: 0; list-style: none; }
+  .mmenu__groups > li[hidden], .mmenu__sub[hidden], .mmenu__group[hidden] { display: none; }
+  .mmenu__group { display: flex; align-items: center; justify-content: space-between; gap: var(--space-2); width: 100%; min-height: var(--control-lg); padding: 0 var(--space-3); border: 0; background: none; font-weight: var(--font-weight-bold); color: var(--text-solid); text-align: left; }
+  .mmenu__group:disabled { min-height: var(--control-md); font-size: var(--font-size-body-sm); color: var(--text-subdued); }
+  [data-mmenu="accordion"] .mmenu__group::after { content: "+"; font-size: var(--font-size-h4); color: var(--text-subdued); }
+  [data-mmenu="accordion"] .mmenu__group[aria-expanded="true"]::after { content: "−"; }
+  [data-mmenu="drill"] .mmenu__group::after { content: "›"; font-size: var(--font-size-h4); color: var(--text-subdued); }
+  .mmenu__sub a { display: flex; align-items: center; min-height: var(--control-lg); padding: 0 var(--space-3); border-radius: var(--radius-md); color: var(--text-soft); text-decoration: none; }
+  .mmenu__sub a[aria-current] { background: var(--action-soft); color: var(--text-brand); font-weight: var(--font-weight-semibold); }
+
+  /* 머리말의 메뉴 버튼: 하단 탭바만 쓸 때는 숨김 */
+  [data-mmenu="tabbar"] .mmenu-open, [data-mmenu="combined"] .mmenu-open { display: none; }
+
+  /* 하단 탭바 · 복합형 (신청 띠 대신) */
+  [data-mmenu="tabbar"] .tabbar, [data-mmenu="combined"] .tabbar { display: flex; position: fixed; inset: auto 0 0 0; z-index: var(--z-header); padding-bottom: env(safe-area-inset-bottom); background: var(--bg-base); border-top: var(--border-width) solid var(--border-subtle); box-shadow: var(--shadow-lg); }
+  .tabbar > * { flex: 1; display: grid; place-items: center; align-content: center; gap: 2px; min-height: 60px; border: 0; background: none; font-size: var(--font-size-caption); color: var(--text-subdued); text-decoration: none; }
+  .tabbar > [hidden] { display: none; }
+  .tabbar svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+  .tabbar > [aria-current] { color: var(--text-brand); font-weight: var(--font-weight-semibold); }
+  .tabbar > .tabbar__cta { background: var(--action-solid); color: var(--text-on-solid); font-weight: var(--font-weight-semibold); }
+  [data-mmenu="tabbar"] .cta-bar, [data-mmenu="combined"] .cta-bar { display: none; }
+}

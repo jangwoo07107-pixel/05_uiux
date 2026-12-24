@@ -71,6 +71,10 @@
 - 섹션 관찰 기록은 `references\sections\업종\`, 확정 기준은 `guide\patterns\`
 
 ## 변경 기록
+### 2026-12-24 (모바일 메뉴 7가지)
+- `guide\components\mobile-menu.css`·`.js`·`.md`: 슬라이드(기본), 풀스크린, 드롭다운, 아코디언, 드릴, 하단 탭바, 복합형
+- 모바일에서 `page-nav`의 가로 스크롤 대신 사용. 교육 랜딩 예시에서 목록으로 골라 비교
+
 ### 2026-12-24 (예시 사진 자리와 무료 이미지 출처)
 - `guide\foundations\images.md`: GDWEB 무료 이미지 조건 (사용대상만 상업 이용, 재배포 금지, 로그인 후 내려받기)
 - 교육 랜딩 예시에 사진 자리 2곳. 파일은 `showcase\images\`에 직접 저장 (Git 제외, `README.md` 참고). 아직 사진은 넣지 않음
