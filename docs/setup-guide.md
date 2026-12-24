@@ -44,6 +44,7 @@ npx playwright --version
 | 도구 | 용도 | 실행 (cmd) |
 |---|---|---|
 | `tools\check-contrast.js` | 색상표의 흰 배경 대비 검사 (500단계 3:1, 600단계 이상 4.5:1) | `node tools\check-contrast.js` 또는 `node tools\check-contrast.js 검사할파일.css` |
+| `tools\section-scan.js` | 업종별 사이트의 메뉴·섹션·색·글꼴 분석 + 캡처 | `node tools\section-scan.js <저장폴더> <이름> <주소>` |
 | `showcase\index.html` | 디자인 가이드 견본 페이지 | VS Code에서 파일 우클릭 → **Open with Live Server** |
 | `showcase\fonts.html` | 무료 웹폰트 13종 견본 (불러오기 상태 표시) | 위와 같음 |
 | `showcase\colors.html` | 브랜드 세트 6가지와 배경 조합 패턴 견본 | 위와 같음 |
@@ -56,6 +57,7 @@ npx playwright --version
 | `node_modules\` | `npm install`로 다시 설치 가능 | `npm install` |
 | Playwright 브라우저 | 사용자 폴더에 따로 설치됨 | `npx playwright install chromium` |
 | `references\*\screenshots\` | 캡처 용량이 큼 | 필요하면 추출 스크립트로 다시 캡처하거나 USB·클라우드로 복사 |
+| `references\sections\*\screenshots\` | 업종 분석 캡처, 용량이 큼 | `tools\section-scan.js`로 다시 캡처 (각 업종 폴더 README에 명령) |
 
 ## 6. Git 사용 방법
 ### 처음 한 번

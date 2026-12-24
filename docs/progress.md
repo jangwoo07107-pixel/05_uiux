@@ -21,7 +21,8 @@
 ## 다음 할 일
 1. ~~무료 웹폰트 정리~~ (완료, `guide\foundations\fonts.md`)
 2. ~~컬러 조합~~ (완료, `guide\foundations\color-combinations.md`, 견본 `showcase\colors.html`)
-3. 업종별 분석: 교육 → 창업 → B2B, 업종마다 홈페이지(메뉴·섹션) + 랜딩(섹션) 각 3~5곳
+3. 업종별 분석: ~~교육~~ (v0.1 완료, 랜딩 2곳 추가 필요) → 창업 → B2B
+   - 이후: 관리자(Admin) 가이드 (`guide\admin\README.md` 계획: 공식 디자인 시스템 분석 기본, Figma 템플릿 보조)
 4. 상시: 숏츠·SNS 요령 기록·검증 (`references\trends\tips.md`)
 5. 7단계: 01_ybedu-landing에 가이드 적용 (교육 분석 뒤)
 6. 필요해지면: 모달, 탭, 아코디언(FAQ) 컴포넌트, 다크 모드
@@ -43,6 +44,16 @@
 - 섹션 관찰 기록은 `references\sections\업종\`, 확정 기준은 `guide\patterns\`
 
 ## 변경 기록
+### 2026-12-24 (교육 업종 분석 v0.1, 관리자 가이드 자리)
+- 관리자 가이드 자리: `guide\admin\README.md`(차이점, 구조, 계획), `references\admin\README.md`. 결정: 공식 디자인 시스템(Polaris → Carbon → Ant Design) 분석이 기본, Figma 무료 템플릿은 화면 예시 보조 (업종 분석 뒤 진행)
+- 도구 `tools\section-scan.js` 새로 만듦: 메뉴 구조, 섹션 순서(위치·배경·제목·버튼·카드·입력칸), 색·글꼴, 푸터 필수 정보, 전체·첫 화면·섹션별 캡처
+  - 고친 것: `<section>` 없는 사이트는 큰 상자를 따라 들어가 섹션 층을 찾도록, `display: contents` 상자(높이 0) 건너뛰기
+  - 한계: 포털형 홈페이지는 자동 섹션 탐지가 부정확 → 캡처를 직접 보고 기록
+- 교육 업종 6곳 관찰 (`references\sections\education\`): 에듀윌, 휴넷, 해커스자격증, 내일배움캠프(메인), 휴넷평생교육원(학점은행제), 내일배움캠프 PM 과정(랜딩)
+  - `01_ybedu-landing`이 학점은행제 성인 대상 랜딩이라 성인 교육 사이트 위주로 선택
+- 정리: `guide\patterns\industries\education-homepage.md`(메뉴 구조 추천안, 메인 섹션 10단계, 하위 페이지, 색·글꼴 경향), `education-landing.md`(설득 흐름 13단계, 행동 버튼 위치, 신청 양식 기준, 01 프로젝트 적용 목록)
+  - 랜딩은 완전한 랜딩 1곳 위주라 v0.1. 학점은행제·자격증 과정 랜딩 2곳을 더 보고 v1.0
+
 ### 2026-12-24 (컬러 조합)
 - `guide\foundations\color-combinations.md` 작성: 색 역할 3가지(중립 60 / 브랜드 30 / 강조 5~10), 회색 온도 맞추기, 브랜드 세트 6가지(업종·분위기·강조색 짝), 배경 조합 패턴 4가지, 쓰는 법, 하지 말 것
 - `tokens.css`

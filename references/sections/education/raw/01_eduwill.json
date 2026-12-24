@@ -1,0 +1,293 @@
+{
+  "390": {
+    "title": "자격증 인강| 공인중개사·주택관리사·공무원·전기기사| 에듀윌",
+    "pageHeight": 8805,
+    "header": {
+      "height": 37,
+      "position": "relative",
+      "buttons": [],
+      "visibleLinks": [
+        "로그인",
+        "고객센터",
+        "나의강의실"
+      ]
+    },
+    "menu": [],
+    "sections": [
+      {
+        "order": 1,
+        "top": 3376,
+        "height": 4418,
+        "bg": "#f8f9fc",
+        "title": "1600-6700",
+        "titleSize": "40px",
+        "titleFont": "Montserrat",
+        "buttons": [
+          "스마트 추천",
+          "#9급공무원",
+          "#공인중개사",
+          "#주택관리사"
+        ],
+        "images": 53,
+        "cards": 5,
+        "inputs": 13
+      },
+      {
+        "order": 2,
+        "top": 7794,
+        "height": 599,
+        "bg": "#f8f9fc",
+        "title": "에듀윌은 합격이다",
+        "titleSize": "16px",
+        "titleFont": "Roboto",
+        "buttons": [],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 3,
+        "top": 8392,
+        "height": 412,
+        "bg": "#f8f9fc",
+        "title": "회사소개 | 인재채용 | 강사 저자 모집 | 윤리경영 | 이용약관 | 개인정보처리방침 | ",
+        "titleSize": "16px",
+        "titleFont": "돋움",
+        "buttons": [
+          "패밀리 사이트",
+          "제휴 및 인증안내"
+        ],
+        "images": 19,
+        "cards": 0,
+        "inputs": 0
+      }
+    ],
+    "footer": {
+      "height": 0,
+      "bg": "#ffffff",
+      "has": {
+        "사업자등록번호": false,
+        "대표자": false,
+        "주소": false,
+        "전화": false,
+        "개인정보처리방침": false,
+        "이용약관": false,
+        "통신판매업": false,
+        "원격평생교육원": false
+      },
+      "links": [
+        "닫기",
+        "EBS",
+        "국민일보",
+        "고려대학교",
+        "SK텔레콤",
+        "대통령상 수상",
+        "정보통신부장관상 수상",
+        "과학기술부장관상 수상",
+        "산업자원부장관상 수상",
+        "EBS",
+        "고려대학교",
+        "법무부",
+        "한국생산성본부",
+        "이노비즈 기업인증",
+        "경영혁신형 기업인증",
+        "이러닝 기업인증",
+        "우수벤처 기업인증",
+        "SBS",
+        "한국일보",
+        "한국경제TV",
+        "국민일보"
+      ]
+    },
+    "colors": {
+      "text": [
+        "#2d3140 ×176",
+        "#0d0f13 ×51",
+        "#ef4444 ×27",
+        "#6b7280 ×16",
+        "#666666 ×16",
+        "#ffffff ×9",
+        "#000000 ×6",
+        "#d97706 ×6"
+      ],
+      "bg": [
+        "#3b82f6 ×74",
+        "#fef2f2 ×27",
+        "#ffffff ×23",
+        "#f8fafc ×14",
+        "#f4f1ea ×7",
+        "#fafbfc ×7",
+        "#f5f5f7 ×6",
+        "#fffbeb ×6"
+      ],
+      "button": [
+        "#f5f5f7 ×6",
+        "#272727 ×4",
+        "#ffffff ×1"
+      ]
+    },
+    "fonts": {
+      "all": [
+        "Pretendard ×280",
+        "돋움 ×22",
+        "Noto Sans KR ×14",
+        "-apple-system ×1",
+        "Montserrat ×1"
+      ],
+      "heading": "Pretendard",
+      "bodySize": [
+        "14px ×186",
+        "16px ×34",
+        "10.4px ×33",
+        "12px ×28"
+      ]
+    }
+  },
+  "1440": {
+    "title": "자격증 인강| 공인중개사·주택관리사·공무원·전기기사| 에듀윌",
+    "pageHeight": 6329,
+    "header": {
+      "height": 37,
+      "position": "relative",
+      "buttons": [],
+      "visibleLinks": [
+        "로그인",
+        "고객센터",
+        "나의강의실"
+      ]
+    },
+    "menu": [],
+    "sections": [
+      {
+        "order": 1,
+        "top": 900,
+        "height": 4418,
+        "bg": "#f8f9fc",
+        "title": "1600-6700",
+        "titleSize": "40px",
+        "titleFont": "Montserrat",
+        "buttons": [
+          "스마트 추천",
+          "#9급공무원",
+          "#공인중개사",
+          "#주택관리사"
+        ],
+        "images": 53,
+        "cards": 5,
+        "inputs": 13
+      },
+      {
+        "order": 2,
+        "top": 5318,
+        "height": 599,
+        "bg": "#f8f9fc",
+        "title": "에듀윌은 합격이다",
+        "titleSize": "16px",
+        "titleFont": "Roboto",
+        "buttons": [],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 3,
+        "top": 5916,
+        "height": 412,
+        "bg": "#f8f9fc",
+        "title": "회사소개 | 인재채용 | 강사 저자 모집 | 윤리경영 | 이용약관 | 개인정보처리방침 | ",
+        "titleSize": "16px",
+        "titleFont": "돋움",
+        "buttons": [
+          "패밀리 사이트",
+          "제휴 및 인증안내"
+        ],
+        "images": 19,
+        "cards": 0,
+        "inputs": 0
+      }
+    ],
+    "footer": {
+      "height": 0,
+      "bg": "#ffffff",
+      "has": {
+        "사업자등록번호": false,
+        "대표자": false,
+        "주소": false,
+        "전화": false,
+        "개인정보처리방침": false,
+        "이용약관": false,
+        "통신판매업": false,
+        "원격평생교육원": false
+      },
+      "links": [
+        "닫기",
+        "EBS",
+        "국민일보",
+        "고려대학교",
+        "SK텔레콤",
+        "대통령상 수상",
+        "정보통신부장관상 수상",
+        "과학기술부장관상 수상",
+        "산업자원부장관상 수상",
+        "EBS",
+        "고려대학교",
+        "법무부",
+        "한국생산성본부",
+        "이노비즈 기업인증",
+        "경영혁신형 기업인증",
+        "이러닝 기업인증",
+        "우수벤처 기업인증",
+        "SBS",
+        "한국일보",
+        "한국경제TV",
+        "국민일보"
+      ]
+    },
+    "colors": {
+      "text": [
+        "#2d3140 ×176",
+        "#0d0f13 ×51",
+        "#ef4444 ×27",
+        "#6b7280 ×16",
+        "#666666 ×16",
+        "#ffffff ×9",
+        "#000000 ×6",
+        "#d97706 ×6"
+      ],
+      "bg": [
+        "#3b82f6 ×74",
+        "#fef2f2 ×27",
+        "#ffffff ×23",
+        "#f8fafc ×14",
+        "#f4f1ea ×7",
+        "#fafbfc ×7",
+        "#f5f5f7 ×6",
+        "#fffbeb ×6"
+      ],
+      "button": [
+        "#f5f5f7 ×6",
+        "#272727 ×4",
+        "#ffffff ×1"
+      ]
+    },
+    "fonts": {
+      "all": [
+        "Pretendard ×280",
+        "돋움 ×22",
+        "Noto Sans KR ×14",
+        "-apple-system ×1",
+        "Montserrat ×1"
+      ],
+      "heading": "Pretendard",
+      "bodySize": [
+        "14px ×186",
+        "16px ×34",
+        "10.4px ×33",
+        "12px ×28"
+      ]
+    }
+  },
+  "name": "01_eduwill",
+  "url": "https://www.eduwill.net",
+  "scannedAt": "2026-12-24T06:18:54.400Z"
+}

@@ -1,0 +1,393 @@
+{
+  "390": {
+    "title": "AI 시대를 돌파할 취업 솔루션 | 내일배움캠프",
+    "pageHeight": 6416,
+    "header": {
+      "height": 51,
+      "position": "fixed",
+      "buttons": [],
+      "visibleLinks": [
+        "취업 지원",
+        "무료 콘텐츠",
+        "이벤트",
+        "FAQ",
+        "게임 서버 개발 마감임박",
+        "상품 기획 · PM 마감임박",
+        "마케터",
+        "백엔드 올인원 모집중",
+        "고객센터"
+      ]
+    },
+    "menu": [
+      {
+        "label": "취업 지원",
+        "sub": []
+      },
+      {
+        "label": "취업 사례",
+        "sub": []
+      },
+      {
+        "label": "FAQ",
+        "sub": []
+      }
+    ],
+    "sections": [
+      {
+        "order": 1,
+        "top": 320,
+        "height": 320,
+        "bg": "#ffffff",
+        "title": "단기과정 부트캠프 게임 서버 개발 마감임박",
+        "titleSize": "15px",
+        "titleFont": "Pretendard",
+        "buttons": [],
+        "images": 0,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 2,
+        "top": 611,
+        "height": 1067,
+        "bg": "#ffffff",
+        "title": "AI 시대에 대응하는 직무 역량 부트캠프",
+        "titleSize": "22px",
+        "titleFont": "Pretendard",
+        "buttons": [
+          "1:1 문의하기"
+        ],
+        "images": 6,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 3,
+        "top": 1678,
+        "height": 514,
+        "bg": "#f1f1f3",
+        "title": "처음이라 막막하신가요? 지원금부터 취업지원까지, 상세히 알려드려요.",
+        "titleSize": "22px",
+        "titleFont": "Pretendard",
+        "buttons": [],
+        "images": 6,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 4,
+        "top": 2192,
+        "height": 743,
+        "bg": "#ffffff",
+        "title": "압도적인 취업 교육 퀄리티를 직접 확인해 보세요",
+        "titleSize": "22px",
+        "titleFont": "Pretendard",
+        "buttons": [],
+        "images": 2,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 5,
+        "top": 2935,
+        "height": 1874,
+        "bg": "#ffffff",
+        "title": "단 한 명도 빠짐없이 취업 끝까지 책임집니다",
+        "titleSize": "22px",
+        "titleFont": "Pretendard",
+        "buttons": [
+          "취업 프로그램 더보기"
+        ],
+        "images": 11,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 6,
+        "top": 4809,
+        "height": 320,
+        "bg": "#f1f1f3",
+        "title": "기다리는 부트캠프가 있다면? 가장 먼저 오픈 소식을 알려드려요.",
+        "titleSize": "22px",
+        "titleFont": "Pretendard",
+        "buttons": [],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 7,
+        "top": 5129,
+        "height": 868,
+        "bg": "#ffffff",
+        "title": "먼저 취업한 선배들의 성장 이야기를 확인해 보세요",
+        "titleSize": "22px",
+        "titleFont": "Pretendard",
+        "buttons": [
+          "아티클 더 보기"
+        ],
+        "images": 13,
+        "cards": 6,
+        "inputs": 0
+      },
+      {
+        "order": 8,
+        "top": 5997,
+        "height": 180,
+        "bg": "#0d0e11",
+        "title": "AI 시대 취업, 내일배움캠프로 끝내보세요",
+        "titleSize": "22px",
+        "titleFont": "Pretendard",
+        "buttons": [],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      }
+    ],
+    "footer": {
+      "height": 239,
+      "bg": "#ffffff",
+      "has": {
+        "사업자등록번호": false,
+        "대표자": false,
+        "주소": false,
+        "전화": false,
+        "개인정보처리방침": true,
+        "이용약관": true,
+        "통신판매업": false,
+        "원격평생교육원": false
+      },
+      "links": [
+        "개인정보처리방침",
+        "서비스 이용약관",
+        "고객센터",
+        "KDT신문고"
+      ]
+    },
+    "colors": {
+      "text": [
+        "#40414b ×29",
+        "#a4a7b0 ×21",
+        "#0d0e11 ×16",
+        "#858893 ×16",
+        "#ffffff ×7",
+        "#ff5a36 ×4",
+        "#ff7791 ×3",
+        "#000000 ×3"
+      ],
+      "bg": [
+        "#ffffff ×12",
+        "#ffedf7 ×4",
+        "#141617(0.6) ×4",
+        "#f1f1f3 ×3",
+        "#0484f6 ×1",
+        "#effbfe ×1",
+        "#faeffe ×1",
+        "#fa0030 ×1"
+      ],
+      "button": [
+        "#ffffff ×2",
+        "#0484f6 ×1"
+      ]
+    },
+    "fonts": {
+      "all": [
+        "Pretendard ×104"
+      ],
+      "heading": "Times New Roman",
+      "bodySize": [
+        "15px ×30",
+        "13px ×29",
+        "18px ×11",
+        "11px ×11"
+      ]
+    }
+  },
+  "1440": {
+    "title": "AI 시대를 돌파할 취업 솔루션 | 내일배움캠프",
+    "pageHeight": 6649,
+    "header": {
+      "height": 61,
+      "position": "fixed",
+      "buttons": [],
+      "visibleLinks": [
+        "무료 콘텐츠",
+        "이벤트"
+      ]
+    },
+    "menu": [
+      {
+        "label": "취업 지원",
+        "sub": []
+      },
+      {
+        "label": "취업 사례",
+        "sub": []
+      },
+      {
+        "label": "FAQ",
+        "sub": []
+      }
+    ],
+    "sections": [
+      {
+        "order": 1,
+        "top": 540,
+        "height": 1236,
+        "bg": "#ffffff",
+        "title": "AI 시대에 대응하는 직무 역량 부트캠프",
+        "titleSize": "32px",
+        "titleFont": "Pretendard",
+        "buttons": [
+          "1:1 문의하기"
+        ],
+        "images": 6,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 2,
+        "top": 1776,
+        "height": 613,
+        "bg": "#f1f1f3",
+        "title": "처음이라 막막하신가요? 지원금부터 취업지원까지, 상세히 알려드려요.",
+        "titleSize": "32px",
+        "titleFont": "Pretendard",
+        "buttons": [],
+        "images": 6,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 3,
+        "top": 2389,
+        "height": 711,
+        "bg": "#ffffff",
+        "title": "압도적인 취업 교육 퀄리티를 직접 확인해 보세요",
+        "titleSize": "32px",
+        "titleFont": "Pretendard",
+        "buttons": [],
+        "images": 2,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 4,
+        "top": 3100,
+        "height": 1700,
+        "bg": "#ffffff",
+        "title": "단 한 명도 빠짐없이 취업 끝까지 책임집니다",
+        "titleSize": "32px",
+        "titleFont": "Pretendard",
+        "buttons": [
+          "취업 지원 더보기"
+        ],
+        "images": 11,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 5,
+        "top": 4800,
+        "height": 280,
+        "bg": "#f1f1f3",
+        "title": "기다리는 부트캠프가 있다면? 가장 먼저 오픈 소식을 알려드려요.",
+        "titleSize": "32px",
+        "titleFont": "Pretendard",
+        "buttons": [],
+        "images": 2,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 6,
+        "top": 5080,
+        "height": 1058,
+        "bg": "#ffffff",
+        "title": "먼저 취업한 선배들의 성장 이야기를 확인해 보세요",
+        "titleSize": "32px",
+        "titleFont": "Pretendard",
+        "buttons": [
+          "아티클 더 보기"
+        ],
+        "images": 17,
+        "cards": 6,
+        "inputs": 0
+      },
+      {
+        "order": 7,
+        "top": 6138,
+        "height": 288,
+        "bg": "#0d0e11",
+        "title": "AI 시대 취업, 내일배움캠프로 끝내보세요",
+        "titleSize": "40px",
+        "titleFont": "Pretendard",
+        "buttons": [],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      }
+    ],
+    "footer": {
+      "height": 223,
+      "bg": "#ffffff",
+      "has": {
+        "사업자등록번호": true,
+        "대표자": true,
+        "주소": true,
+        "전화": true,
+        "개인정보처리방침": true,
+        "이용약관": true,
+        "통신판매업": true,
+        "원격평생교육원": true
+      },
+      "links": [
+        "개인정보처리방침",
+        "서비스 이용약관",
+        "고객센터",
+        "KDT신문고"
+      ]
+    },
+    "colors": {
+      "text": [
+        "#40414b ×26",
+        "#a4a7b0 ×18",
+        "#858893 ×16",
+        "#0d0e11 ×15",
+        "#ffffff ×7",
+        "#ff5a36 ×4",
+        "#000000 ×3",
+        "#666874 ×2"
+      ],
+      "bg": [
+        "#ffffff ×11",
+        "#141617(0.6) ×4",
+        "#f1f1f3 ×3",
+        "#0484f6 ×1",
+        "#ffedf7 ×1",
+        "#effbfe ×1",
+        "#faeffe ×1",
+        "#fa0030 ×1"
+      ],
+      "button": [
+        "#ffffff ×2",
+        "#0484f6 ×1"
+      ]
+    },
+    "fonts": {
+      "all": [
+        "Pretendard ×94"
+      ],
+      "heading": "Times New Roman",
+      "bodySize": [
+        "15px ×28",
+        "13px ×20",
+        "14px ×12",
+        "22px ×10"
+      ]
+    }
+  },
+  "name": "04_nbcamp",
+  "url": "https://nbcamp.spartaclub.kr",
+  "scannedAt": "2026-12-24T06:14:52.482Z"
+}

@@ -1,0 +1,351 @@
+{
+  "390": {
+    "title": "휴넷 ::: NO.1 L&D(Learning&Development) COMPANY",
+    "pageHeight": 2286,
+    "header": {
+      "height": 32,
+      "position": "static",
+      "buttons": [],
+      "visibleLinks": [
+        "회사소개",
+        "인재채용",
+        "제휴문의",
+        "이용약관",
+        "개인정보처리방침",
+        "패밀리 사이트"
+      ]
+    },
+    "menu": [
+      {
+        "label": "회사소개",
+        "sub": [
+          "회사소개"
+        ]
+      },
+      {
+        "label": "인재채용",
+        "sub": [
+          "인재채용"
+        ]
+      },
+      {
+        "label": "제휴문의",
+        "sub": [
+          "제휴문의"
+        ]
+      },
+      {
+        "label": "이용약관",
+        "sub": [
+          "이용약관"
+        ]
+      },
+      {
+        "label": "개인정보처리방침",
+        "sub": [
+          "개인정보처리방침"
+        ]
+      },
+      {
+        "label": "패밀리 사이트",
+        "sub": [
+          "행복한성공",
+          "탤런트뱅크",
+          "쉬플리코리아",
+          "휴넷이지런"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "order": 1,
+        "top": 219,
+        "height": 470,
+        "bg": "#ffffff",
+        "title": "주요 서비스 기업교육 휴넷CEO 휴넷MBA 하이브리드 러닝 휴넷 리더스아카데미 법정의무교육",
+        "titleSize": "16px",
+        "titleFont": "Noto Sans KR",
+        "buttons": [
+          "휴넷 NOW"
+        ],
+        "images": 3,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 2,
+        "top": 689,
+        "height": 1264,
+        "bg": "#ffffff",
+        "title": "휴넷 AI 칼리지",
+        "titleSize": "28px",
+        "titleFont": "Noto Sans KR",
+        "buttons": [
+          "GO"
+        ],
+        "images": 13,
+        "cards": 6,
+        "inputs": 0
+      },
+      {
+        "order": 3,
+        "top": 689,
+        "height": 1334,
+        "bg": "#ffffff",
+        "title": "QUICK 1:1 상담",
+        "titleSize": "16px",
+        "titleFont": "Noto Sans KR",
+        "buttons": [
+          "QUICK"
+        ],
+        "images": 0,
+        "cards": 0,
+        "inputs": 0
+      }
+    ],
+    "footer": {
+      "height": 263,
+      "bg": "#ffffff",
+      "has": {
+        "사업자등록번호": true,
+        "대표자": true,
+        "주소": true,
+        "전화": true,
+        "개인정보처리방침": true,
+        "이용약관": true,
+        "통신판매업": true,
+        "원격평생교육원": false
+      },
+      "links": [
+        "회사소개",
+        "인재채용",
+        "제휴문의",
+        "이용약관",
+        "개인정보처리방침",
+        "행복한성공",
+        "탤런트뱅크",
+        "쉬플리코리아",
+        "휴넷이지런",
+        "사업자정보확인",
+        "찾아오시는길",
+        "고객행복센터 1588-6559"
+      ]
+    },
+    "colors": {
+      "text": [
+        "#000000 ×42",
+        "#ffffff ×13",
+        "#20222d ×12",
+        "#737373 ×12",
+        "#000000(0.6) ×10",
+        "#6d6d6d ×8",
+        "#818181 ×7",
+        "#555555 ×4"
+      ],
+      "bg": [
+        "#ffffff ×3",
+        "#ff0019 ×3",
+        "#000000(0.2) ×3",
+        "#950103 ×1",
+        "#333333(0.5) ×1",
+        "#08001f ×1",
+        "#fcf6e6 ×1",
+        "#888888 ×1"
+      ],
+      "button": [
+        "#ff0019 ×3",
+        "#000000(0.2) ×3",
+        "#888888 ×1"
+      ]
+    },
+    "fonts": {
+      "all": [
+        "Noto Sans KR ×106",
+        "Pretendard ×12"
+      ],
+      "heading": "Noto Sans KR",
+      "bodySize": [
+        "14px ×42",
+        "16px ×33",
+        "11px ×11",
+        "12px ×10"
+      ]
+    }
+  },
+  "1440": {
+    "title": "휴넷 ::: NO.1 L&D(Learning&Development) COMPANY",
+    "pageHeight": 2286,
+    "header": {
+      "height": 32,
+      "position": "static",
+      "buttons": [],
+      "visibleLinks": [
+        "회사소개",
+        "인재채용",
+        "제휴문의",
+        "이용약관",
+        "개인정보처리방침",
+        "패밀리 사이트"
+      ]
+    },
+    "menu": [
+      {
+        "label": "회사소개",
+        "sub": [
+          "회사소개"
+        ]
+      },
+      {
+        "label": "인재채용",
+        "sub": [
+          "인재채용"
+        ]
+      },
+      {
+        "label": "제휴문의",
+        "sub": [
+          "제휴문의"
+        ]
+      },
+      {
+        "label": "이용약관",
+        "sub": [
+          "이용약관"
+        ]
+      },
+      {
+        "label": "개인정보처리방침",
+        "sub": [
+          "개인정보처리방침"
+        ]
+      },
+      {
+        "label": "패밀리 사이트",
+        "sub": [
+          "행복한성공",
+          "탤런트뱅크",
+          "쉬플리코리아",
+          "휴넷이지런"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "order": 1,
+        "top": 219,
+        "height": 470,
+        "bg": "#ffffff",
+        "title": "주요 서비스 기업교육 휴넷CEO 휴넷MBA 하이브리드 러닝 휴넷 리더스아카데미 법정의무교육",
+        "titleSize": "16px",
+        "titleFont": "Noto Sans KR",
+        "buttons": [
+          "휴넷 NOW"
+        ],
+        "images": 3,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 2,
+        "top": 689,
+        "height": 1264,
+        "bg": "#ffffff",
+        "title": "휴넷 AI 칼리지",
+        "titleSize": "28px",
+        "titleFont": "Noto Sans KR",
+        "buttons": [
+          "GO"
+        ],
+        "images": 13,
+        "cards": 6,
+        "inputs": 0
+      },
+      {
+        "order": 3,
+        "top": 689,
+        "height": 1334,
+        "bg": "#ffffff",
+        "title": "QUICK 1:1 상담",
+        "titleSize": "16px",
+        "titleFont": "Noto Sans KR",
+        "buttons": [
+          "QUICK"
+        ],
+        "images": 0,
+        "cards": 0,
+        "inputs": 0
+      }
+    ],
+    "footer": {
+      "height": 263,
+      "bg": "#ffffff",
+      "has": {
+        "사업자등록번호": true,
+        "대표자": true,
+        "주소": true,
+        "전화": true,
+        "개인정보처리방침": true,
+        "이용약관": true,
+        "통신판매업": true,
+        "원격평생교육원": false
+      },
+      "links": [
+        "회사소개",
+        "인재채용",
+        "제휴문의",
+        "이용약관",
+        "개인정보처리방침",
+        "행복한성공",
+        "탤런트뱅크",
+        "쉬플리코리아",
+        "휴넷이지런",
+        "사업자정보확인",
+        "찾아오시는길",
+        "고객행복센터 1588-6559"
+      ]
+    },
+    "colors": {
+      "text": [
+        "#000000 ×42",
+        "#ffffff ×13",
+        "#20222d ×12",
+        "#737373 ×12",
+        "#000000(0.6) ×10",
+        "#6d6d6d ×8",
+        "#818181 ×7",
+        "#555555 ×4"
+      ],
+      "bg": [
+        "#ffffff ×3",
+        "#ff0019 ×3",
+        "#000000(0.2) ×3",
+        "#950103 ×1",
+        "#333333(0.5) ×1",
+        "#08001f ×1",
+        "#fcf6e6 ×1",
+        "#888888 ×1"
+      ],
+      "button": [
+        "#ff0019 ×3",
+        "#000000(0.2) ×3",
+        "#888888 ×1"
+      ]
+    },
+    "fonts": {
+      "all": [
+        "Noto Sans KR ×106",
+        "Pretendard ×12"
+      ],
+      "heading": "Noto Sans KR",
+      "bodySize": [
+        "14px ×42",
+        "16px ×33",
+        "11px ×11",
+        "12px ×10"
+      ]
+    }
+  },
+  "name": "02_hunet",
+  "url": "https://www.hunet.co.kr",
+  "scannedAt": "2026-12-24T06:20:34.638Z"
+}

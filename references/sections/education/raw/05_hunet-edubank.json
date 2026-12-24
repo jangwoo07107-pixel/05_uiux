@@ -1,0 +1,475 @@
+{
+  "390": {
+    "title": "휴넷평생교육원 | 학점은행제 차이는 디테일로부터",
+    "pageHeight": 5359,
+    "header": {
+      "height": 162,
+      "position": "relative",
+      "buttons": [],
+      "visibleLinks": [
+        "로그인",
+        "회원가입",
+        "학습설계",
+        "장바구니",
+        "쿠폰",
+        "MY 강의실",
+        "전체메뉴",
+        "수강신청",
+        "사회복지사",
+        "경영학/기사",
+        "심리학사",
+        "CPA/AICPA",
+        "한국어교원",
+        "평생교육사",
+        "반려동물관리"
+      ]
+    },
+    "menu": [
+      {
+        "label": "수강신청",
+        "sub": [
+          "수강신청"
+        ]
+      },
+      {
+        "label": "사회복지사",
+        "sub": [
+          "사회복지사"
+        ]
+      },
+      {
+        "label": "경영학/기사",
+        "sub": [
+          "경영학/기사"
+        ]
+      },
+      {
+        "label": "심리학사",
+        "sub": [
+          "심리학사"
+        ]
+      },
+      {
+        "label": "CPA/AICPA",
+        "sub": [
+          "CPA/AICPA"
+        ]
+      },
+      {
+        "label": "한국어교원",
+        "sub": [
+          "한국어교원"
+        ]
+      },
+      {
+        "label": "평생교육사",
+        "sub": [
+          "평생교육사"
+        ]
+      },
+      {
+        "label": "반려동물관리",
+        "sub": [
+          "반려동물관리"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "order": 1,
+        "top": 872,
+        "height": 903,
+        "bg": "#ffffff",
+        "title": "1600-9005",
+        "titleSize": "44px",
+        "titleFont": "Noto Sans KR",
+        "buttons": [
+          "77% 할인 사회복지사2급 시크릿 추",
+          "81% 할인 경영학 학위 1과목 0원",
+          "81% 할인 심리학 학위 1과목 0원",
+          "85% 할인 한국어교원2급 실습개정 "
+        ],
+        "images": 10,
+        "cards": 5,
+        "inputs": 0
+      },
+      {
+        "order": 2,
+        "top": 1775,
+        "height": 510,
+        "bg": "#f8fafd",
+        "title": "휴넷평생교육원 200% 활용",
+        "titleSize": "30px",
+        "titleFont": "Noto Sans KR",
+        "buttons": [],
+        "images": 7,
+        "cards": 7,
+        "inputs": 0
+      },
+      {
+        "order": 3,
+        "top": 2285,
+        "height": 494,
+        "bg": "#ffffff",
+        "title": "휴넷평생교육원 장학생 성공스토리",
+        "titleSize": "30px",
+        "titleFont": "Noto Sans KR",
+        "buttons": [],
+        "images": 9,
+        "cards": 9,
+        "inputs": 0
+      },
+      {
+        "order": 4,
+        "top": 2779,
+        "height": 924,
+        "bg": "#f8fafd",
+        "title": "질문으로 알아보는 휴넷평생교육원",
+        "titleSize": "30px",
+        "titleFont": "Noto Sans KR",
+        "buttons": [
+          "Q.수료 하기 쉬워요?",
+          "Q.수업 듣기 편한가요?",
+          "Q.잘 챙겨주나요?",
+          "Q.믿을 만 한가요?"
+        ],
+        "images": 0,
+        "cards": 5,
+        "inputs": 0
+      },
+      {
+        "order": 5,
+        "top": 3703,
+        "height": 1142,
+        "bg": "#ffffff",
+        "title": "휴넷평생교육원 가이드북",
+        "titleSize": "30px",
+        "titleFont": "Noto Sans KR",
+        "buttons": [
+          "Q ★해외 거주 시 알림톡 수신 안내",
+          "Q 실습기관 관리번호는 어떻게 확인하",
+          "Q AICPA 영문성적표 이메일 발급",
+          "Q 중복 로그인 되었다며 로그아웃 됩"
+        ],
+        "images": 10,
+        "cards": 8,
+        "inputs": 0
+      },
+      {
+        "order": 6,
+        "top": 4844,
+        "height": 272,
+        "bg": "#fafafa",
+        "title": "2020년 직업능력개발 유공 대통령 표창 수상 고용노동부 주관 2015년 대한민국 지식서비",
+        "titleSize": "16px",
+        "titleFont": "Noto Sans KR",
+        "buttons": [],
+        "images": 6,
+        "cards": 6,
+        "inputs": 0
+      }
+    ],
+    "footer": {
+      "height": 161,
+      "bg": "#ffffff",
+      "has": {
+        "사업자등록번호": true,
+        "대표자": true,
+        "주소": true,
+        "전화": true,
+        "개인정보처리방침": true,
+        "이용약관": true,
+        "통신판매업": true,
+        "원격평생교육원": false
+      },
+      "links": [
+        "회사소개",
+        "제휴문의",
+        "이용약관",
+        "개인정보 처리방침",
+        "정보공시",
+        "통신판매업신고 : 제 2023-서울구"
+      ]
+    },
+    "colors": {
+      "text": [
+        "#222222 ×64",
+        "#000000 ×58",
+        "#767676 ×39",
+        "#ffffff ×30",
+        "#111111 ×17",
+        "#4a64e5 ×9",
+        "#616161 ×8",
+        "#666666 ×6"
+      ],
+      "bg": [
+        "#ffffff ×39",
+        "#e2ebf8 ×13",
+        "#f8fafd ×6",
+        "#3650db ×5",
+        "#eeeeee ×4",
+        "#430070 ×3",
+        "#000000 ×2",
+        "#333333 ×2"
+      ],
+      "button": [
+        "#ffffff ×8",
+        "#f8fafd ×4",
+        "#333333 ×2",
+        "#4a64f5 ×1",
+        "#1c1f2a ×1",
+        "#5066ec ×1"
+      ]
+    },
+    "fonts": {
+      "all": [
+        "Noto Sans KR ×257"
+      ],
+      "heading": "Noto Sans KR",
+      "bodySize": [
+        "16px ×75",
+        "14px ×34",
+        "12px ×30",
+        "20px ×26"
+      ]
+    }
+  },
+  "1440": {
+    "title": "휴넷평생교육원 | 학점은행제 차이는 디테일로부터",
+    "pageHeight": 5359,
+    "header": {
+      "height": 162,
+      "position": "relative",
+      "buttons": [],
+      "visibleLinks": [
+        "로그인",
+        "회원가입",
+        "학습설계",
+        "장바구니",
+        "쿠폰",
+        "MY 강의실",
+        "전체메뉴",
+        "수강신청",
+        "사회복지사",
+        "경영학/기사",
+        "심리학사",
+        "CPA/AICPA",
+        "한국어교원",
+        "평생교육사",
+        "반려동물관리"
+      ]
+    },
+    "menu": [
+      {
+        "label": "수강신청",
+        "sub": [
+          "수강신청"
+        ]
+      },
+      {
+        "label": "사회복지사",
+        "sub": [
+          "사회복지사"
+        ]
+      },
+      {
+        "label": "경영학/기사",
+        "sub": [
+          "경영학/기사"
+        ]
+      },
+      {
+        "label": "심리학사",
+        "sub": [
+          "심리학사"
+        ]
+      },
+      {
+        "label": "CPA/AICPA",
+        "sub": [
+          "CPA/AICPA"
+        ]
+      },
+      {
+        "label": "한국어교원",
+        "sub": [
+          "한국어교원"
+        ]
+      },
+      {
+        "label": "평생교육사",
+        "sub": [
+          "평생교육사"
+        ]
+      },
+      {
+        "label": "반려동물관리",
+        "sub": [
+          "반려동물관리"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "order": 1,
+        "top": 872,
+        "height": 903,
+        "bg": "#ffffff",
+        "title": "1600-9005",
+        "titleSize": "44px",
+        "titleFont": "Noto Sans KR",
+        "buttons": [
+          "77% 할인 사회복지사2급 시크릿 추",
+          "81% 할인 경영학 학위 1과목 0원",
+          "81% 할인 심리학 학위 1과목 0원",
+          "85% 할인 한국어교원2급 실습개정 "
+        ],
+        "images": 10,
+        "cards": 5,
+        "inputs": 0
+      },
+      {
+        "order": 2,
+        "top": 1775,
+        "height": 510,
+        "bg": "#f8fafd",
+        "title": "휴넷평생교육원 200% 활용",
+        "titleSize": "30px",
+        "titleFont": "Noto Sans KR",
+        "buttons": [],
+        "images": 7,
+        "cards": 7,
+        "inputs": 0
+      },
+      {
+        "order": 3,
+        "top": 2285,
+        "height": 494,
+        "bg": "#ffffff",
+        "title": "휴넷평생교육원 장학생 성공스토리",
+        "titleSize": "30px",
+        "titleFont": "Noto Sans KR",
+        "buttons": [],
+        "images": 9,
+        "cards": 9,
+        "inputs": 0
+      },
+      {
+        "order": 4,
+        "top": 2779,
+        "height": 924,
+        "bg": "#f8fafd",
+        "title": "질문으로 알아보는 휴넷평생교육원",
+        "titleSize": "30px",
+        "titleFont": "Noto Sans KR",
+        "buttons": [
+          "Q.수료 하기 쉬워요?",
+          "Q.수업 듣기 편한가요?",
+          "Q.잘 챙겨주나요?",
+          "Q.믿을 만 한가요?"
+        ],
+        "images": 0,
+        "cards": 5,
+        "inputs": 0
+      },
+      {
+        "order": 5,
+        "top": 3703,
+        "height": 1142,
+        "bg": "#ffffff",
+        "title": "휴넷평생교육원 가이드북",
+        "titleSize": "30px",
+        "titleFont": "Noto Sans KR",
+        "buttons": [
+          "Q ★해외 거주 시 알림톡 수신 안내",
+          "Q 실습기관 관리번호는 어떻게 확인하",
+          "Q AICPA 영문성적표 이메일 발급",
+          "Q 중복 로그인 되었다며 로그아웃 됩"
+        ],
+        "images": 10,
+        "cards": 8,
+        "inputs": 0
+      },
+      {
+        "order": 6,
+        "top": 4844,
+        "height": 272,
+        "bg": "#fafafa",
+        "title": "2020년 직업능력개발 유공 대통령 표창 수상 고용노동부 주관 2015년 대한민국 지식서비",
+        "titleSize": "16px",
+        "titleFont": "Noto Sans KR",
+        "buttons": [],
+        "images": 6,
+        "cards": 6,
+        "inputs": 0
+      }
+    ],
+    "footer": {
+      "height": 161,
+      "bg": "#ffffff",
+      "has": {
+        "사업자등록번호": true,
+        "대표자": true,
+        "주소": true,
+        "전화": true,
+        "개인정보처리방침": true,
+        "이용약관": true,
+        "통신판매업": true,
+        "원격평생교육원": false
+      },
+      "links": [
+        "회사소개",
+        "제휴문의",
+        "이용약관",
+        "개인정보 처리방침",
+        "정보공시",
+        "통신판매업신고 : 제 2023-서울구"
+      ]
+    },
+    "colors": {
+      "text": [
+        "#222222 ×64",
+        "#000000 ×58",
+        "#767676 ×39",
+        "#ffffff ×30",
+        "#111111 ×17",
+        "#4a64e5 ×9",
+        "#616161 ×8",
+        "#666666 ×6"
+      ],
+      "bg": [
+        "#ffffff ×39",
+        "#e2ebf8 ×13",
+        "#f8fafd ×6",
+        "#3650db ×5",
+        "#eeeeee ×4",
+        "#430070 ×3",
+        "#000000 ×2",
+        "#333333 ×2"
+      ],
+      "button": [
+        "#ffffff ×8",
+        "#f8fafd ×4",
+        "#333333 ×2",
+        "#4a64f5 ×1",
+        "#1c1f2a ×1",
+        "#5066ec ×1"
+      ]
+    },
+    "fonts": {
+      "all": [
+        "Noto Sans KR ×257"
+      ],
+      "heading": "Noto Sans KR",
+      "bodySize": [
+        "16px ×75",
+        "14px ×34",
+        "12px ×30",
+        "20px ×26"
+      ]
+    }
+  },
+  "name": "05_hunet-edubank",
+  "url": "https://edubank.hunet.co.kr",
+  "scannedAt": "2026-12-24T06:21:49.355Z"
+}

@@ -1,0 +1,586 @@
+{
+  "390": {
+    "title": "패션·뷰티 업계 취업 특화 부트캠프 I 스파르타클럽 내일배움캠프",
+    "pageHeight": 18748,
+    "header": {
+      "height": 45,
+      "position": "relative",
+      "buttons": [
+        {
+          "text": "1-2주차 프로덕트 매니지먼트 개론",
+          "bg": "#2992b2"
+        }
+      ],
+      "visibleLinks": [
+        "1-2주차 프로덕트 매니지먼트 개론"
+      ]
+    },
+    "menu": [],
+    "sections": [
+      {
+        "order": 1,
+        "top": 1125,
+        "height": 799,
+        "bg": "#ffffff",
+        "title": "이번 기수 한정 혜택",
+        "titleSize": "26px",
+        "titleFont": "Pretendard Bold",
+        "buttons": [],
+        "images": 5,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 2,
+        "top": 1924,
+        "height": 1132,
+        "bg": "#ffffff",
+        "title": "우리가 좋아하는 브랜드는",
+        "titleSize": "26px",
+        "titleFont": "Pretendard Bold",
+        "buttons": [],
+        "images": 7,
+        "cards": 4,
+        "inputs": 0
+      },
+      {
+        "order": 3,
+        "top": 3056,
+        "height": 1528,
+        "bg": "#ffffff",
+        "title": "관심을 실무 경험으로, 경험을 커리어로 만들고 싶다면",
+        "titleSize": "26px",
+        "titleFont": "Pretendard Bold",
+        "buttons": [],
+        "images": 8,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 4,
+        "top": 4584,
+        "height": 1706,
+        "bg": "#f9f9fa",
+        "title": "수료 후 인턴십 연계로",
+        "titleSize": "26px",
+        "titleFont": "Pretendard Bold",
+        "buttons": [],
+        "images": 2,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 5,
+        "top": 6290,
+        "height": 1413,
+        "bg": "#ffffff",
+        "title": "자소서에 쓸 경험부터",
+        "titleSize": "26px",
+        "titleFont": "Pretendard Bold",
+        "buttons": [],
+        "images": 12,
+        "cards": 9,
+        "inputs": 0
+      },
+      {
+        "order": 6,
+        "top": 7702,
+        "height": 1385,
+        "bg": "#f9f9fa",
+        "title": "와 함께",
+        "titleSize": "26px",
+        "titleFont": "Pretendard Bold",
+        "buttons": [],
+        "images": 4,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 7,
+        "top": 9087,
+        "height": 1525,
+        "bg": "#f7fdff",
+        "title": "처음이어도 괜찮아요 기초부터 실무까지 하나씩 만들어요",
+        "titleSize": "26px",
+        "titleFont": "Pretendard Bold",
+        "buttons": [],
+        "images": 0,
+        "cards": 4,
+        "inputs": 0
+      },
+      {
+        "order": 8,
+        "top": 10612,
+        "height": 1529,
+        "bg": "#f9f9fa",
+        "title": "데이터와 AI로,",
+        "titleSize": "26px",
+        "titleFont": "Pretendard Bold",
+        "buttons": [
+          "1-2주차 프로덕트 매니지먼트 개론",
+          "3-4주차 서비스 기획 입문",
+          "5-8주차 서비스 기획 숙련",
+          "9-10주차 서비스 기획 심화"
+        ],
+        "images": 0,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 9,
+        "top": 12140,
+        "height": 1178,
+        "bg": "#ffffff",
+        "title": "스파르타클럽의 몰입환경으로 취업을 2개월 앞당깁니다",
+        "titleSize": "26px",
+        "titleFont": "Pretendard Bold",
+        "buttons": [],
+        "images": 1,
+        "cards": 4,
+        "inputs": 0
+      },
+      {
+        "order": 10,
+        "top": 13318,
+        "height": 1654,
+        "bg": "#ffffff",
+        "title": "취업 1위 부트캠프 내일배움캠프",
+        "titleSize": "28px",
+        "titleFont": "Pretendard Bold",
+        "buttons": [],
+        "images": 54,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 11,
+        "top": 14972,
+        "height": 1415,
+        "bg": "#06171c",
+        "title": "모집 개요",
+        "titleSize": "26px",
+        "titleFont": "Pretendard Bold",
+        "buttons": [],
+        "images": 1,
+        "cards": 6,
+        "inputs": 0
+      },
+      {
+        "order": 12,
+        "top": 16387,
+        "height": 676,
+        "bg": "#181a29",
+        "title": "60만원",
+        "titleSize": "32px",
+        "titleFont": "Pretendard Bold",
+        "buttons": [],
+        "images": 2,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 13,
+        "top": 17063,
+        "height": 312,
+        "bg": "#850028",
+        "title": "7,000명이 해냈습니다",
+        "titleSize": "26px",
+        "titleFont": "Pretendard Bold",
+        "buttons": [
+          "선착순 지원하기"
+        ],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 14,
+        "top": 17375,
+        "height": 1059,
+        "bg": "#ffffff",
+        "title": "자주 묻는 질문",
+        "titleSize": "26px",
+        "titleFont": "Pretendard Bold",
+        "buttons": [
+          "1:1 채팅 문의하기"
+        ],
+        "images": 8,
+        "cards": 0,
+        "inputs": 0
+      }
+    ],
+    "footer": {
+      "height": 314,
+      "bg": "#ffffff",
+      "has": {
+        "사업자등록번호": true,
+        "대표자": true,
+        "주소": true,
+        "전화": true,
+        "개인정보처리방침": true,
+        "이용약관": true,
+        "통신판매업": true,
+        "원격평생교육원": true
+      },
+      "links": [
+        "개인정보처리방침",
+        "서비스 이용약관",
+        "고객센터",
+        "KDT신문고"
+      ]
+    },
+    "colors": {
+      "text": [
+        "#3a3e41 ×60",
+        "#9da7ae ×54",
+        "#ffffff ×42",
+        "#858793 ×31",
+        "#8c8f97 ×23",
+        "#a4a7b0 ×23",
+        "#0c0e13 ×22",
+        "#030015 ×20"
+      ],
+      "bg": [
+        "#ffffff ×130",
+        "#f3f3f4 ×19",
+        "#56585e ×10",
+        "#f9f9fa ×7",
+        "#2992b2 ×7",
+        "#fa0030 ×4",
+        "#dfe0e3 ×4",
+        "#f6f6f8 ×4"
+      ],
+      "button": [
+        "#56585e ×7",
+        "#fa0030 ×2",
+        "#000000(0.2) ×2",
+        "#2992b2 ×1",
+        "#030015 ×1",
+        "#ffffff ×1"
+      ]
+    },
+    "fonts": {
+      "all": [
+        "Pretendard Bold ×187",
+        "Pretendard Medium ×105",
+        "Pretendard ×102",
+        "Pretendard SemiBold ×32",
+        "Pretendard ExtraBold ×2"
+      ],
+      "heading": "Pretendard Bold",
+      "bodySize": [
+        "12px ×96",
+        "16px ×57",
+        "9px ×51",
+        "13px ×47"
+      ]
+    }
+  },
+  "1440": {
+    "title": "패션·뷰티 업계 취업 특화 부트캠프 I 스파르타클럽 내일배움캠프",
+    "pageHeight": 16236,
+    "header": {
+      "height": 721,
+      "position": "relative",
+      "buttons": [
+        {
+          "text": "1-2주차 프로덕트 매니지먼트 개론",
+          "bg": "#2992b2"
+        },
+        {
+          "text": "3-4주차 서비스 기획 입문",
+          "bg": "#56585e"
+        },
+        {
+          "text": "5-8주차 서비스 기획 숙련",
+          "bg": "#56585e"
+        },
+        {
+          "text": "9-10주차 서비스 기획 심화",
+          "bg": "#56585e"
+        },
+        {
+          "text": "11-14주차 데이터 드리븐 프로덕트",
+          "bg": "#56585e"
+        },
+        {
+          "text": "15주차 그로스 해킹과 데이터",
+          "bg": "#56585e"
+        }
+      ],
+      "visibleLinks": [
+        "1-2주차 프로덕트 매니지먼트 개론",
+        "3-4주차 서비스 기획 입문",
+        "5-8주차 서비스 기획 숙련",
+        "9-10주차 서비스 기획 심화",
+        "11-14주차 데이터 드리븐 프로덕트",
+        "15주차 그로스 해킹과 데이터",
+        "16-23주차 실서비스 론칭 프로젝트",
+        "수료 전 10일 취업 교육 주간"
+      ]
+    },
+    "menu": [],
+    "sections": [
+      {
+        "order": 1,
+        "top": 981,
+        "height": 706,
+        "bg": "#ffffff",
+        "title": "이번 기수 한정 혜택",
+        "titleSize": "36px",
+        "titleFont": "Pretendard Bold",
+        "buttons": [],
+        "images": 5,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 2,
+        "top": 1687,
+        "height": 927,
+        "bg": "#ffffff",
+        "title": "우리가 좋아하는 브랜드는",
+        "titleSize": "36px",
+        "titleFont": "Pretendard Bold",
+        "buttons": [],
+        "images": 8,
+        "cards": 4,
+        "inputs": 0
+      },
+      {
+        "order": 3,
+        "top": 2614,
+        "height": 814,
+        "bg": "#ffffff",
+        "title": "관심을 실무 경험으로, 경험을 커리어로 만들고 싶다면",
+        "titleSize": "36px",
+        "titleFont": "Pretendard Bold",
+        "buttons": [],
+        "images": 8,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 4,
+        "top": 3428,
+        "height": 1337,
+        "bg": "#f9f9fa",
+        "title": "수료 후 인턴십 연계로",
+        "titleSize": "36px",
+        "titleFont": "Pretendard Bold",
+        "buttons": [],
+        "images": 2,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 5,
+        "top": 4765,
+        "height": 1518,
+        "bg": "#ffffff",
+        "title": "자소서에 쓸 경험부터",
+        "titleSize": "36px",
+        "titleFont": "Pretendard Bold",
+        "buttons": [],
+        "images": 12,
+        "cards": 9,
+        "inputs": 0
+      },
+      {
+        "order": 6,
+        "top": 6283,
+        "height": 810,
+        "bg": "#f9f9fa",
+        "title": "와 함께 최종 프로젝트를 만들고",
+        "titleSize": "36px",
+        "titleFont": "Pretendard Bold",
+        "buttons": [],
+        "images": 4,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 7,
+        "top": 7093,
+        "height": 1066,
+        "bg": "#f7fdff",
+        "title": "처음이어도 괜찮아요 기초부터 실무까지 하나씩 만들어요",
+        "titleSize": "36px",
+        "titleFont": "Pretendard Bold",
+        "buttons": [],
+        "images": 0,
+        "cards": 4,
+        "inputs": 0
+      },
+      {
+        "order": 8,
+        "top": 8159,
+        "height": 1241,
+        "bg": "#f9f9fa",
+        "title": "데이터와 AI로,",
+        "titleSize": "36px",
+        "titleFont": "Pretendard Bold",
+        "buttons": [
+          "1-2주차 프로덕트 매니지먼트 개론",
+          "3-4주차 서비스 기획 입문",
+          "5-8주차 서비스 기획 숙련",
+          "9-10주차 서비스 기획 심화"
+        ],
+        "images": 0,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 9,
+        "top": 9400,
+        "height": 1715,
+        "bg": "#ffffff",
+        "title": "스파르타클럽의 몰입환경으로 취업을 2개월 앞당깁니다",
+        "titleSize": "36px",
+        "titleFont": "Pretendard Bold",
+        "buttons": [],
+        "images": 4,
+        "cards": 4,
+        "inputs": 0
+      },
+      {
+        "order": 10,
+        "top": 11115,
+        "height": 1616,
+        "bg": "#ffffff",
+        "title": "취업 1위 부트캠프 내일배움캠프",
+        "titleSize": "46px",
+        "titleFont": "Pretendard Bold",
+        "buttons": [],
+        "images": 85,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 11,
+        "top": 12731,
+        "height": 1142,
+        "bg": "#06171c",
+        "title": "모집 개요",
+        "titleSize": "36px",
+        "titleFont": "Pretendard Bold",
+        "buttons": [],
+        "images": 1,
+        "cards": 6,
+        "inputs": 0
+      },
+      {
+        "order": 12,
+        "top": 13873,
+        "height": 569,
+        "bg": "#181a29",
+        "title": "국비지원으로 부담은 줄이고, 매월 훈련장려금까지 받아보세요!",
+        "titleSize": "36px",
+        "titleFont": "Pretendard Bold",
+        "buttons": [],
+        "images": 2,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 13,
+        "top": 14442,
+        "height": 428,
+        "bg": "#850028",
+        "title": "7,000명이 해냈습니다",
+        "titleSize": "40px",
+        "titleFont": "Pretendard Bold",
+        "buttons": [
+          "선착순 지원하기"
+        ],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 14,
+        "top": 14870,
+        "height": 1126,
+        "bg": "#ffffff",
+        "title": "자주 묻는 질문",
+        "titleSize": "36px",
+        "titleFont": "Pretendard Bold",
+        "buttons": [
+          "1:1 채팅 문의하기"
+        ],
+        "images": 8,
+        "cards": 0,
+        "inputs": 0
+      }
+    ],
+    "footer": {
+      "height": 240,
+      "bg": "#ffffff",
+      "has": {
+        "사업자등록번호": true,
+        "대표자": true,
+        "주소": true,
+        "전화": true,
+        "개인정보처리방침": true,
+        "이용약관": true,
+        "통신판매업": true,
+        "원격평생교육원": true
+      },
+      "links": [
+        "개인정보처리방침",
+        "서비스 이용약관",
+        "고객센터",
+        "KDT신문고"
+      ]
+    },
+    "colors": {
+      "text": [
+        "#3a3e41 ×91",
+        "#9da7ae ×81",
+        "#ffffff ×42",
+        "#858793 ×40",
+        "#8c8f97 ×24",
+        "#0c0e13 ×21",
+        "#a4a7b0 ×21",
+        "#fa0030 ×19"
+      ],
+      "bg": [
+        "#ffffff ×192",
+        "#f3f3f4 ×22",
+        "#56585e ×10",
+        "#2992b2 ×8",
+        "#f9f9fa ×7",
+        "#fa0030 ×4",
+        "#dfe0e3 ×4",
+        "#f6f6f8 ×4"
+      ],
+      "button": [
+        "#56585e ×7",
+        "#fa0030 ×2",
+        "#000000(0.2) ×2",
+        "#2992b2 ×1",
+        "#030015 ×1",
+        "#ffffff ×1"
+      ]
+    },
+    "fonts": {
+      "all": [
+        "Pretendard Bold ×178",
+        "Pretendard ×164",
+        "Pretendard Medium ×112",
+        "Pretendard SemiBold ×40",
+        "Pretendard ExtraBold ×2"
+      ],
+      "heading": "Pretendard Bold",
+      "bodySize": [
+        "12px ×111",
+        "9px ×82",
+        "15px ×79",
+        "18px ×54"
+      ]
+    }
+  },
+  "name": "06_nbcamp-pm",
+  "url": "https://nbcamp.spartaclub.kr/pm-product",
+  "scannedAt": "2026-12-24T06:22:05.110Z"
+}

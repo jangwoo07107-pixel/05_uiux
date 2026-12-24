@@ -1,0 +1,357 @@
+{
+  "390": {
+    "title": "1위 해커스자격증 | 전기기사·산업안전기사·정보처리기사·컴퓨터활용능력·SQLD 등 국가기술자격 단기합격",
+    "pageHeight": 4944,
+    "header": {
+      "height": 34,
+      "position": "relative",
+      "buttons": [],
+      "visibleLinks": [
+        "자격증",
+        "취업인강",
+        "취업학원",
+        "공기업",
+        "해커스자격증을 즐겨찾기로 >",
+        "로그인",
+        "회원가입",
+        "고객센터",
+        "특강/이벤트",
+        "장바구니"
+      ]
+    },
+    "menu": [
+      {
+        "label": "자격증",
+        "sub": [
+          "자격증"
+        ]
+      },
+      {
+        "label": "취업인강",
+        "sub": [
+          "취업인강"
+        ]
+      },
+      {
+        "label": "취업학원",
+        "sub": [
+          "취업학원"
+        ]
+      },
+      {
+        "label": "공기업",
+        "sub": [
+          "공기업"
+        ]
+      },
+      {
+        "label": "해커스자격증을 즐겨찾기로 >",
+        "sub": [
+          "해커스자격증을 즐겨찾기로 >"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "order": 1,
+        "top": 458,
+        "height": 4122,
+        "bg": "#ffffff",
+        "title": "오우진 선생님",
+        "titleSize": "32px",
+        "titleFont": "noto",
+        "buttons": [
+          "응시료 즉시 지원",
+          "등 록",
+          "자주 묻는 질문 >",
+          "1:1 문의하기 >"
+        ],
+        "images": 26,
+        "cards": 18,
+        "inputs": 21
+      },
+      {
+        "order": 2,
+        "top": 1000,
+        "height": 332,
+        "bg": "#ffffff",
+        "title": "TOP ▲",
+        "titleSize": "14px",
+        "titleFont": "noto",
+        "buttons": [
+          "무료강의/자료",
+          "자격증정보",
+          "합격후기",
+          "쿠폰/수강권등록"
+        ],
+        "images": 0,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 3,
+        "top": 0,
+        "height": 4944,
+        "bg": "#f4f4f4",
+        "title": "회원가입만 해도",
+        "titleSize": "14px",
+        "titleFont": "noto",
+        "buttons": [
+          "자격증"
+        ],
+        "images": 3,
+        "cards": 38,
+        "inputs": 0
+      },
+      {
+        "order": 4,
+        "top": 0,
+        "height": 4944,
+        "bg": "#f4f4f4",
+        "title": "패밀리사이트",
+        "titleSize": "15px",
+        "titleFont": "noto",
+        "buttons": [],
+        "images": 0,
+        "cards": 0,
+        "inputs": 0
+      }
+    ],
+    "footer": {
+      "height": 117,
+      "bg": "#ffffff",
+      "has": {
+        "사업자등록번호": false,
+        "대표자": false,
+        "주소": false,
+        "전화": true,
+        "개인정보처리방침": false,
+        "이용약관": false,
+        "통신판매업": false,
+        "원격평생교육원": false
+      },
+      "links": []
+    },
+    "colors": {
+      "text": [
+        "#2b2b2b ×40",
+        "#404040 ×37",
+        "#505050 ×36",
+        "#000000 ×35",
+        "#010101 ×32",
+        "#00a4d1 ×23",
+        "#666666 ×22",
+        "#ffffff ×19"
+      ],
+      "bg": [
+        "#ffffff ×36",
+        "#00a4d1 ×6",
+        "#f4f4f4 ×3",
+        "#f3f9fc ×2",
+        "#00041f ×1",
+        "#f8f8f8 ×1",
+        "#65cffd ×1",
+        "#000000(0.5) ×1"
+      ],
+      "button": [
+        "#ffffff ×9",
+        "#00a4d1 ×4",
+        "#00041f ×1",
+        "#f1faff ×1",
+        "#000000 ×1"
+      ]
+    },
+    "fonts": {
+      "all": [
+        "noto ×339",
+        "Noto Sans KR ×18"
+      ],
+      "heading": "noto",
+      "bodySize": [
+        "13px ×97",
+        "15px ×71",
+        "16px ×66",
+        "14px ×42"
+      ]
+    }
+  },
+  "1440": {
+    "title": "1위 해커스자격증 | 전기기사·산업안전기사·정보처리기사·컴퓨터활용능력·SQLD 등 국가기술자격 단기합격",
+    "pageHeight": 5189,
+    "header": {
+      "height": 34,
+      "position": "relative",
+      "buttons": [],
+      "visibleLinks": [
+        "자격증",
+        "취업인강",
+        "취업학원",
+        "공기업",
+        "해커스자격증을 즐겨찾기로 >",
+        "로그인",
+        "회원가입",
+        "고객센터",
+        "특강/이벤트",
+        "장바구니"
+      ]
+    },
+    "menu": [
+      {
+        "label": "자격증",
+        "sub": [
+          "자격증"
+        ]
+      },
+      {
+        "label": "취업인강",
+        "sub": [
+          "취업인강"
+        ]
+      },
+      {
+        "label": "취업학원",
+        "sub": [
+          "취업학원"
+        ]
+      },
+      {
+        "label": "공기업",
+        "sub": [
+          "공기업"
+        ]
+      },
+      {
+        "label": "해커스자격증을 즐겨찾기로 >",
+        "sub": [
+          "해커스자격증을 즐겨찾기로 >"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "order": 1,
+        "top": 458,
+        "height": 4367,
+        "bg": "#ffffff",
+        "title": "오우진 선생님",
+        "titleSize": "32px",
+        "titleFont": "noto",
+        "buttons": [
+          "응시료 즉시 지원",
+          "등 록",
+          "자주 묻는 질문 >",
+          "1:1 문의하기 >"
+        ],
+        "images": 26,
+        "cards": 18,
+        "inputs": 21
+      },
+      {
+        "order": 2,
+        "top": 1000,
+        "height": 332,
+        "bg": "#ffffff",
+        "title": "TOP ▲",
+        "titleSize": "14px",
+        "titleFont": "noto",
+        "buttons": [
+          "무료강의/자료",
+          "자격증정보",
+          "합격후기",
+          "쿠폰/수강권등록"
+        ],
+        "images": 0,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 3,
+        "top": 0,
+        "height": 5189,
+        "bg": "#f4f4f4",
+        "title": "회원가입만 해도",
+        "titleSize": "14px",
+        "titleFont": "noto",
+        "buttons": [
+          "자격증"
+        ],
+        "images": 3,
+        "cards": 38,
+        "inputs": 0
+      },
+      {
+        "order": 4,
+        "top": 0,
+        "height": 5189,
+        "bg": "#f4f4f4",
+        "title": "패밀리사이트",
+        "titleSize": "15px",
+        "titleFont": "noto",
+        "buttons": [],
+        "images": 0,
+        "cards": 0,
+        "inputs": 0
+      }
+    ],
+    "footer": {
+      "height": 117,
+      "bg": "#ffffff",
+      "has": {
+        "사업자등록번호": false,
+        "대표자": false,
+        "주소": false,
+        "전화": true,
+        "개인정보처리방침": false,
+        "이용약관": false,
+        "통신판매업": false,
+        "원격평생교육원": false
+      },
+      "links": []
+    },
+    "colors": {
+      "text": [
+        "#2b2b2b ×40",
+        "#404040 ×37",
+        "#505050 ×36",
+        "#000000 ×35",
+        "#010101 ×32",
+        "#00a4d1 ×23",
+        "#666666 ×22",
+        "#ffffff ×19"
+      ],
+      "bg": [
+        "#ffffff ×36",
+        "#00a4d1 ×6",
+        "#f4f4f4 ×3",
+        "#f3f9fc ×2",
+        "#00041f ×1",
+        "#f8f8f8 ×1",
+        "#65cffd ×1",
+        "#000000(0.5) ×1"
+      ],
+      "button": [
+        "#ffffff ×9",
+        "#00a4d1 ×4",
+        "#00041f ×1",
+        "#f1faff ×1",
+        "#000000 ×1"
+      ]
+    },
+    "fonts": {
+      "all": [
+        "noto ×339",
+        "Noto Sans KR ×18"
+      ],
+      "heading": "noto",
+      "bodySize": [
+        "13px ×97",
+        "15px ×71",
+        "16px ×66",
+        "14px ×42"
+      ]
+    }
+  },
+  "name": "03_hackers",
+  "url": "https://pass.hackers.com",
+  "scannedAt": "2026-12-24T06:20:44.631Z"
+}

@@ -45,7 +45,12 @@ xcopy _template 01_사이트이름 /e /i
 ## 업종별 섹션 분석 (별도 작업, 3개 사이트 분석 뒤)
 디자인 시스템 분석과는 방법이 다릅니다. 업종마다 3~5곳을 **넓게** 봅니다.
 1. 업종을 정하고 사이트 3~5곳을 고릅니다 (`guide\patterns\README.md`의 업종 목록).
-2. 사이트마다 PC·모바일 전체 화면을 캡처하고 `references\sections\업종\번호_이름.md`에 섹션 순서와 구성요소를 적습니다 (`_template.md`).
+2. 사이트마다 `tools\section-scan.js`로 캡처와 자동 분석을 한 뒤, `references\sections\업종\번호_이름.md`에 메뉴·섹션 순서·구성요소·색·글꼴을 적습니다 (`_template.md`).
+   ```cmd
+   node tools\section-scan.js references\sections\education 01_eduwill https://www.eduwill.net
+   ```
+   - 랜딩처럼 섹션이 나뉜 페이지는 자동 분석이 잘 맞습니다. 포털형 홈페이지는 자동 섹션 탐지가 부정확하니 **캡처를 직접 보고** 기록합니다.
+   - 모바일 고정 버튼(하단 신청 띠 등)은 따로 확인합니다.
 3. 같은 업종 사이트들을 비교해 `guide\patterns\industries\업종.md`에 추천 순서를 정합니다.
 4. 여러 업종에 공통인 섹션은 `guide\patterns\sections\섹션.md`로 정의합니다.
 
