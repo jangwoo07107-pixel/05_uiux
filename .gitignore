@@ -1,0 +1,18 @@
+# 다시 설치할 수 있는 것 (npm install 로 복구)
+node_modules/
+
+# 캡처 이미지: 용량이 커서 Git에 올리지 않음 (setup-guide "Git에 없는 파일" 참고)
+references/*/screenshots/*
+!references/*/screenshots/.gitkeep
+
+# Playwright 실행 결과물
+test-results/
+playwright-report/
+
+# 비밀 정보
+.env
+
+# 운영체제·편집기 임시 파일
+Thumbs.db
+desktop.ini
+.DS_Store
