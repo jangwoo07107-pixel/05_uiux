@@ -72,6 +72,13 @@
 
 ## 변경 기록
 
+### 2026-12-24 (로컬매장 · F&B 업종 v1.0)
+
+- 관찰 5곳: 성심당, 프릳츠, 선비꼬마김밥, 아파트멘터리, 집닥
+- `local-fnb-homepage.md`·`-landing.md`, 가상 베이커리 `showcase\bakery-landing.html`, `wine` 색 세트
+- 히어로 `hero--motion`·`--masonry`·`--store`, 부품 `menu-board`·`order`
+- 남은 것: 작은 가게, 인테리어 랜딩 예시
+
 ### 2026-12-24 (의료 · 뷰티 · 웰니스 업종 v1.0)
 
 - 관찰 5곳: 더힐피부과, 라피엘한의원, 아젤라힐, 어반베리어, 밀리레이어

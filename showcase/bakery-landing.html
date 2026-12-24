@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="ko" data-brand="wine" data-mmenu="combined">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>[예시] 빵 예약 주문 · 오븐결</title>
+  <link rel="stylesheet" href="../guide/tokens/tokens.css">
+  <link rel="stylesheet" href="../guide/tokens/base.css">
+  <link rel="stylesheet" href="../guide/components/components.css">
+  <link rel="stylesheet" href="../guide/patterns/sections.css">
+  <link rel="stylesheet" href="../guide/components/motion.css">
+  <link rel="stylesheet" href="../guide/components/mobile-menu.css">
+  <script src="../guide/components/components.js" defer></script>
+  <script src="../guide/components/motion.js" defer></script>
+  <script src="../guide/components/mobile-menu.js" defer></script>
+  <style>
+    /* 예시 전용: 모바일 메뉴 고르기 */
+    .mmenu-picker { display: flex; flex-basis: 100%; align-items: center; gap: var(--space-2); }
+    .mmenu-picker .field__input { width: auto; }
+    @media (min-width: 1024px) { .mmenu-picker { display: none; } }
+  </style>
+</head>
+<!-- 디자인 가이드 적용 예시. 가게·메뉴·가격·위치는 모두 가상이다. 순서: guide/patterns/industries/local-fnb-landing.md -->
+<body class="has-cta-bar">
+  <a class="skip-link" href="#main">본문 바로가기</a>
+
+  <header class="site-header" data-progress>
+    <div class="container site-header__inner">
+      <a class="site-header__logo" href="#main">오븐결</a>
+      <div class="site-header__actions">
+        <span class="badge badge--neutral" style="align-self: center;">가상 예시 화면</span>
+        <button class="btn btn--ghost btn--sm" type="button" data-motion-toggle aria-pressed="false">효과 꺼짐</button>
+        <a class="btn btn--outline btn--md btn--hide-mobile" href="#apply">예약 주문</a>
+        <button class="site-header__menu-btn mmenu-open" type="button" data-dialog-open="mmenu" aria-label="전체 메뉴 열기">
+          <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <dialog class="mmenu" id="mmenu" aria-label="전체 메뉴" data-dismissable>
+    <div class="mmenu__head">
+      <button class="btn btn--ghost btn--md" type="button" data-mmenu-back hidden>‹ 뒤로</button>
+      <strong class="mmenu__title">메뉴</strong>
+      <button class="btn btn--ghost btn--md" type="button" data-dialog-close>닫기</button>
+    </div>
+    <nav aria-label="모바일 메뉴">
+      <ul class="mmenu__groups">
+        <li><button class="mmenu__group" type="button">가게</button><ul class="mmenu__sub"><li><a href="#menu">메뉴</a></li><li><a href="#space">공간</a></li></ul></li>
+        <li><button class="mmenu__group" type="button">방문</button><ul class="mmenu__sub"><li><a href="#visit">오시는 길</a></li><li><a href="#faq">자주 묻는 질문</a></li><li><a href="#apply">예약 주문</a></li></ul></li>
+      </ul>
+    </nav>
+  </dialog>
+
+  <nav class="tabbar" aria-label="아래 주 메뉴">
+    <a href="#menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18v10H3zM12 14.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg>메뉴</a>
+    <a href="#space" data-only="tabbar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 20c1-4 4-5 8-5s7 1 8 5"/></svg>공간</a>
+    <a href="#visit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16M4 12h16M4 19h10"/></svg>위치</a>
+    <a href="#faq"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"/></svg>질문</a>
+    <button type="button" data-only="combined" data-dialog-open="mmenu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>전체</button>
+    <a class="tabbar__cta" href="#apply"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>예약 주문</a>
+  </nav>
+
+  <main id="main" data-cards="lift">
+    <div class="container" role="group" aria-label="히어로 스타일 비교 (예시 전용)" style="display: flex; flex-wrap: wrap; gap: var(--space-2); align-items: center; padding-block: var(--space-3);">
+      <span class="text-subdued">히어로 스타일</span>
+      <button class="btn btn--sm btn--soft" type="button" data-hero="hero--motion" aria-pressed="true">움직이는 배경</button>
+      <button class="btn btn--sm btn--ghost" type="button" data-hero="hero--masonry" aria-pressed="false">벽돌식 갤러리</button>
+      <button class="btn btn--sm btn--ghost" type="button" data-hero="hero--store" aria-pressed="false">영업정보·지도</button>
+      <label class="mmenu-picker"><span class="text-subdued">모바일 메뉴</span>
+        <select class="field__input" data-mmenu-select>
+          <option value="slide">슬라이드</option><option value="full">풀스크린</option><option value="dropdown">드롭다운</option><option value="accordion">아코디언</option><option value="drill">드릴 메뉴</option><option value="tabbar">하단 탭바</option><option value="combined" selected>복합형</option>
+        </select>
+      </label>
+    </div>
+
+    <section class="hero hero--motion" id="top" aria-labelledby="h-hero">
+      <div class="hero__motion" aria-hidden="true"><i></i><i></i></div>
+      <div class="container hero__inner">
+        <div class="hero__copy" data-enter>
+          <p class="section-heading__eyebrow">결마을 베이커리 카페 (가상)</p>
+          <h1 class="hero__title" id="h-hero">아침 여덟 시,<br>갓 구운 빵이 나옵니다</h1>
+          <p class="hero__desc">그날 구운 빵만 팝니다. 하루 전에 주문하면 원하는 시간에 찾아갈 수 있습니다.</p>
+          <div class="btn-group btn-group--stack-mobile">
+            <a class="btn btn--solid btn--xl" href="#menu">빵 예약하기 <span class="btn__arrow" aria-hidden="true"></span></a>
+            <a class="btn btn--soft btn--xl" href="#visit">오시는 길</a>
+          </div>
+        </div>
+        <figure class="hero__media" hidden></figure>
+        <div class="hero__masonry"><img src="bakery-bread.svg" alt="식빵 그림"><img src="bakery-coffee.svg" alt="커피 그림"><img src="bakery-table.svg" alt="빵과 커피가 놓인 탁자 그림"><img src="bakery-window.svg" alt="아치 창문 그림"><img src="bakery-shelf.svg" alt="빵 진열대 그림"><img src="bakery-table.svg" alt="창가 자리 그림"><img src="bakery-coffee.svg" alt="드립 커피 그림"><img src="bakery-bread.svg" alt="갓 구운 빵 그림"></div>
+        <div class="hero__store"><p class="price" id="open-now">화~일 08:00~19:00</p><img src="bakery-map.svg" alt="결마을 약도 (가상)"><dl class="summary__list"><dt>화~일</dt><dd>08:00~19:00</dd><dt>월요일</dt><dd>휴무</dd><dt>주소</dt><dd>가상시 결마을길 12</dd><dt>전화</dt><dd><a href="tel:000-0000-0000">000-0000-0000</a></dd></dl></div>
+        <aside class="summary" aria-label="매장 한눈에 보기">
+          <dl class="summary__list">
+            <dt>영업</dt><dd>화~일 08~19시</dd>
+            <dt>휴무</dt><dd>월요일</dd>
+            <dt>예약 주문</dt><dd>하루 전까지</dd>
+            <dt>전화</dt><dd>000-0000-0000</dd>
+          </dl>
+        </aside>
+      </div>
+      <button class="btn btn--outline btn--md hero__pause" type="button" aria-pressed="false">배경 멈춤</button>
+    </section>
+
+    <nav class="page-nav" aria-label="페이지 안 메뉴">
+      <ul class="container">
+        <li><a href="#menu">메뉴</a></li>
+        <li><a href="#space">공간</a></li>
+        <li><a href="#visit">오시는 길</a></li>
+        <li><a href="#faq">자주 묻는 질문</a></li>
+      </ul>
+    </nav>
+
+    <section class="section" id="menu" aria-labelledby="h-menu">
+      <div class="container">
+        <div class="section-heading" data-reveal><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v16H5zM9 9h6M9 13h6"/></svg></span><h2 class="section-heading__title" id="h-menu">오늘의 메뉴</h2><p class="section-heading__desc">수량을 고르면 옆에 합계가 나옵니다.</p></div>
+        <div class="order">
+          <ul class="menu-board">
+            <li><h3 class="card__title">우유 식빵<span>5,500원</span></h3><p class="card__text">알레르기: 밀, 우유, 달걀</p><div class="qty" role="group" aria-label="우유 식빵 수량" data-name="우유 식빵" data-price="5500"><button type="button" data-step="-1" aria-label="우유 식빵 빼기">−</button><output>0</output><button type="button" data-step="1" aria-label="우유 식빵 더하기">+</button></div></li>
+            <li><h3 class="card__title">통밀 깜빠뉴<span>7,000원</span></h3><p class="card__text">알레르기: 밀</p><div class="qty" role="group" aria-label="통밀 깜빠뉴 수량" data-name="통밀 깜빠뉴" data-price="7000"><button type="button" data-step="-1" aria-label="통밀 깜빠뉴 빼기">−</button><output>0</output><button type="button" data-step="1" aria-label="통밀 깜빠뉴 더하기">+</button></div></li>
+            <li><h3 class="card__title">소금빵<span>3,000원</span></h3><p class="card__text">알레르기: 밀, 우유</p><div class="qty" role="group" aria-label="소금빵 수량" data-name="소금빵" data-price="3000"><button type="button" data-step="-1" aria-label="소금빵 빼기">−</button><output>0</output><button type="button" data-step="1" aria-label="소금빵 더하기">+</button></div></li>
+            <li><h3 class="card__title">단팥빵<span>2,800원</span></h3><p class="card__text">알레르기: 밀, 우유, 달걀, 대두</p><div class="qty" role="group" aria-label="단팥빵 수량" data-name="단팥빵" data-price="2800"><button type="button" data-step="-1" aria-label="단팥빵 빼기">−</button><output>0</output><button type="button" data-step="1" aria-label="단팥빵 더하기">+</button></div></li>
+          </ul>
+          <aside class="order__summary" aria-label="예약 주문 요약">
+            <h3 class="card__title">예약 주문</h3>
+            <p class="card__text" id="order-list" aria-live="polite">고른 빵이 없습니다.</p>
+            <p class="price" id="order-total" aria-live="polite">0원</p>
+            <a class="btn btn--solid btn--lg btn--block" id="order-go" href="#apply">찾아갈 시간 정하기 <span class="btn__arrow" aria-hidden="true"></span></a>
+            <p class="source-note">결제는 매장에서 합니다. 가상 가격입니다.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+    <section class="section section--subdued" id="space" aria-labelledby="h-space">
+      <div class="container">
+        <div class="split"><img class="split__media" src="bakery-table.svg" alt="창가 자리 그림"><div><div class="section-heading" data-reveal><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9H4zM10 20v-6h4v6"/></svg></span><h2 class="section-heading__title" id="h-space">잠깐 앉았다 가세요</h2></div><ul class="checklist"><li>좌석 14석, 창가 자리 4석</li><li>콘센트는 벽 쪽 자리에 있습니다</li><li>유모차가 들어올 수 있는 입구</li></ul></div></div>
+      </div>
+    </section>
+    <section class="section" id="visit" aria-labelledby="h-visit">
+      <div class="container">
+        <div class="section-heading" data-reveal><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 7v5l3 2"/></svg></span><h2 class="section-heading__title" id="h-visit">영업시간과 오시는 길</h2></div>
+        <div class="split"><div><dl class="summary__list"><dt>화~일</dt><dd>08:00~19:00</dd><dt>월요일</dt><dd>휴무</dd><dt>주소</dt><dd>가상시 결마을길 12</dd><dt>전화</dt><dd><a href="tel:000-0000-0000">000-0000-0000</a></dd></dl><p class="source-note">임시 휴무는 이 자리와 첫 화면에 먼저 알립니다.</p></div><img class="split__media" src="bakery-map.svg" alt="결마을 약도 (가상)"></div>
+      </div>
+    </section>
+    <section class="section section--subdued" id="faq" aria-labelledby="h-faq">
+      <div class="container container--narrow">
+        <div class="section-heading" data-reveal><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM9.500 9.500a2.500 2.500 0 1 1 3.500 2.300c-.800.400-1 1-1 1.700M12 17v.5"/></svg></span><h2 class="section-heading__title" id="h-faq">자주 묻는 질문</h2></div>
+        <div class="accordion">
+          <details class="accordion__item" name="faq"><summary>당일 주문도 되나요?</summary><div class="accordion__body">예약 주문은 하루 전까지 받습니다. 당일에는 매장에 남은 빵을 판매합니다.</div></details>
+          <details class="accordion__item" name="faq"><summary>단체 주문을 받나요?</summary><div class="accordion__body">20개 이상은 3일 전에 전화로 알려 주세요.</div></details>
+          <details class="accordion__item" name="faq"><summary>주차할 수 있나요?</summary><div class="accordion__body">전용 주차장은 없습니다. 걸어서 2분 거리의 공영주차장을 이용해 주세요 (가상 안내).</div></details>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="apply" aria-labelledby="h-apply">
+      <div class="container contact">
+        <div class="section-heading" style="margin-bottom: 0;">
+          <span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4zM4 7l8 6 8-6"/></svg></span><p class="section-heading__eyebrow">하루 전까지</p>
+          <h2 class="section-heading__title" id="h-apply">찾아갈 날짜를 알려 주세요</h2>
+          <p class="section-heading__desc">확인 문자를 보내 드립니다. 월요일은 쉽니다.</p>
+          <p>전화 상담 <a href="tel:000-0000-0000">000-0000-0000</a> (화~일 08:00~19:00, 가상 번호)</p>
+        </div>
+        <form class="contact__form" id="apply-form" method="post" action="" data-validate>
+          <div class="field">
+            <label class="field__label" for="a-name">이름</label>
+            <input class="field__input field__input--xl" id="a-name" name="name" autocomplete="name" required data-error="이름을 입력해 주세요.">
+            <p class="field__error" id="a-name-err" hidden></p>
+          </div>
+          <div class="field">
+            <label class="field__label" for="a-phone">연락처</label>
+            <input class="field__input field__input--xl" id="a-phone" name="phone" type="tel" autocomplete="tel" inputmode="numeric" required pattern="[0-9\- ]{9,13}" data-error="숫자로 입력해 주세요. 예: 010-1234-5678">
+            <p class="field__error" id="a-phone-err" hidden></p>
+          </div>
+          <label class="field"><span class="field__label">찾아갈 날짜</span><input class="field__input field__input--xl" type="date" id="a-date" name="date"></label>
+          <p class="field__help" id="date-msg" aria-live="polite"></p>
+          <div class="field">
+            <label class="field__label" for="a-work">주문할 빵과 수량 <span class="text-subdued">(선택)</span></label>
+            <textarea class="field__input" id="a-work" name="work"></textarea>
+          </div>
+          <div class="field">
+            <label class="check"><input type="checkbox" id="a-agree" name="agree" required data-error="동의해야 신청할 수 있습니다."> 개인정보 수집·이용에 동의합니다 (필수)</label>
+            <p class="field__error" id="a-agree-err" hidden></p>
+            <p class="field__help">수집 항목: 이름, 연락처, 주문 내용 · 목적: 주문 확인 · 보관: 수령 후 1개월. 동의하지 않을 수 있으며, 그 경우 신청이 어렵습니다.</p>
+          </div>
+          <button class="btn btn--solid btn--xl btn--block" type="submit">예약 주문하기</button>
+          <div class="alert alert--info" id="apply-note" role="status" hidden>예시 화면이라 입력한 내용은 전송되지 않았습니다.</div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__top">
+        <div class="site-footer__brand">
+          <a class="site-header__logo" href="#main">오븐결</a>
+          <p>디자인 가이드 적용을 보여 주는 <strong>가상 가게</strong>입니다. 메뉴, 가격, 위치, 연락처는 모두 지어낸 것입니다.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <aside class="cta-bar" aria-label="예약 바로가기" data-show-after="#top">
+    <div class="container cta-bar__inner">
+      <p class="cta-bar__text">오븐결 · 화~일 08~19시</p>
+      <a class="btn btn--solid" href="#apply">예약 주문</a>
+    </div>
+  </aside>
+
+  <script>
+    // 예시 화면: 수량 → 합계 → 신청서, 배경 멈춤, 영업 여부, 휴무일 안내.
+    (() => {
+      const items = [...document.querySelectorAll('.qty')];
+      const picked = () => items.map((q) => ({ name: q.dataset.name, price: Number(q.dataset.price), n: Number(q.querySelector('output').value) })).filter((x) => x.n);
+      const text = () => picked().map((x) => x.name + ' ' + x.n + '개').join(', ');
+      items.forEach((q) => q.addEventListener('click', (e) => {
+        const step = e.target.dataset.step;
+        if (!step) return;
+        const out = q.querySelector('output');
+        out.value = Math.min(20, Math.max(0, Number(out.value) + Number(step)));
+        document.getElementById('order-list').textContent = text() || '고른 빵이 없습니다.';
+        document.getElementById('order-total').textContent = picked().reduce((s, x) => s + x.price * x.n, 0).toLocaleString('ko-KR') + '원';
+      }));
+      document.getElementById('order-go').addEventListener('click', () => { if (text()) document.getElementById('a-work').value = text(); });
+      const pause = document.querySelector('.hero__pause');
+      pause.addEventListener('click', () => {
+        const on = document.getElementById('top').classList.toggle('is-paused');
+        pause.setAttribute('aria-pressed', on);
+        pause.textContent = on ? '배경 움직이기' : '배경 멈춤';
+      });
+      const now = new Date();
+      const open = now.getDay() !== 1 && now.getHours() >= 8 && now.getHours() < 19;
+      document.getElementById('open-now').textContent = open ? '지금 영업 중 · 19시까지' : '지금은 영업 시간이 아닙니다';
+      const date = document.getElementById('a-date');
+      date.addEventListener('change', () => {
+        const monday = date.value && new Date(date.value + 'T00:00').getDay() === 1;
+        document.getElementById('date-msg').textContent = monday ? '월요일은 쉽니다. 다른 날짜를 골라 주세요.' : '';
+        if (monday) date.value = '';
+      });
+    })();
+
+    // 예시 화면: 히어로 3가지 비교. 주소 뒤에 ?hero=masonry 또는 ?hero=store 로도 연다.
+    (() => {
+      const hero = document.getElementById('top');
+      const buttons = [...document.querySelectorAll('[data-hero]')];
+      const show = (name) => {
+        hero.className = ('hero ' + name).trim();
+        buttons.forEach((b) => {
+          const on = b.dataset.hero === name;
+          b.setAttribute('aria-pressed', String(on));
+          b.classList.toggle('btn--soft', on);
+          b.classList.toggle('btn--ghost', !on);
+        });
+      };
+      buttons.forEach((b) => b.addEventListener('click', () => show(b.dataset.hero)));
+      const asked = 'hero--' + new URLSearchParams(location.search).get('hero');
+      if (buttons.some((b) => b.dataset.hero === asked)) show(asked);
+    })();
+
+    // 예시 화면: 검사를 통과해도 전송하지 않는다.
+    document.addEventListener('DOMContentLoaded', () => {
+      document.getElementById('apply-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        document.getElementById('apply-note').hidden = false;
+      });
+    });
+  </script>
+</body>
+</html>

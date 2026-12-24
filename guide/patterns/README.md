@@ -67,7 +67,7 @@
 | 커머스 · 신제품 사전예약 · 펀딩 | `industries\commerce-homepage.md`, `commerce-landing.md` | **v1.0** (자사몰 메인 관찰. 사전예약·펀딩 페이지는 미관찰) |
 | 의료 · 뷰티 · 웰니스 | `industries\medical-beauty-homepage.md`, `medical-beauty-landing.md` | **v1.0** (의원·뷰티 메인 관찰. 웰니스·예약 화면 미관찰) |
 | 교육 · 강의 · 코칭 | `industries\education-homepage.md`, `education-landing.md` | **v1.0** (성인 교육, 랜딩은 직무·취업 과정 중심) |
-| 로컬 매장 · 인테리어 · F&B | | 아직 없음 |
+| 로컬매장 · 인테리어 · F&B | `industries\local-fnb-homepage.md`, `local-fnb-landing.md` | **v1.0** (메인 관찰. 작은 가게·예약 흐름 미관찰) |
 | 이벤트 · 세미나 · 전시 | | 아직 없음 |
 
 새 업종을 분석할 때
@@ -84,6 +84,7 @@
 | B2B | 검토하고 설득 | 글·화면 번갈아 → 사례·비교 → 요금 | `rows`, `sidehead` |
 | 커머스 | 보고 고름 | 제품 고르기 → 크기 다른 특징 칸 → 장면 모음 | `picker`, `bento`, `gallery` |
 | 의료·뷰티 | 고민을 확인하고 예약 | 고민 탭 → 비용 표 → 의료진 → 절차 → 시간·위치 | `tabs`, `people`, `timeline` |
+| 로컬·F&B | 메뉴 보고 방문·주문 | 메뉴판+주문 요약 → 공간 → 시간·위치 | `menu-board`, `order` |
 
 ## 업종과 상관없이 쓸 수 있는 원칙 (교육 분석에서 발견)
 `sections\` 문서의 근거가 된 관찰입니다.

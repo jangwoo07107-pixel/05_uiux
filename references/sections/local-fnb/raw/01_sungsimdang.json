@@ -1,0 +1,408 @@
+{
+  "390": {
+    "title": "성심당",
+    "pageHeight": 5012,
+    "header": {
+      "height": 70,
+      "position": "fixed",
+      "buttons": [],
+      "visibleLinks": []
+    },
+    "menu": [
+      {
+        "label": "ABOUT US",
+        "sub": [
+          "ABOUT US",
+          "회사소개",
+          "연혁",
+          "CI",
+          "성심당이야기",
+          "재무제표"
+        ]
+      },
+      {
+        "label": "OUR WAY",
+        "sub": [
+          "OUR WAY",
+          "EoC(모두를 위한 경제)",
+          "무지개 프로젝트",
+          "에코성심 프로젝트"
+        ]
+      },
+      {
+        "label": "BRAND",
+        "sub": [
+          "BRAND"
+        ]
+      },
+      {
+        "label": "MEDIA HUB",
+        "sub": [
+          "MEDIA HUB",
+          "성심당미디어",
+          "커뮤니티",
+          "공지사항"
+        ]
+      },
+      {
+        "label": "PRODUCT",
+        "sub": [
+          "PRODUCT",
+          "제품별 성분표시"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "order": 1,
+        "top": 70,
+        "height": 211,
+        "bg": "#ffffff",
+        "title": "",
+        "titleSize": "",
+        "titleFont": "",
+        "buttons": [],
+        "images": 0,
+        "cards": 5,
+        "inputs": 0
+      },
+      {
+        "order": 2,
+        "top": 281,
+        "height": 621,
+        "bg": "#ffffff",
+        "title": "1956년, 대전역 앞 작은 찐빵집에서 시작된 성심당은 대전시민의 자부심과 사랑으로 성장하",
+        "titleSize": "14px",
+        "titleFont": "Noto Sans KR",
+        "buttons": [],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 3,
+        "top": 902,
+        "height": 156,
+        "bg": "#ffffff",
+        "title": "\" 모든 이가 다 좋게 여기는 일을 하도록 하십시오 \"",
+        "titleSize": "24px",
+        "titleFont": "MaruBuri",
+        "buttons": [],
+        "images": 0,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 4,
+        "top": 1058,
+        "height": 528,
+        "bg": "#f8f0e5",
+        "title": "성심당 명예의 전당",
+        "titleSize": "24px",
+        "titleFont": "Noto Sans KR",
+        "buttons": [],
+        "images": 0,
+        "cards": 14,
+        "inputs": 0
+      },
+      {
+        "order": 5,
+        "top": 1586,
+        "height": 1083,
+        "bg": "#ffffff",
+        "title": "성심당 MEDIA",
+        "titleSize": "24px",
+        "titleFont": "Noto Sans KR",
+        "buttons": [
+          "더보기"
+        ],
+        "images": 3,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 6,
+        "top": 2669,
+        "height": 1895,
+        "bg": "#f8f0e5",
+        "title": "성심당 패밀리브랜드",
+        "titleSize": "24px",
+        "titleFont": "Noto Sans KR",
+        "buttons": [],
+        "images": 0,
+        "cards": 18,
+        "inputs": 0
+      }
+    ],
+    "footer": {
+      "height": 448,
+      "bg": "#151515",
+      "has": {
+        "사업자등록번호": true,
+        "대표자": true,
+        "주소": true,
+        "전화": true,
+        "개인정보처리방침": true,
+        "이용약관": true,
+        "통신판매업": false,
+        "원격평생교육원": false
+      },
+      "links": [
+        "이용약관",
+        "개인정보처리방침",
+        "."
+      ]
+    },
+    "colors": {
+      "text": [
+        "#ffffff ×26",
+        "#161616 ×23",
+        "#434343 ×20",
+        "#111111 ×14",
+        "#222222 ×13",
+        "#888888 ×7",
+        "#232323 ×5",
+        "#4f2700 ×4"
+      ],
+      "bg": [
+        "#000000(0.3) ×18",
+        "#ffffff ×9",
+        "#4f2700 ×5",
+        "#000000 ×4",
+        "#151515 ×3",
+        "#000000(0.7) ×2",
+        "#f8f0e5 ×2"
+      ],
+      "button": [
+        "#4f2700 ×5",
+        "#000000 ×2"
+      ]
+    },
+    "fonts": {
+      "all": [
+        "Noto Sans KR ×84",
+        "Montserrat ×18",
+        "MaruBuri ×13"
+      ],
+      "heading": "Noto Sans KR",
+      "bodySize": [
+        "16px ×35",
+        "12px ×21",
+        "14px ×20",
+        "33.6px ×12"
+      ]
+    }
+  },
+  "1440": {
+    "title": "성심당",
+    "pageHeight": 6554,
+    "header": {
+      "height": 145,
+      "position": "fixed",
+      "buttons": [
+        {
+          "text": "불편접수",
+          "bg": "#ffffff"
+        }
+      ],
+      "visibleLinks": [
+        "불편접수",
+        "인재채용",
+        "성심당 쇼핑몰",
+        "ABOUT US",
+        "OUR WAY",
+        "BRAND",
+        "MEDIA HUB",
+        "PRODUCT"
+      ]
+    },
+    "menu": [
+      {
+        "label": "ABOUT US",
+        "sub": [
+          "ABOUT US",
+          "회사소개",
+          "연혁",
+          "CI",
+          "성심당이야기",
+          "재무제표"
+        ]
+      },
+      {
+        "label": "OUR WAY",
+        "sub": [
+          "OUR WAY",
+          "EoC(모두를 위한 경제)",
+          "무지개 프로젝트",
+          "에코성심 프로젝트"
+        ]
+      },
+      {
+        "label": "BRAND",
+        "sub": [
+          "BRAND"
+        ]
+      },
+      {
+        "label": "MEDIA HUB",
+        "sub": [
+          "MEDIA HUB",
+          "성심당미디어",
+          "커뮤니티",
+          "공지사항"
+        ]
+      },
+      {
+        "label": "PRODUCT",
+        "sub": [
+          "PRODUCT",
+          "제품별 성분표시"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "order": 1,
+        "top": 130,
+        "height": 778,
+        "bg": "#ffffff",
+        "title": "",
+        "titleSize": "",
+        "titleFont": "",
+        "buttons": [],
+        "images": 0,
+        "cards": 5,
+        "inputs": 0
+      },
+      {
+        "order": 2,
+        "top": 908,
+        "height": 628,
+        "bg": "#ffffff",
+        "title": "1956년, 대전역 앞 작은 찐빵집에서 시작된 성심당은 대전시민의 자부심과 사랑으로 성장하",
+        "titleSize": "15px",
+        "titleFont": "Noto Sans KR",
+        "buttons": [],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 3,
+        "top": 1536,
+        "height": 710,
+        "bg": "#ffffff",
+        "title": "\" 모든 이가 다 좋게 여기는 일을 하도록 하십시오 \"",
+        "titleSize": "38px",
+        "titleFont": "MaruBuri",
+        "buttons": [],
+        "images": 0,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 4,
+        "top": 2246,
+        "height": 811,
+        "bg": "#f8f0e5",
+        "title": "성심당 명예의 전당",
+        "titleSize": "34px",
+        "titleFont": "Noto Sans KR",
+        "buttons": [],
+        "images": 0,
+        "cards": 20,
+        "inputs": 0
+      },
+      {
+        "order": 5,
+        "top": 3057,
+        "height": 932,
+        "bg": "#ffffff",
+        "title": "성심당 MEDIA",
+        "titleSize": "34px",
+        "titleFont": "Noto Sans KR",
+        "buttons": [
+          "더보기"
+        ],
+        "images": 3,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 6,
+        "top": 3989,
+        "height": 2135,
+        "bg": "#f8f0e5",
+        "title": "성심당 패밀리브랜드",
+        "titleSize": "34px",
+        "titleFont": "Noto Sans KR",
+        "buttons": [],
+        "images": 0,
+        "cards": 18,
+        "inputs": 0
+      }
+    ],
+    "footer": {
+      "height": 429,
+      "bg": "#151515",
+      "has": {
+        "사업자등록번호": true,
+        "대표자": true,
+        "주소": true,
+        "전화": true,
+        "개인정보처리방침": true,
+        "이용약관": true,
+        "통신판매업": false,
+        "원격평생교육원": false
+      },
+      "links": [
+        "이용약관",
+        "개인정보처리방침",
+        "."
+      ]
+    },
+    "colors": {
+      "text": [
+        "#ffffff ×33",
+        "#434343 ×30",
+        "#161616 ×29",
+        "#111111 ×14",
+        "#222222 ×13",
+        "#888888 ×7",
+        "#232323 ×5",
+        "#4f2700 ×4"
+      ],
+      "bg": [
+        "#000000(0.3) ×18",
+        "#ffffff ×10",
+        "#4f2700 ×5",
+        "#000000 ×4",
+        "#151515 ×3",
+        "#000000(0.7) ×2",
+        "#f8f0e5 ×2"
+      ],
+      "button": [
+        "#4f2700 ×5",
+        "#000000 ×2",
+        "#ffffff ×1"
+      ]
+    },
+    "fonts": {
+      "all": [
+        "Noto Sans KR ×103",
+        "Montserrat ×23",
+        "MaruBuri ×13"
+      ],
+      "heading": "Noto Sans KR",
+      "bodySize": [
+        "14px ×33",
+        "22px ×20",
+        "18px ×18",
+        "16px ×18"
+      ]
+    }
+  },
+  "name": "01_sungsimdang",
+  "url": "https://www.sungsimdang.co.kr/",
+  "scannedAt": "2026-12-24T12:13:24.620Z"
+}

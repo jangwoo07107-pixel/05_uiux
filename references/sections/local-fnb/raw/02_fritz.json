@@ -1,0 +1,221 @@
+{
+  "390": {
+    "title": "프릳츠커피컴퍼니",
+    "pageHeight": 22006,
+    "header": {
+      "height": 18,
+      "position": "relative",
+      "buttons": [],
+      "visibleLinks": []
+    },
+    "menu": [],
+    "sections": [
+      {
+        "order": 1,
+        "top": 0,
+        "height": 21826,
+        "bg": "#f8f8ed",
+        "title": "프릳츠 소개ABOUT",
+        "titleSize": "13px",
+        "titleFont": "Noto Sans KR",
+        "buttons": [],
+        "images": 2,
+        "cards": 9,
+        "inputs": 1
+      },
+      {
+        "order": 2,
+        "top": 1263,
+        "height": 187,
+        "bg": "#f8f8ed",
+        "title": "",
+        "titleSize": "",
+        "titleFont": "",
+        "buttons": [],
+        "images": 0,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 3,
+        "top": 100,
+        "height": 505,
+        "bg": "#f8f8ed",
+        "title": "",
+        "titleSize": "",
+        "titleFont": "",
+        "buttons": [],
+        "images": 0,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 4,
+        "top": 100,
+        "height": 655,
+        "bg": "#f8f8ed",
+        "title": "",
+        "titleSize": "",
+        "titleFont": "",
+        "buttons": [],
+        "images": 0,
+        "cards": 0,
+        "inputs": 0
+      }
+    ],
+    "footer": {
+      "height": 0,
+      "bg": "#f8f8ed",
+      "has": {
+        "사업자등록번호": true,
+        "대표자": true,
+        "주소": true,
+        "전화": false,
+        "개인정보처리방침": true,
+        "이용약관": true,
+        "통신판매업": true,
+        "원격평생교육원": false
+      },
+      "links": [
+        "문의하기",
+        "이용약관",
+        "개인정보처리방침"
+      ]
+    },
+    "colors": {
+      "text": [
+        "#233b5f ×17",
+        "#f3f2e8 ×11",
+        "#000000 ×9",
+        "#a4a299 ×7"
+      ],
+      "bg": [
+        "#ffffff ×18",
+        "#f8f8ed ×2"
+      ],
+      "button": []
+    },
+    "fonts": {
+      "all": [
+        "Noto Sans KR ×44"
+      ],
+      "heading": null,
+      "bodySize": [
+        "11px ×17",
+        "13px ×14",
+        "12px ×13"
+      ]
+    }
+  },
+  "1440": {
+    "title": "프릳츠커피컴퍼니",
+    "pageHeight": 7510,
+    "header": {
+      "height": 18,
+      "position": "relative",
+      "buttons": [],
+      "visibleLinks": []
+    },
+    "menu": [],
+    "sections": [
+      {
+        "order": 1,
+        "top": 0,
+        "height": 7330,
+        "bg": "#f8f8ed",
+        "title": "프릳츠 소개ABOUT",
+        "titleSize": "13px",
+        "titleFont": "Noto Sans KR",
+        "buttons": [],
+        "images": 2,
+        "cards": 9,
+        "inputs": 1
+      },
+      {
+        "order": 2,
+        "top": 357,
+        "height": 187,
+        "bg": "#f8f8ed",
+        "title": "",
+        "titleSize": "",
+        "titleFont": "",
+        "buttons": [],
+        "images": 0,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 3,
+        "top": 100,
+        "height": 505,
+        "bg": "#f8f8ed",
+        "title": "",
+        "titleSize": "",
+        "titleFont": "",
+        "buttons": [],
+        "images": 0,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 4,
+        "top": 100,
+        "height": 655,
+        "bg": "#f8f8ed",
+        "title": "",
+        "titleSize": "",
+        "titleFont": "",
+        "buttons": [],
+        "images": 0,
+        "cards": 0,
+        "inputs": 0
+      }
+    ],
+    "footer": {
+      "height": 0,
+      "bg": "#f8f8ed",
+      "has": {
+        "사업자등록번호": true,
+        "대표자": true,
+        "주소": true,
+        "전화": false,
+        "개인정보처리방침": true,
+        "이용약관": true,
+        "통신판매업": true,
+        "원격평생교육원": false
+      },
+      "links": [
+        "문의하기",
+        "이용약관",
+        "개인정보처리방침"
+      ]
+    },
+    "colors": {
+      "text": [
+        "#233b5f ×17",
+        "#f3f2e8 ×11",
+        "#000000 ×9",
+        "#a4a299 ×7"
+      ],
+      "bg": [
+        "#ffffff ×18",
+        "#f8f8ed ×2"
+      ],
+      "button": []
+    },
+    "fonts": {
+      "all": [
+        "Noto Sans KR ×44"
+      ],
+      "heading": null,
+      "bodySize": [
+        "11px ×17",
+        "13px ×14",
+        "12px ×13"
+      ]
+    }
+  },
+  "name": "02_fritz",
+  "url": "https://fritz.co.kr/",
+  "scannedAt": "2026-12-24T12:13:38.875Z"
+}

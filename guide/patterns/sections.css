@@ -127,8 +127,8 @@ html:has(.page-nav) { scroll-padding-top: calc(var(--header-height) + var(--cont
 .hero--full .hero__media img { width: 100%; height: 100%; aspect-ratio: auto; border-radius: 0; }
 .hero__media img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: var(--radius-2xl); background: var(--bg-muted); }
 @media (min-width: 1024px) {
-  .hero:not(.hero--center, .hero--full, .hero--bento, .hero--paths, .hero--expand, .hero--shelf, .hero--countdown, .hero--slide, .hero--booking, .hero--mosaic, .hero--person) .hero__inner:has(.hero__media:not([hidden])) { row-gap: var(--space-4); }
-  .hero:not(.hero--center, .hero--full, .hero--bento, .hero--paths, .hero--expand, .hero--shelf, .hero--countdown, .hero--slide, .hero--booking, .hero--mosaic, .hero--person) .hero__inner:has(.hero__media:not([hidden])) .hero__copy { grid-row: span 2; }
+  .hero:not(.hero--center, .hero--full, .hero--bento, .hero--paths, .hero--expand, .hero--shelf, .hero--countdown, .hero--slide, .hero--booking, .hero--mosaic, .hero--person, .hero--motion, .hero--masonry, .hero--store) .hero__inner:has(.hero__media:not([hidden])) { row-gap: var(--space-4); }
+  .hero:not(.hero--center, .hero--full, .hero--bento, .hero--paths, .hero--expand, .hero--shelf, .hero--countdown, .hero--slide, .hero--booking, .hero--mosaic, .hero--person, .hero--motion, .hero--masonry, .hero--store) .hero__inner:has(.hero__media:not([hidden])) .hero__copy { grid-row: span 2; }
 }
 
 /* ---------- 히어로 스타일 추가 3가지 (B2B·SaaS) ----------
@@ -271,3 +271,50 @@ html:has(.page-nav) { scroll-padding-top: calc(var(--header-height) + var(--cont
 .people > li { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: var(--space-4); align-items: start; padding-bottom: var(--space-6); border-bottom: var(--border-width) solid var(--border-subtle); }
 @media (min-width: 768px) { .people > li { grid-template-columns: 160px minmax(0, 1fr); gap: var(--space-8); } }
 .people img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 50%; }
+
+/* ---------- 히어로 3가지 더 (로컬·F&B) ---------- */
+.hero__motion, .hero__pause, .hero__masonry, .hero__store { display: none; margin: 0; }
+.hero--motion .hero__media, .hero--masonry .hero__media, .hero--store .hero__media { display: none; }
+
+/* 13) 움직이는 배경. 실제 화면에서는 소리 없는 짧은 영상을 넣는다. 멈춤 버튼 필수. */
+.hero--motion { position: relative; overflow: hidden; background: var(--bg-brand-soft); min-height: 560px; display: grid; align-items: center; }
+.hero--motion .hero__inner { grid-template-columns: minmax(0, 1fr); justify-items: center; position: relative; }
+.hero--motion .hero__copy { align-items: center; max-width: 800px; text-align: center; }
+.hero--motion .summary { display: none; }
+.hero--motion .hero__motion { display: block; position: absolute; inset: 0; pointer-events: none; }
+.hero__motion i { position: absolute; width: 38vw; aspect-ratio: 1; border-radius: 50%; background: var(--accent-100); filter: blur(40px); opacity: .7; left: -8vw; top: -10vw; }
+.hero__motion i:nth-child(2) { left: auto; right: -10vw; top: auto; bottom: -14vw; background: var(--brand-200); }
+html.motion-on .hero__motion i { animation: hero-drift 9s ease-in-out infinite alternate; }
+html.motion-on .hero--motion.is-paused .hero__motion i { animation-play-state: paused; }
+@keyframes hero-drift { to { transform: translate(14vw, 8vw) scale(1.15); } }
+@media (prefers-reduced-motion: reduce) { .hero__motion i { animation: none !important; } }
+html.motion-on .hero--motion .hero__pause { display: inline-flex; position: absolute; right: var(--space-4); bottom: var(--space-4); z-index: 1; }
+
+/* 14) 벽돌식 갤러리: 높이가 다른 사진을 세로 칸에 채운다 */
+.hero--masonry { padding-top: var(--space-8); }
+.hero--masonry .hero__inner { grid-template-columns: minmax(0, 1fr); gap: var(--space-8); }
+.hero--masonry .summary { display: none; }
+.hero--masonry .hero__masonry { display: block; columns: 2; column-gap: var(--space-3); }
+.hero__masonry img { display: block; width: 100%; margin-bottom: var(--space-3); border-radius: var(--radius-xl); break-inside: avoid; }
+@media (min-width: 1024px) { .hero--masonry .hero__masonry { columns: 4; } }
+
+/* 15) 영업정보·지도 */
+.hero--store { padding-top: var(--space-8); background: var(--bg-subdued); }
+.hero--store .summary { display: none; }
+.hero--store .hero__store { display: grid; gap: var(--space-4); padding: var(--space-6); border-radius: var(--radius-2xl); background: var(--bg-base); box-shadow: var(--shadow-lg); }
+.hero__store img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: var(--radius-lg); }
+
+/* ---------- 메뉴판과 예약 주문 ---------- */
+.order { display: grid; gap: var(--space-10); }
+@media (min-width: 1024px) { .order { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); align-items: start; } .order__summary { position: sticky; top: calc(var(--header-height) + var(--control-lg) + var(--space-6)); } }
+.order__summary { display: grid; gap: var(--space-4); padding: var(--space-6); border-radius: var(--radius-2xl); background: var(--bg-brand-soft); }
+.menu-board { margin: 0; padding: 0; list-style: none; }
+.menu-board > li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--space-2) var(--space-4); align-items: center; padding: var(--space-4) 0; border-bottom: var(--border-width) dashed var(--border-strong); }
+.menu-board h3 { margin: 0; display: flex; gap: var(--space-3); align-items: baseline; }
+.menu-board h3::after { content: ""; flex: 1; border-bottom: 2px dotted var(--border-strong); order: 1; }
+.menu-board h3 span { order: 2; white-space: nowrap; color: var(--text-brand); }
+.menu-board p { grid-column: 1; margin: 0; }
+.menu-board .qty { grid-column: 2; grid-row: 1 / span 2; }
+.qty { display: inline-flex; align-items: center; gap: var(--space-1); }
+.qty button { width: var(--control-lg); height: var(--control-lg); border: var(--border-width) solid var(--border-strong); border-radius: var(--radius-lg); background: var(--bg-base); color: var(--text-solid); font-size: var(--font-size-lg); cursor: pointer; }
+.qty output { min-width: 2em; text-align: center; font-weight: var(--font-weight-semibold); }

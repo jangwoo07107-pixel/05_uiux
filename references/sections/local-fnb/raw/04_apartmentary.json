@@ -1,0 +1,365 @@
+{
+  "390": {
+    "title": "아파트멘터리 Apartmentary - 아파트 전문 인테리어",
+    "pageHeight": 5397,
+    "header": {
+      "height": 45,
+      "position": "static",
+      "buttons": [],
+      "visibleLinks": [
+        "☰"
+      ]
+    },
+    "menu": [
+      {
+        "label": "서비스 소개",
+        "sub": [
+          "서비스 소개"
+        ]
+      },
+      {
+        "label": "포트폴리오",
+        "sub": [
+          "포트폴리오"
+        ]
+      },
+      {
+        "label": "스토리",
+        "sub": [
+          "스토리"
+        ]
+      },
+      {
+        "label": "직영점",
+        "sub": [
+          "직영점"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "order": 1,
+        "top": 0,
+        "height": 744,
+        "bg": "#111111",
+        "title": "서초 방배e편한세상3차 포트폴리오|서초 방배e편한세상3차",
+        "titleSize": "16px",
+        "titleFont": "Decimal",
+        "buttons": [],
+        "images": 2,
+        "cards": 7,
+        "inputs": 0
+      },
+      {
+        "order": 2,
+        "top": 744,
+        "height": 560,
+        "bg": "#fdfdfb",
+        "title": "인테리어의 새로운 기준",
+        "titleSize": "26px",
+        "titleFont": "Decimal",
+        "buttons": [
+          "MORE"
+        ],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 3,
+        "top": 1304,
+        "height": 447,
+        "bg": "#fdfdfb",
+        "title": "★ ★ ★ ★ ★ ★ ★ ★ ★ ★ “마지막이 마지막이 아닌 것처럼 계속 살펴주시고 오히려",
+        "titleSize": "16px",
+        "titleFont": "Decimal",
+        "buttons": [
+          "LEAVE A REVIEW"
+        ],
+        "images": 0,
+        "cards": 44,
+        "inputs": 0
+      },
+      {
+        "order": 4,
+        "top": 1752,
+        "height": 2045,
+        "bg": "#fdfdfb",
+        "title": "FEATURED PROJECTS",
+        "titleSize": "26px",
+        "titleFont": "Decimal",
+        "buttons": [
+          "VIEW MORE"
+        ],
+        "images": 3,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 5,
+        "top": 3796,
+        "height": 823,
+        "bg": "#fdfdfb",
+        "title": "리모델링 견적은 어떻게 산정되나요? +",
+        "titleSize": "16px",
+        "titleFont": "Decimal",
+        "buttons": [],
+        "images": 0,
+        "cards": 0,
+        "inputs": 0
+      }
+    ],
+    "footer": {
+      "height": 778,
+      "bg": "#000000",
+      "has": {
+        "사업자등록번호": true,
+        "대표자": true,
+        "주소": true,
+        "전화": true,
+        "개인정보처리방침": true,
+        "이용약관": true,
+        "통신판매업": true,
+        "원격평생교육원": false
+      },
+      "links": [
+        "b|",
+        "회사 소개",
+        "채용 정보",
+        "HK",
+        "더그란",
+        "리튼",
+        "파츠",
+        "아킷",
+        "오피스멘터리",
+        "02-6356-1224",
+        "support@apartmentary",
+        "이용약관",
+        "개인정보처리방침"
+      ]
+    },
+    "colors": {
+      "text": [
+        "#e5e3dd ×220",
+        "#feeb8f ×212",
+        "#444444 ×91",
+        "#111111 ×18",
+        "#ffffff(0.95) ×14",
+        "#ffffff(0.8) ×13",
+        "#ffffff(0.2) ×7",
+        "#999999 ×6"
+      ],
+      "bg": [
+        "#ffffff ×44",
+        "#fdfdfb ×3",
+        "#f5f4f0 ×3",
+        "#111111 ×1",
+        "#000000 ×1",
+        "#feeb8f ×1"
+      ],
+      "button": [
+        "#feeb8f ×1"
+      ]
+    },
+    "fonts": {
+      "all": [
+        "Decimal ×551",
+        "SpoqaHanSans ×37",
+        "Space Grotesk ×3",
+        "Arial Black ×1"
+      ],
+      "heading": "Decimal",
+      "bodySize": [
+        "20px ×432",
+        "13px ×51",
+        "15px ×46",
+        "14px ×35"
+      ]
+    }
+  },
+  "1440": {
+    "title": "아파트멘터리 Apartmentary - 아파트 전문 인테리어",
+    "pageHeight": 4161,
+    "header": {
+      "height": 22,
+      "position": "static",
+      "buttons": [],
+      "visibleLinks": [
+        "서비스 소개",
+        "포트폴리오",
+        "스토리",
+        "직영점"
+      ]
+    },
+    "menu": [
+      {
+        "label": "서비스 소개",
+        "sub": [
+          "서비스 소개"
+        ]
+      },
+      {
+        "label": "포트폴리오",
+        "sub": [
+          "포트폴리오"
+        ]
+      },
+      {
+        "label": "스토리",
+        "sub": [
+          "스토리"
+        ]
+      },
+      {
+        "label": "직영점",
+        "sub": [
+          "직영점"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "order": 1,
+        "top": 0,
+        "height": 800,
+        "bg": "#111111",
+        "title": "강남 도곡아이파크3차 포트폴리오|강남 도곡아이파크3차",
+        "titleSize": "16px",
+        "titleFont": "Decimal",
+        "buttons": [],
+        "images": 2,
+        "cards": 7,
+        "inputs": 0
+      },
+      {
+        "order": 2,
+        "top": 800,
+        "height": 631,
+        "bg": "#fdfdfb",
+        "title": "3,000±",
+        "titleSize": "46px",
+        "titleFont": "Space Grotesk",
+        "buttons": [
+          "MORE"
+        ],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 3,
+        "top": 1431,
+        "height": 414,
+        "bg": "#fdfdfb",
+        "title": "★ ★ ★ ★ ★ ★ ★ ★ ★ ★ “마지막이 마지막이 아닌 것처럼 계속 살펴주시고 오히려",
+        "titleSize": "16px",
+        "titleFont": "Decimal",
+        "buttons": [
+          "LEAVE A REVIEW"
+        ],
+        "images": 0,
+        "cards": 44,
+        "inputs": 0
+      },
+      {
+        "order": 4,
+        "top": 1845,
+        "height": 953,
+        "bg": "#fdfdfb",
+        "title": "FEATURED PROJECTS",
+        "titleSize": "34px",
+        "titleFont": "Decimal",
+        "buttons": [
+          "VIEW MORE"
+        ],
+        "images": 3,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 5,
+        "top": 2798,
+        "height": 708,
+        "bg": "#fdfdfb",
+        "title": "리모델링 견적은 어떻게 산정되나요? +",
+        "titleSize": "16px",
+        "titleFont": "Decimal",
+        "buttons": [],
+        "images": 0,
+        "cards": 0,
+        "inputs": 0
+      }
+    ],
+    "footer": {
+      "height": 654,
+      "bg": "#000000",
+      "has": {
+        "사업자등록번호": true,
+        "대표자": true,
+        "주소": true,
+        "전화": true,
+        "개인정보처리방침": true,
+        "이용약관": true,
+        "통신판매업": true,
+        "원격평생교육원": false
+      },
+      "links": [
+        "b|",
+        "회사 소개",
+        "채용 정보",
+        "HK",
+        "더그란",
+        "리튼",
+        "파츠",
+        "아킷",
+        "오피스멘터리",
+        "02-6356-1224",
+        "support@apartmentary",
+        "이용약관",
+        "개인정보처리방침"
+      ]
+    },
+    "colors": {
+      "text": [
+        "#e5e3dd ×220",
+        "#feeb8f ×212",
+        "#444444 ×94",
+        "#111111 ×18",
+        "#ffffff(0.95) ×14",
+        "#ffffff(0.8) ×13",
+        "#ffffff(0.2) ×7",
+        "#999999 ×6"
+      ],
+      "bg": [
+        "#ffffff ×44",
+        "#fdfdfb ×3",
+        "#f5f4f0 ×3",
+        "#111111 ×2",
+        "#000000 ×1",
+        "#feeb8f ×1"
+      ],
+      "button": [
+        "#111111 ×1",
+        "#feeb8f ×1"
+      ]
+    },
+    "fonts": {
+      "all": [
+        "Decimal ×555",
+        "SpoqaHanSans ×37",
+        "Space Grotesk ×3",
+        "Arial Black ×1"
+      ],
+      "heading": "Decimal",
+      "bodySize": [
+        "20px ×432",
+        "13px ×54",
+        "15px ×50",
+        "14px ×20"
+      ]
+    }
+  },
+  "name": "04_apartmentary",
+  "url": "https://apartmentary.com/",
+  "scannedAt": "2026-12-24T12:14:10.961Z"
+}

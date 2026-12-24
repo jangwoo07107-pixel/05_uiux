@@ -1,0 +1,514 @@
+{
+  "390": {
+    "title": "시공사례 - 집닥",
+    "pageHeight": 9902,
+    "header": {
+      "height": 53,
+      "position": "fixed",
+      "buttons": [],
+      "visibleLinks": [
+        "견적계산기"
+      ]
+    },
+    "menu": [],
+    "sections": [
+      {
+        "order": 1,
+        "top": 228,
+        "height": 303,
+        "bg": "#ffffff",
+        "title": "수납에 진심인 인테리어 모든 공간에 수납을!! 서울 강남구 도곡동 현대아파트 31평형",
+        "titleSize": "16px",
+        "titleFont": "Pretendard",
+        "buttons": [],
+        "images": 3,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 2,
+        "top": 561,
+        "height": 303,
+        "bg": "#ffffff",
+        "title": "작은 공간의 큰 변화 서울 강남구 삼성동 LG선릉에클라트 15평형",
+        "titleSize": "16px",
+        "titleFont": "Pretendard",
+        "buttons": [],
+        "images": 3,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 3,
+        "top": 893,
+        "height": 303,
+        "bg": "#ffffff",
+        "title": "차분한 컬러, 깊이 있는 공간 서울 강남구 도곡동 월드메르디앙 31평형",
+        "titleSize": "16px",
+        "titleFont": "Pretendard",
+        "buttons": [],
+        "images": 3,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 4,
+        "top": 1226,
+        "height": 303,
+        "bg": "#ffffff",
+        "title": "빛이 머무는 화이트 우드 하우스 서울 강남구 삼성동 래미안삼성2차 34평형",
+        "titleSize": "16px",
+        "titleFont": "Pretendard",
+        "buttons": [],
+        "images": 3,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 5,
+        "top": 1559,
+        "height": 303,
+        "bg": "#ffffff",
+        "title": "오크 월과 벽난로로 완성한 모던 내추럴 하우스 서울 강남구 논현동 동양파라곤 58평형",
+        "titleSize": "16px",
+        "titleFont": "Pretendard",
+        "buttons": [],
+        "images": 3,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 6,
+        "top": 1891,
+        "height": 283,
+        "bg": "#ffffff",
+        "title": "이제 매달 나가는 통신비도 가볍게",
+        "titleSize": "16px",
+        "titleFont": "Pretendard",
+        "buttons": [],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 7,
+        "top": 2323,
+        "height": 303,
+        "bg": "#ffffff",
+        "title": "조명과 가구로 완성한 웜 미니멀 서울 강남구 삼성동 삼부아그레빌 27평형",
+        "titleSize": "16px",
+        "titleFont": "Pretendard",
+        "buttons": [],
+        "images": 3,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 8,
+        "top": 2656,
+        "height": 303,
+        "bg": "#ffffff",
+        "title": "포근한 우드 톤에 담아낸 1인가구 라이프스타일 서울 강남구 청담동 삼환아파트 19평형",
+        "titleSize": "16px",
+        "titleFont": "Pretendard",
+        "buttons": [],
+        "images": 3,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 9,
+        "top": 2989,
+        "height": 303,
+        "bg": "#ffffff",
+        "title": "화려함보다 편안함을 선택한 모던 인테리어 서울 강남구 도곡동 타워팰리스 57평형",
+        "titleSize": "16px",
+        "titleFont": "Pretendard",
+        "buttons": [],
+        "images": 3,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 10,
+        "top": 3321,
+        "height": 283,
+        "bg": "#ffffff",
+        "title": "이사도 비교가 답! 견적부터 살펴보세요",
+        "titleSize": "16px",
+        "titleFont": "Pretendard",
+        "buttons": [],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 11,
+        "top": 3634,
+        "height": 303,
+        "bg": "#ffffff",
+        "title": "공간 활용을 높인 아파트 인테리어 서울 강남구 삼성힐스테이트2단지 34평형",
+        "titleSize": "16px",
+        "titleFont": "Pretendard",
+        "buttons": [],
+        "images": 3,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 12,
+        "top": 3967,
+        "height": 303,
+        "bg": "#ffffff",
+        "title": "기본에 충실한 모던 화이트 앤 우드 서울 강남구 청담동 현대3차 27평형",
+        "titleSize": "16px",
+        "titleFont": "Pretendard",
+        "buttons": [],
+        "images": 3,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 13,
+        "top": 4419,
+        "height": 303,
+        "bg": "#ffffff",
+        "title": "화장실 1개에서 2개로 분리한 구축 인테리어 서울 강남구 압구정동 미성아파트 28평형",
+        "titleSize": "16px",
+        "titleFont": "Pretendard",
+        "buttons": [],
+        "images": 3,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 14,
+        "top": 4752,
+        "height": 303,
+        "bg": "#ffffff",
+        "title": "절제된 고급감으로 완성한 모던 하우스 서울 강남구 대치동 선경아파트 47평형",
+        "titleSize": "16px",
+        "titleFont": "Pretendard",
+        "buttons": [],
+        "images": 3,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 15,
+        "top": 5084,
+        "height": 303,
+        "bg": "#ffffff",
+        "title": "따스함을 가득 담은 모던 화이트 베이직 라운지 서울 강남구 삼성센트럴아이파크 90평형",
+        "titleSize": "16px",
+        "titleFont": "Pretendard",
+        "buttons": [],
+        "images": 3,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 16,
+        "top": 5417,
+        "height": 303,
+        "bg": "#ffffff",
+        "title": "개방감을 극대화한 넓은 공간감 서울 강남구 압구정동 현대아파트 38평형",
+        "titleSize": "16px",
+        "titleFont": "Pretendard",
+        "buttons": [],
+        "images": 3,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 17,
+        "top": 5750,
+        "height": 303,
+        "bg": "#ffffff",
+        "title": "압도적인 개방감과 정갈한 라인 서울 강남구 압구정동 현대아파트 38평형",
+        "titleSize": "16px",
+        "titleFont": "Pretendard",
+        "buttons": [],
+        "images": 3,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 18,
+        "top": 6082,
+        "height": 303,
+        "bg": "#ffffff",
+        "title": "감각적인 디자인에 실용적인 수납까지 서울 강남구 압구정동 현대아파트 52평형",
+        "titleSize": "16px",
+        "titleFont": "Pretendard",
+        "buttons": [],
+        "images": 3,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 19,
+        "top": 6534,
+        "height": 303,
+        "bg": "#ffffff",
+        "title": "공간을 넓어 보이게 화이트 인테리어 서울 강남구 삼성동 삼성리치빌 25평형",
+        "titleSize": "16px",
+        "titleFont": "Pretendard",
+        "buttons": [],
+        "images": 3,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 20,
+        "top": 6867,
+        "height": 303,
+        "bg": "#ffffff",
+        "title": "화이트 우드에 네이비 포인트 서울 강남구 논현동 18평형",
+        "titleSize": "16px",
+        "titleFont": "Pretendard",
+        "buttons": [],
+        "images": 3,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 21,
+        "top": 7200,
+        "height": 303,
+        "bg": "#ffffff",
+        "title": "깔끔하고 차분한 모던 화이트 아파트 인테리어 서울 강남구 도곡동 타워팰리스 55평형",
+        "titleSize": "16px",
+        "titleFont": "Pretendard",
+        "buttons": [],
+        "images": 3,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 22,
+        "top": 7532,
+        "height": 303,
+        "bg": "#ffffff",
+        "title": "보이지 않는 라인까지 설계한 공간 서울 강남구 삼성동 삼부아그레빌 33평형",
+        "titleSize": "16px",
+        "titleFont": "Pretendard",
+        "buttons": [],
+        "images": 3,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 23,
+        "top": 7865,
+        "height": 303,
+        "bg": "#ffffff",
+        "title": "미니멀 스타일 리모델링 서울 강남구 세곡동 강남데시앙파크 44평형",
+        "titleSize": "16px",
+        "titleFont": "Pretendard",
+        "buttons": [],
+        "images": 3,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 24,
+        "top": 8198,
+        "height": 303,
+        "bg": "#ffffff",
+        "title": "오래 머무는 하이엔드 모던 공간 서울 강남구 도곡동 타워팰리스 49평형",
+        "titleSize": "16px",
+        "titleFont": "Pretendard",
+        "buttons": [],
+        "images": 3,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 25,
+        "top": 8650,
+        "height": 303,
+        "bg": "#ffffff",
+        "title": "디테일이 살아있는 화이트 인테리어의 정석 서울 강남구 대치동 선경아파트 44평형",
+        "titleSize": "16px",
+        "titleFont": "Pretendard",
+        "buttons": [],
+        "images": 3,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 26,
+        "top": 8982,
+        "height": 303,
+        "bg": "#ffffff",
+        "title": "가족의 라이프스타일을 담아낸 맞춤 공간 인테리어 서울 강남구 삼성동힐스테이트 33평형",
+        "titleSize": "16px",
+        "titleFont": "Pretendard",
+        "buttons": [],
+        "images": 3,
+        "cards": 0,
+        "inputs": 0
+      }
+    ],
+    "footer": {
+      "height": 413,
+      "bg": "#ffffff",
+      "has": {
+        "사업자등록번호": false,
+        "대표자": false,
+        "주소": false,
+        "전화": false,
+        "개인정보처리방침": true,
+        "이용약관": true,
+        "통신판매업": true,
+        "원격평생교육원": false
+      },
+      "links": []
+    },
+    "colors": {
+      "text": [
+        "#1d1d1d ×52",
+        "#aaaaaa ×36",
+        "#333333 ×6",
+        "#f96209 ×5",
+        "#555555 ×5",
+        "#ffffff ×2"
+      ],
+      "bg": [
+        "#ffffff ×65",
+        "#f8f8f8 ×10",
+        "#cccccc ×3",
+        "#f96209 ×1"
+      ],
+      "button": [
+        "#ffffff ×49",
+        "#f8f8f8 ×9",
+        "#f96209 ×1"
+      ]
+    },
+    "fonts": {
+      "all": [
+        "Pretendard ×106"
+      ],
+      "heading": null,
+      "bodySize": [
+        "14px ×43",
+        "16px ×36",
+        "12px ×14",
+        "15px ×10"
+      ]
+    }
+  },
+  "1440": {
+    "title": "시공전문가 - 집닥",
+    "pageHeight": 8271,
+    "header": {
+      "height": 81,
+      "position": "fixed",
+      "buttons": [],
+      "visibleLinks": [
+        "견적 상담 신청",
+        "견적계산기"
+      ]
+    },
+    "menu": [],
+    "sections": [
+      {
+        "order": 1,
+        "top": 550,
+        "height": 761,
+        "bg": "#ffffff",
+        "title": "프리미엄 플러스",
+        "titleSize": "17px",
+        "titleFont": "Pretendard",
+        "buttons": [
+          "인테리어 채팅 문의"
+        ],
+        "images": 24,
+        "cards": 15,
+        "inputs": 0
+      },
+      {
+        "order": 2,
+        "top": 1311,
+        "height": 1769,
+        "bg": "#f8f8f8",
+        "title": "프리미엄",
+        "titleSize": "17px",
+        "titleFont": "Pretendard",
+        "buttons": [
+          "인테리어 채팅 문의"
+        ],
+        "images": 30,
+        "cards": 9,
+        "inputs": 0
+      },
+      {
+        "order": 3,
+        "top": 3080,
+        "height": 4825,
+        "bg": "#ffffff",
+        "title": "스탠다드",
+        "titleSize": "17px",
+        "titleFont": "Pretendard",
+        "buttons": [],
+        "images": 40,
+        "cards": 33,
+        "inputs": 0
+      }
+    ],
+    "footer": {
+      "height": 203,
+      "bg": "#ffffff",
+      "has": {
+        "사업자등록번호": true,
+        "대표자": true,
+        "주소": true,
+        "전화": true,
+        "개인정보처리방침": true,
+        "이용약관": true,
+        "통신판매업": true,
+        "원격평생교육원": false
+      },
+      "links": []
+    },
+    "colors": {
+      "text": [
+        "#555555 ×203",
+        "#1d1d1d ×95",
+        "#ffffff ×24",
+        "#aaaaaa ×15",
+        "#333333 ×14",
+        "#f96209 ×12",
+        "#3085ed ×11"
+      ],
+      "bg": [
+        "#eeeeee ×147",
+        "#ffffff ×87",
+        "#f96209 ×16",
+        "#1d1d1d ×7",
+        "#f8f8f8 ×2"
+      ],
+      "button": [
+        "#f96209 ×16",
+        "#ffffff ×9"
+      ]
+    },
+    "fonts": {
+      "all": [
+        "Pretendard ×374"
+      ],
+      "heading": null,
+      "bodySize": [
+        "12px ×184",
+        "16px ×137",
+        "14px ×44",
+        "9px ×4"
+      ]
+    }
+  },
+  "name": "05_zipdoc",
+  "url": "https://zipdoc.co.kr/",
+  "scannedAt": "2026-12-24T12:14:21.404Z"
+}

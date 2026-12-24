@@ -144,6 +144,18 @@
   --color-plum-800: #30182d;
   --color-plum-900: #1f0f1d;
 
+  /* 와인레드 (음식점·카페). 근거: references/trends/color-guide.md */
+  --color-wine-50: #fff1f2;
+  --color-wine-100: #ffe4e6;
+  --color-wine-200: #fecdd3;
+  --color-wine-300: #fda4af;
+  --color-wine-400: #fb7185;
+  --color-wine-500: #e11d48;
+  --color-wine-600: #9f1239;
+  --color-wine-700: #881337;
+  --color-wine-800: #6f0f2d;
+  --color-wine-900: #4c0519;
+
   /* 따뜻한 회색 (주황·로즈처럼 따뜻한 브랜드와 짝) */
   --color-stone-50:  #fafaf8;
   --color-stone-100: #f4f3f0;
@@ -203,7 +215,7 @@
 }
 
 /* 따뜻한 회색으로 바꾸는 묶음 (주황·로즈 세트에서 사용) */
-[data-brand="orange"], [data-brand="rose"], [data-brand="rust"], [data-brand="plum"], [data-neutral="warm"] {
+[data-brand="orange"], [data-brand="rose"], [data-brand="rust"], [data-brand="plum"], [data-brand="wine"], [data-neutral="warm"] {
   --neutral-50:  var(--color-stone-50);
   --neutral-100: var(--color-stone-100);
   --neutral-200: var(--color-stone-200);
@@ -265,6 +277,13 @@
   --accent-50: var(--color-plum-50); --accent-100: var(--color-plum-100);
   --accent-500: var(--color-plum-500); --accent-600: var(--color-plum-600);
   --neutral-50: #faf7f4;
+}
+/* 세트 9. 와인레드: 음식점·카페 · 강조 살구(바탕 전용) */
+[data-brand="wine"] {
+  --brand-50: var(--color-wine-50); --brand-100: var(--color-wine-100); --brand-200: var(--color-wine-200); --brand-300: var(--color-wine-300); --brand-400: var(--color-wine-400); --brand-500: var(--color-wine-500); --brand-600: var(--color-wine-600); --brand-700: var(--color-wine-700); --brand-800: var(--color-wine-800); --brand-900: var(--color-wine-900);
+  --accent-50: var(--color-rust-50); --accent-100: var(--color-rust-200);
+  --accent-500: var(--color-rust-500); --accent-600: var(--color-rust-600);
+  --neutral-50: #fff7ed;
 }
 /* 세트 6. 로즈 (감성): 뷰티, 패션, 라이프스타일 · 강조 보라 · 따뜻한 회색 */
 [data-brand="rose"] {

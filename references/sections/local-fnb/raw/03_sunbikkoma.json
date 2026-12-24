@@ -1,0 +1,109 @@
+{
+  "390": {
+    "title": "선비꼬마김밥",
+    "pageHeight": 10786,
+    "header": null,
+    "menu": [],
+    "sections": [],
+    "footer": null,
+    "colors": {
+      "text": [
+        "#000000 ×87",
+        "#ffffff ×71",
+        "#ff6600 ×65",
+        "#999999 ×10",
+        "#333333 ×8",
+        "#090909 ×6",
+        "#361e13 ×6",
+        "#7d6960 ×6"
+      ],
+      "bg": [
+        "#ffffff ×22",
+        "#ff9900 ×17",
+        "#000000 ×10",
+        "#c68629 ×10",
+        "#fffce2 ×6",
+        "#ffc400 ×3",
+        "#ffebce ×2",
+        "#ffd500 ×1"
+      ],
+      "button": [
+        "#000000 ×9",
+        "#ffebce ×2",
+        "#ffd500 ×1",
+        "#ff6600 ×1"
+      ]
+    },
+    "fonts": {
+      "all": [
+        "Pretendard ×198",
+        "neulis-sans ×58",
+        "Jeongmeokbawi ×5",
+        "Pretendard-Regular ×1",
+        "Pretendard-Medium ×1"
+      ],
+      "heading": "Pretendard",
+      "bodySize": [
+        "12px ×41",
+        "11px ×38",
+        "48px ×33",
+        "13px ×32"
+      ]
+    }
+  },
+  "1440": {
+    "title": "선비꼬마김밥",
+    "pageHeight": 15760,
+    "header": null,
+    "menu": [],
+    "sections": [],
+    "footer": null,
+    "colors": {
+      "text": [
+        "#000000 ×99",
+        "#ffffff ×76",
+        "#ff6600 ×67",
+        "#999999 ×10",
+        "#333333 ×8",
+        "#090909 ×6",
+        "#361e13 ×6",
+        "#7d6960 ×6"
+      ],
+      "bg": [
+        "#ffffff ×21",
+        "#ff9900 ×19",
+        "#000000 ×16",
+        "#ff6600 ×11",
+        "#c68629 ×10",
+        "#fffce2 ×6",
+        "#ffc400 ×3",
+        "#ffebce ×2"
+      ],
+      "button": [
+        "#000000 ×10",
+        "#ffebce ×2",
+        "#ffd500 ×1",
+        "#ff6600 ×1"
+      ]
+    },
+    "fonts": {
+      "all": [
+        "Pretendard ×205",
+        "neulis-sans ×58",
+        "Pretendard-SemiBold ×8",
+        "Jeongmeokbawi ×5",
+        "NeulisSans-Black ×4"
+      ],
+      "heading": "Pretendard",
+      "bodySize": [
+        "16px ×46",
+        "140px ×33",
+        "18px ×29",
+        "15px ×27"
+      ]
+    }
+  },
+  "name": "03_sunbikkoma",
+  "url": "https://sunbikkoma.co.kr/",
+  "scannedAt": "2026-12-24T12:13:56.350Z"
+}
