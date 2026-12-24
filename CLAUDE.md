@@ -18,6 +18,8 @@ UIUX 시스템이 잘 갖춰진 웹사이트를 분석해 디자인 시스템(�
 - 캡처(`screenshots\`)는 Git에 올리지 않는다.
 - 커밋·푸시는 사용자가 cmd로 직접 한다. Claude는 명령만 안내한다.
 
+- 사이트 분석은 프로젝트 스킬 `extract-design-system`을 사용한다.
+
 ## 현재 상태
-- 1단계(폴더 구조) 완료, 2단계(Playwright 1.66.1 설치) 완료.
-- 다음: Git 시작, 참고 사이트 3곳 확정, 3단계(프로젝트 스킬 `extract-design-system`) 준비.
+- 1단계(폴더 구조), 2단계(Playwright 1.66.1 설치), 3단계(스킬 `extract-design-system`) 완료.
+- 다음: Git 시작, 참고 사이트 3곳 확정, 첫 사이트 분석.

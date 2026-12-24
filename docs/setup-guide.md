@@ -30,7 +30,15 @@ npx playwright --version
 
 ## 4. Claude Code 플러그인·스킬
 - 기본 제공 스킬(`claude-in-chrome`, `frontend-design`, `skill-creator`)은 따로 설치할 필요가 없습니다.
-- 프로젝트 스킬 `extract-design-system`은 아직 만들지 않았습니다. 만들면 `.claude\skills\`에 두고 Git에 올립니다(직접 만든 것이라 다시 받을 곳이 없기 때문).
+- 프로젝트 스킬 `extract-design-system` (2026-12-24 만듦)
+  - 위치: `.claude\skills\extract-design-system\` (`SKILL.md`, `scripts\extract.js`)
+  - 직접 만든 스킬이라 다시 받을 곳이 없으므로 **Git에 올립니다**. 새 컴퓨터에서는 clone만 하면 따로 설치할 것이 없습니다 (Playwright는 위 2번의 `npm install`로 설치).
+  - 사용: Claude Code에서 "https://… 사이트 분석해 줘" 또는 `/extract-design-system`
+  - 스크립트만 직접 실행하기 (cmd):
+    ```cmd
+    cd /d D:\MyStudio\01_Projects\05_uiux
+    node .claude\skills\extract-design-system\scripts\extract.js references\01_사이트이름 https://주소
+    ```
 
 ## 5. Git에 없는 파일
 | 파일/폴더 | 이유 | 새 컴퓨터에서 준비하는 방법 |
