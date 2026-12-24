@@ -31,7 +31,7 @@
 ## 지난 계획 (완료·변경된 것, 기록용)
 1. ~~무료 웹폰트 정리~~ (완료, `guide\foundations\fonts.md`)
 2. ~~컬러 조합~~ (완료, `guide\foundations\color-combinations.md`, 견본 `showcase\colors.html`)
-3. ~~업종별 분석~~: 교육을 **예시(v0.1)** 로 남기고 멈춤. 새 프로젝트가 생기면 그 업종만 분석
+3. ~~업종별 분석~~: 교육 **v1.0** 완료. 다른 업종은 새 프로젝트가 생길 때 그 업종만 분석
 4. ~~관리자(Admin) 가이드~~ (v1.0 완료: `guide\admin\`, `showcase\admin.html`)
 
 ## 지금까지 정한 것
@@ -71,10 +71,15 @@
 - 섹션 관찰 기록은 `references\sections\업종\`, 확정 기준은 `guide\patterns\`
 
 ## 변경 기록
+### 2026-12-24 (교육 업종 가이드 v1.0)
+- 관찰 5곳 추가: `references\sections\education\` 07 서울디지털대 입학, 08 멋쟁이사자처럼, 09 Coursera, 10 리메인커리어, 11 매쓰플랫
+- `guide\patterns\industries\education-homepage.md`, `education-landing.md` v1.0: 유형 4가지, 메뉴·섹션·하위 페이지·기능·디자인 스타일
+- 남은 것: 학점은행제·자격증 과정 랜딩 관찰, 어린이·입시 교육, 다크 모드(어두운 결과물형에 필요)
+
 ### 2026-12-24 (섹션 목록·유형별 구성 추가)
 - 사용자 제공 섹션 22개와 홈페이지 유형 9개를 반영: 섹션 문서 9 → 22종, `guide\patterns\page-types.md`, `sections.css` 배치 추가, 견본 `showcase\sections.html`
 - 새로 쓴 섹션 문서는 참고 사이트 관찰 근거가 없는 일반 원칙 (문서에 표시). 유형별 구성은 원안 유지 + 검토 의견 별도
-- 다음: 교육 업종 분석 (분석할 사이트는 사용자 결정 대기)
+- 다음: 교육 업종 분석 (아래 v1.0에서 완료)
 
 ### 2026-12-24 (v1.1: 여러 프로젝트에 쓰기 위한 보완)
 - 관리자 전용이던 알림·토스트·모달·탭·이동 경로·페이지 나누기를 `components.css`로 옮겨 홈페이지와 공통으로 씀 (관리자 화면은 전후 캡처 비교로 확인)

@@ -1,0 +1,536 @@
+{
+  "390": {
+    "title": "리메인커리어 | 프로덕트(UX/UI) · BX 디자인 취업 학원",
+    "pageHeight": 9010,
+    "header": {
+      "height": 97,
+      "position": "sticky",
+      "buttons": [],
+      "visibleLinks": [
+        "상담예약",
+        "dehaze",
+        "프로덕트 디자인(UX/UI) 과정",
+        "BX 디자인 과정",
+        "AI 아카이브",
+        "수강생 포트폴리오",
+        "합격 명단",
+        "오시는길"
+      ]
+    },
+    "menu": [
+      {
+        "label": "프로덕트 디자인(UX/UI) 과정",
+        "sub": [
+          "프로덕트 디자인(UX/UI) 과정",
+          "BX 디자인 과정"
+        ]
+      },
+      {
+        "label": "AI 아카이브",
+        "sub": [
+          "AI 아카이브"
+        ]
+      },
+      {
+        "label": "수강생 포트폴리오",
+        "sub": [
+          "수강생 포트폴리오",
+          "합격 명단"
+        ]
+      },
+      {
+        "label": "오시는길",
+        "sub": [
+          "오시는길"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "order": 1,
+        "top": 217,
+        "height": 463,
+        "bg": "#141413",
+        "title": "에이전시가 운영하는 아카데미, 리메인커리어. 에이전시가 운영하는 아카데미, 리메인커리어.",
+        "titleSize": "26px",
+        "titleFont": "Pretendard Variable",
+        "buttons": [],
+        "images": 6,
+        "cards": 6,
+        "inputs": 0
+      },
+      {
+        "order": 2,
+        "top": 800,
+        "height": 626,
+        "bg": "#141413",
+        "title": "3가지 도메인 교육을 전문적으로. 3가지 도메인 교육을 전문적으로.",
+        "titleSize": "26px",
+        "titleFont": "Pretendard Variable",
+        "buttons": [
+          "과정 보기",
+          "강의 준비중"
+        ],
+        "images": 0,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 3,
+        "top": 1546,
+        "height": 959,
+        "bg": "#141413",
+        "title": "외부 강사 없이, 직접 수행한 프로젝트로 강의. 외부 강사 없이, 직접 수행한 프로젝트로 ",
+        "titleSize": "26px",
+        "titleFont": "Pretendard Variable",
+        "buttons": [
+          "담당 강의 프로덕트 디자인",
+          "담당 강의 프로덕트, BX 디자인",
+          "담당 강의 BX 디자인"
+        ],
+        "images": 6,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 4,
+        "top": 2625,
+        "height": 1382,
+        "bg": "#141413",
+        "title": "리메인레이어와 태도 포트폴리오 리메인레이어 태도 포트폴리오",
+        "titleSize": "26px",
+        "titleFont": "Pretendard Variable",
+        "buttons": [
+          "이스타항공 사용성에 집중한 앱 · 웹",
+          "롯데 이노베이트, 이브이시스 전기차 ",
+          "파라타항공 비전과 정체성을 담은 브랜",
+          "현대자동차 EV 자동차 아이오닉 글로"
+        ],
+        "images": 12,
+        "cards": 4,
+        "inputs": 0
+      },
+      {
+        "order": 5,
+        "top": 4126,
+        "height": 698,
+        "bg": "#141413",
+        "title": "과정 수료 후 인턴 채용으로 실무 경력까지 지원. 과정 수료 후 인턴 채용으로 실무 경력까",
+        "titleSize": "26px",
+        "titleFont": "Pretendard Variable",
+        "buttons": [],
+        "images": 2,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 6,
+        "top": 4944,
+        "height": 1346,
+        "bg": "#141413",
+        "title": "신입 수준을 뛰어넘는 포트폴리오 완성. 신입 수준을 뛰어넘는 포트폴리오 완성.",
+        "titleSize": "26px",
+        "titleFont": "Pretendard Variable",
+        "buttons": [
+          "Award 밤에도 자유롭게, 야간 라",
+          "Award 브랜드 세계관과 복싱 문화",
+          "Award 함께 할 일과 나만 할 일",
+          "포트폴리오 더보기"
+        ],
+        "images": 6,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 7,
+        "top": 6410,
+        "height": 725,
+        "bg": "#141413",
+        "title": "2012",
+        "titleSize": "30px",
+        "titleFont": "Pretendard Variable",
+        "buttons": [
+          "합격 명단 더보기"
+        ],
+        "images": 4,
+        "cards": 4,
+        "inputs": 0
+      },
+      {
+        "order": 8,
+        "top": 7255,
+        "height": 343,
+        "bg": "#141413",
+        "title": "진정성 있는 교육으로 수 많은 후기 인증. 진정성 있는 교육으로 수 많은 후기 인증.",
+        "titleSize": "26px",
+        "titleFont": "Pretendard Variable",
+        "buttons": [
+          "더 보기"
+        ],
+        "images": 37,
+        "cards": 37,
+        "inputs": 0
+      },
+      {
+        "order": 9,
+        "top": 7718,
+        "height": 276,
+        "bg": "#141413",
+        "title": "리메인커리어 플레이스. 리메인커리어 플레이스.",
+        "titleSize": "26px",
+        "titleFont": "Pretendard Variable",
+        "buttons": [],
+        "images": 12,
+        "cards": 6,
+        "inputs": 0
+      },
+      {
+        "order": 10,
+        "top": 8114,
+        "height": 479,
+        "bg": "#141413",
+        "title": "리메인레이어 대표와 1:1 상담으로 현재 상태 진단과 맞춤형 컨설팅 제공. 리메인레이어 대",
+        "titleSize": "24px",
+        "titleFont": "Pretendard Variable",
+        "buttons": [
+          "네이버 상담 예약"
+        ],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      }
+    ],
+    "footer": {
+      "height": 266,
+      "bg": "#141413",
+      "has": {
+        "사업자등록번호": false,
+        "대표자": false,
+        "주소": false,
+        "전화": false,
+        "개인정보처리방침": true,
+        "이용약관": true,
+        "통신판매업": false,
+        "원격평생교육원": false
+      },
+      "links": [
+        "Youtube",
+        "Instargram",
+        "Threads",
+        "환불정책",
+        "자주 묻는 질문",
+        "이용약관",
+        "개인정보처리방침"
+      ]
+    },
+    "colors": {
+      "text": [
+        "#e8e6dc ×308",
+        "#b0aea5 ×82",
+        "#5e5d59 ×8",
+        "#73726c ×7",
+        "#9c9a92 ×6",
+        "#87867f ×6",
+        "#4d4c48 ×3",
+        "#d1fe17 ×1"
+      ],
+      "bg": [
+        "#262624 ×41",
+        "#1f1e1d ×17",
+        "#5e5d59 ×16",
+        "#30302e ×8",
+        "#3d3d3a ×5",
+        "#141413 ×4",
+        "#b0aea5 ×1",
+        "#c2c0b6 ×1"
+      ],
+      "button": [
+        "#262624 ×40",
+        "#1f1e1d ×9",
+        "#30302e ×4",
+        "#c2c0b6 ×1"
+      ]
+    },
+    "fonts": {
+      "all": [
+        "Pretendard Variable ×420",
+        "Material Symbols Rounded ×2"
+      ],
+      "heading": "Pretendard Variable",
+      "bodySize": [
+        "26px ×153",
+        "14px ×93",
+        "16px ×86",
+        "12px ×37"
+      ]
+    }
+  },
+  "1440": {
+    "title": "리메인커리어 | 프로덕트(UX/UI) · BX 디자인 취업 학원",
+    "pageHeight": 10524,
+    "header": {
+      "height": 130,
+      "position": "sticky",
+      "buttons": [
+        {
+          "text": "상담예약",
+          "bg": "#191d16"
+        }
+      ],
+      "visibleLinks": [
+        "Youtube",
+        "Instargram",
+        "로그인",
+        "프로덕트 디자인(UX/UI) 과정",
+        "BX 디자인 과정",
+        "AI 아카이브",
+        "수강생 포트폴리오",
+        "합격 명단",
+        "오시는길",
+        "상담예약"
+      ]
+    },
+    "menu": [],
+    "sections": [
+      {
+        "order": 1,
+        "top": 130,
+        "height": 973,
+        "bg": "#141413",
+        "title": "에이전시가 운영하는 아카데미, 리메인커리어. 에이전시가 운영하는 아카데미, 리메인커리어.",
+        "titleSize": "40px",
+        "titleFont": "Pretendard Variable",
+        "buttons": [],
+        "images": 6,
+        "cards": 6,
+        "inputs": 0
+      },
+      {
+        "order": 2,
+        "top": 1253,
+        "height": 431,
+        "bg": "#141413",
+        "title": "3가지 도메인 교육을 전문적으로. 3가지 도메인 교육을 전문적으로.",
+        "titleSize": "40px",
+        "titleFont": "Pretendard Variable",
+        "buttons": [
+          "과정보기",
+          "과정 준비중"
+        ],
+        "images": 0,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 3,
+        "top": 1884,
+        "height": 620,
+        "bg": "#141413",
+        "title": "외부 강사 없이, 직접 수행한 프로젝트로 강의. 외부 강사 없이, 직접 수행한 프로젝트로 ",
+        "titleSize": "40px",
+        "titleFont": "Pretendard Variable",
+        "buttons": [
+          "담당 강의 프로덕트 디자인",
+          "담당 강의 프로덕트, BX 디자인",
+          "담당 강의 BX 디자인"
+        ],
+        "images": 6,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 4,
+        "top": 2704,
+        "height": 664,
+        "bg": "#141413",
+        "title": "리메인레이어와 태도 에이전시 포트폴리오 리메인레이어 태도 에이전시 포트폴리오",
+        "titleSize": "40px",
+        "titleFont": "Pretendard Variable",
+        "buttons": [
+          "이스타항공 사용성에 집중한 앱 · 웹",
+          "롯데 이노베이트, 이브이시스 전기차 ",
+          "파라타항공 비전과 정체성을 담은 브랜",
+          "현대자동차 EV 자동차 아이오닉 글로"
+        ],
+        "images": 12,
+        "cards": 4,
+        "inputs": 0
+      },
+      {
+        "order": 5,
+        "top": 3768,
+        "height": 1045,
+        "bg": "#141413",
+        "title": "실무 수준의 결과물을 만들고 취업까지. 실무 수준의 결과물을 만들고 취업까지.",
+        "titleSize": "40px",
+        "titleFont": "Pretendard Variable",
+        "buttons": [
+          "과정 보기",
+          "강의 준비중"
+        ],
+        "images": 0,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 6,
+        "top": 5013,
+        "height": 602,
+        "bg": "#141413",
+        "title": "과정 수료 후 인턴 채용으로 실무 경력까지 지원. 과정 수료 후 인턴 채용으로 실무 경력까",
+        "titleSize": "40px",
+        "titleFont": "Pretendard Variable",
+        "buttons": [],
+        "images": 2,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 7,
+        "top": 5815,
+        "height": 886,
+        "bg": "#141413",
+        "title": "신입 수준을 뛰어넘는 포트폴리오 완성. 신입 수준을 뛰어넘는 포트폴리오 완성.",
+        "titleSize": "40px",
+        "titleFont": "Pretendard Variable",
+        "buttons": [
+          "Award 밤에도 자유롭게, 야간 라",
+          "Award 브랜드 세계관과 복싱 문화",
+          "Award 함께 할 일과 나만 할 일",
+          "Award 카카오맵 사용자 맥락 기반"
+        ],
+        "images": 8,
+        "cards": 4,
+        "inputs": 0
+      },
+      {
+        "order": 8,
+        "top": 6901,
+        "height": 866,
+        "bg": "#141413",
+        "title": "실무 스타일의 포트폴리오 합격 성과로 증명. 실무 스타일의 포트폴리오 합격 성과로 증명.",
+        "titleSize": "40px",
+        "titleFont": "Pretendard Variable",
+        "buttons": [
+          "합격 명단 더보기"
+        ],
+        "images": 12,
+        "cards": 12,
+        "inputs": 0
+      },
+      {
+        "order": 9,
+        "top": 7967,
+        "height": 677,
+        "bg": "#141413",
+        "title": "진정성 있는 교육으로 수 많은 후기 인증. 진정성 있는 교육으로 수 많은 후기 인증.",
+        "titleSize": "40px",
+        "titleFont": "Pretendard Variable",
+        "buttons": [
+          "더 보기"
+        ],
+        "images": 39,
+        "cards": 8,
+        "inputs": 0
+      },
+      {
+        "order": 10,
+        "top": 8844,
+        "height": 509,
+        "bg": "#141413",
+        "title": "리메인커리어 플레이스. 리메인커리어 플레이스.",
+        "titleSize": "40px",
+        "titleFont": "Pretendard Variable",
+        "buttons": [],
+        "images": 12,
+        "cards": 6,
+        "inputs": 0
+      },
+      {
+        "order": 11,
+        "top": 9553,
+        "height": 546,
+        "bg": "#141413",
+        "title": "리메인레이어 대표와 1:1 상담으로 현재 상태 진단과 맞춤형 컨설팅 제공. 리메인레이어 대",
+        "titleSize": "40px",
+        "titleFont": "Pretendard Variable",
+        "buttons": [
+          "네이버 상담 예약"
+        ],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      }
+    ],
+    "footer": {
+      "height": 426,
+      "bg": "#141413",
+      "has": {
+        "사업자등록번호": true,
+        "대표자": true,
+        "주소": true,
+        "전화": false,
+        "개인정보처리방침": true,
+        "이용약관": true,
+        "통신판매업": true,
+        "원격평생교육원": false
+      },
+      "links": [
+        "Youtube",
+        "Instargram",
+        "Threads",
+        "환불정책",
+        "자주 묻는 질문",
+        "오시는길",
+        "이용약관",
+        "개인정보처리방침",
+        "환불정책"
+      ]
+    },
+    "colors": {
+      "text": [
+        "#e8e6dc ×350",
+        "#b0aea5 ×110",
+        "#87867f ×27",
+        "#73726c ×7",
+        "#d1fe17 ×1",
+        "#5e5d59 ×1",
+        "#262624 ×1"
+      ],
+      "bg": [
+        "#262624 ×42",
+        "#1f1e1d ×31",
+        "#5e5d59 ×25",
+        "#3d3d3a ×9",
+        "#30302e ×7",
+        "#141413 ×4",
+        "#b0aea5 ×2",
+        "#191d16 ×1"
+      ],
+      "button": [
+        "#262624 ×41",
+        "#1f1e1d ×12",
+        "#30302e ×4",
+        "#3d3d3a ×4",
+        "#191d16 ×1",
+        "#b0aea5 ×1",
+        "#e8e6dc ×1"
+      ]
+    },
+    "fonts": {
+      "all": [
+        "Pretendard Variable ×497"
+      ],
+      "heading": "Pretendard Variable",
+      "bodySize": [
+        "40px ×209",
+        "16px ×125",
+        "14px ×81",
+        "12px ×41"
+      ]
+    }
+  },
+  "name": "10_remaincareer",
+  "url": "https://remaincareer.com/",
+  "scannedAt": "2026-12-24T10:09:42.643Z"
+}

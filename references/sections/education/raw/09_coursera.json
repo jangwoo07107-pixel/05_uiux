@@ -1,0 +1,545 @@
+{
+  "390": {
+    "title": "구글 데이터 애널리틱스 - 전문 인증서 | Coursera",
+    "pageHeight": 12174,
+    "header": {
+      "height": 65,
+      "position": "sticky",
+      "buttons": [],
+      "visibleLinks": []
+    },
+    "menu": [
+      {
+        "label": "개인용 기간",
+        "sub": [
+          "개인용 기간"
+        ]
+      },
+      {
+        "label": "비즈니스용 기간",
+        "sub": [
+          "비즈니스용 기간"
+        ]
+      },
+      {
+        "label": "대학용 기간",
+        "sub": [
+          "대학용 기간"
+        ]
+      },
+      {
+        "label": "정부용 기간",
+        "sub": [
+          "정부용 기간"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "order": 1,
+        "top": 245,
+        "height": 2017,
+        "bg": "#ffffff",
+        "title": "구글 데이터 애널리틱스 - 전문 인증서",
+        "titleSize": "32px",
+        "titleFont": "Source Sans Pro",
+        "buttons": [
+          "무료로 등록하십시오 년 12월 24일",
+          "샘플링(통계)",
+          "데이터 분석",
+          "데이터 유효성 검사"
+        ],
+        "images": 13,
+        "cards": 4,
+        "inputs": 0
+      },
+      {
+        "order": 2,
+        "top": 2306,
+        "height": 294,
+        "bg": "#ffffff",
+        "title": "상위 회사의 직원들이 수요가 높은 기술을 어떻게 마스터하고 있는지 확인하세요.",
+        "titleSize": "24px",
+        "titleFont": "Source Sans Pro",
+        "buttons": [],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 3,
+        "top": 2644,
+        "height": 527,
+        "bg": "#ffffff",
+        "title": "₩33,585,960",
+        "titleSize": "28px",
+        "titleFont": "Source Sans Pro",
+        "buttons": [],
+        "images": 2,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 4,
+        "top": 3215,
+        "height": 1975,
+        "bg": "#ffffff",
+        "title": "전문 수료증 - 9개 강의 시리즈 새 AI 기술",
+        "titleSize": "20px",
+        "titleFont": "Source Sans Pro",
+        "buttons": [],
+        "images": 24,
+        "cards": 12,
+        "inputs": 0
+      },
+      {
+        "order": 5,
+        "top": 5234,
+        "height": 1080,
+        "bg": "#ffffff",
+        "title": "사람들이 커리어를 위해 Coursera를 선택하는 이유",
+        "titleSize": "24px",
+        "titleFont": "Source Sans Pro",
+        "buttons": [],
+        "images": 9,
+        "cards": 7,
+        "inputs": 0
+      },
+      {
+        "order": 6,
+        "top": 6358,
+        "height": 1166,
+        "bg": "#ffffff",
+        "title": "구글 데이터 애널리틱스에 대한 전반적인 학습자 후기",
+        "titleSize": "20px",
+        "titleFont": "Source Sans Pro",
+        "buttons": [],
+        "images": 17,
+        "cards": 4,
+        "inputs": 1
+      },
+      {
+        "order": 7,
+        "top": 7568,
+        "height": 368,
+        "bg": "#ffffff",
+        "title": "오늘 Coursera를 방문하게 된 계기는 무엇인가요? 내 경력 시작 나의 경력 바꾸기 현",
+        "titleSize": "16px",
+        "titleFont": "Source Sans Pro",
+        "buttons": [],
+        "images": 4,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 8,
+        "top": 7980,
+        "height": 534,
+        "bg": "#ffffff",
+        "title": "앞으로의 진로 목표를 위한 학습 비용을 절약하세요",
+        "titleSize": "20px",
+        "titleFont": "Source Sans Pro",
+        "buttons": [
+          "Coursera Plus 이용하기",
+          "1개 더 보기"
+        ],
+        "images": 3,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 9,
+        "top": 8561,
+        "height": 682,
+        "bg": "#ffffff",
+        "title": "자주 묻는 질문",
+        "titleSize": "24px",
+        "titleFont": "Source Sans Pro",
+        "buttons": [],
+        "images": 5,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 10,
+        "top": 9287,
+        "height": 204,
+        "bg": "#ffffff",
+        "title": "¹ Median salary and job opening data are sourced f",
+        "titleSize": "16px",
+        "titleFont": "Source Sans Pro",
+        "buttons": [],
+        "images": 0,
+        "cards": 0,
+        "inputs": 0
+      }
+    ],
+    "footer": {
+      "height": 2687,
+      "bg": "#f2f5fa",
+      "has": {
+        "사업자등록번호": false,
+        "대표자": false,
+        "주소": false,
+        "전화": false,
+        "개인정보처리방침": false,
+        "이용약관": false,
+        "통신판매업": false,
+        "원격평생교육원": false
+      },
+      "links": [
+        "회계학",
+        "인공 지능(AI)",
+        "사이버 보안",
+        "데이터 분석",
+        "디지털 마케팅",
+        "인적 자원(HR)",
+        "Microsoft Excel",
+        "프로젝트 관리",
+        "Python",
+        "SQL",
+        "Google AI 인증서",
+        "Google 사이버 보안 인증서",
+        "Google 데이터 분석 인증서",
+        "Google IT 지원 인증서",
+        "Google 프로젝트 관리 인증서",
+        "Google UX 디자인 인증서",
+        "IBM AI 엔지니어링 자격증",
+        "IBM AI 제품 관리자 자격증",
+        "IBM 데이터 사이언스 자격증",
+        "Intuit 아카데미 부기 자격증",
+        "AI 에센셜 전문 과정",
+        "비즈니스를 위한 AI 특화 과정",
+        "모두를 위한 AI 강좌",
+        "의료 전문 분야의 AI",
+        "딥 러닝 특화 과정",
+        "비즈니스를 위한 Excel 기술 특화",
+        "금융 시장 과정",
+        "머신러닝 특화 과정",
+        "채팅을 위한 프롬프트 엔지니어링GPT",
+        "모두를 위한 Python 특화 과정"
+      ]
+    },
+    "colors": {
+      "text": [
+        "#0d0f12 ×244",
+        "#48546e ×63",
+        "#0056d2 ×13",
+        "#ffffff ×5",
+        "#53617e ×3",
+        "#0d2f60 ×2",
+        "#1e6a16 ×1",
+        "#136ef0 ×1"
+      ],
+      "bg": [
+        "#dae1ed ×20",
+        "#ffffff ×19",
+        "#0056d2 ×6",
+        "#e9eef7 ×5",
+        "#0060eb ×5",
+        "#f2f5fa ×3",
+        "#cfe2ff ×2",
+        "#8495b0 ×2"
+      ],
+      "button": [
+        "#dae1ed ×20",
+        "#0056d2 ×3",
+        "#ffffff ×3",
+        "#8495b0 ×2",
+        "#48546e ×1"
+      ]
+    },
+    "fonts": {
+      "all": [
+        "Source Sans Pro ×332"
+      ],
+      "heading": "Source Sans Pro",
+      "bodySize": [
+        "14px ×191",
+        "16px ×84",
+        "20px ×39",
+        "48px ×7"
+      ]
+    }
+  },
+  "1440": {
+    "title": "구글 데이터 애널리틱스 - 전문 인증서 | Coursera",
+    "pageHeight": 8956,
+    "header": {
+      "height": 105,
+      "position": "sticky",
+      "buttons": [
+        {
+          "text": "무료 회원 가입",
+          "bg": "#ffffff"
+        }
+      ],
+      "visibleLinks": [
+        "개인용 기간",
+        "비즈니스용 기간",
+        "대학용 기간",
+        "정부용 기간",
+        "탐색",
+        "학위",
+        "로그인",
+        "무료 회원 가입"
+      ]
+    },
+    "menu": [
+      {
+        "label": "개인용 기간",
+        "sub": [
+          "개인용 기간"
+        ]
+      },
+      {
+        "label": "비즈니스용 기간",
+        "sub": [
+          "비즈니스용 기간"
+        ]
+      },
+      {
+        "label": "대학용 기간",
+        "sub": [
+          "대학용 기간"
+        ]
+      },
+      {
+        "label": "정부용 기간",
+        "sub": [
+          "정부용 기간"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "order": 1,
+        "top": 205,
+        "height": 1486,
+        "bg": "#ffffff",
+        "title": "구글 데이터 애널리틱스 - 전문 인증서",
+        "titleSize": "44px",
+        "titleFont": "Source Sans Pro",
+        "buttons": [
+          "무료로 등록하십시오 년 12월 24일",
+          "샘플링(통계)",
+          "데이터 분석",
+          "데이터 유효성 검사"
+        ],
+        "images": 12,
+        "cards": 4,
+        "inputs": 0
+      },
+      {
+        "order": 2,
+        "top": 1723,
+        "height": 326,
+        "bg": "#ffffff",
+        "title": "상위 회사의 직원들이 수요가 높은 기술을 어떻게 마스터하고 있는지 확인하세요.",
+        "titleSize": "28px",
+        "titleFont": "Source Sans Pro",
+        "buttons": [],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 3,
+        "top": 2080,
+        "height": 666,
+        "bg": "#ffffff",
+        "title": "데이터 분석가(으)로 경력을 준비하세요.",
+        "titleSize": "30px",
+        "titleFont": "Source Sans Pro",
+        "buttons": [],
+        "images": 2,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 4,
+        "top": 2778,
+        "height": 1823,
+        "bg": "#ffffff",
+        "title": "전문 수료증 - 9개 강의 시리즈 새 AI 기술",
+        "titleSize": "20px",
+        "titleFont": "Source Sans Pro",
+        "buttons": [],
+        "images": 24,
+        "cards": 9,
+        "inputs": 0
+      },
+      {
+        "order": 5,
+        "top": 4633,
+        "height": 653,
+        "bg": "#ffffff",
+        "title": "사람들이 커리어를 위해 Coursera를 선택하는 이유",
+        "titleSize": "30px",
+        "titleFont": "Source Sans Pro",
+        "buttons": [],
+        "images": 9,
+        "cards": 7,
+        "inputs": 0
+      },
+      {
+        "order": 6,
+        "top": 5318,
+        "height": 1021,
+        "bg": "#ffffff",
+        "title": "구글 데이터 애널리틱스에 대한 전반적인 학습자 후기",
+        "titleSize": "24px",
+        "titleFont": "Source Sans Pro",
+        "buttons": [],
+        "images": 17,
+        "cards": 4,
+        "inputs": 1
+      },
+      {
+        "order": 7,
+        "top": 6371,
+        "height": 176,
+        "bg": "#ffffff",
+        "title": "오늘 Coursera를 방문하게 된 계기는 무엇인가요?",
+        "titleSize": "20px",
+        "titleFont": "Source Sans Pro",
+        "buttons": [],
+        "images": 4,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 8,
+        "top": 6579,
+        "height": 325,
+        "bg": "#ffffff",
+        "title": "앞으로의 진로 목표를 위한 학습 비용을 절약하세요",
+        "titleSize": "20px",
+        "titleFont": "Source Sans Pro",
+        "buttons": [
+          "Coursera Plus 이용하기",
+          "나에게 딱 맞는 AI 시리즈를 찾아보"
+        ],
+        "images": 5,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 9,
+        "top": 6951,
+        "height": 720,
+        "bg": "#ffffff",
+        "title": "자주 묻는 질문",
+        "titleSize": "30px",
+        "titleFont": "Source Sans Pro",
+        "buttons": [],
+        "images": 5,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 10,
+        "top": 7703,
+        "height": 144,
+        "bg": "#ffffff",
+        "title": "¹ Median salary and job opening data are sourced f",
+        "titleSize": "16px",
+        "titleFont": "Source Sans Pro",
+        "buttons": [],
+        "images": 0,
+        "cards": 0,
+        "inputs": 0
+      }
+    ],
+    "footer": {
+      "height": 1125,
+      "bg": "#f2f5fa",
+      "has": {
+        "사업자등록번호": false,
+        "대표자": false,
+        "주소": false,
+        "전화": false,
+        "개인정보처리방침": false,
+        "이용약관": false,
+        "통신판매업": false,
+        "원격평생교육원": false
+      },
+      "links": [
+        "회계학",
+        "인공 지능(AI)",
+        "사이버 보안",
+        "데이터 분석",
+        "디지털 마케팅",
+        "인적 자원(HR)",
+        "Microsoft Excel",
+        "프로젝트 관리",
+        "Python",
+        "SQL",
+        "Google AI 인증서",
+        "Google 사이버 보안 인증서",
+        "Google 데이터 분석 인증서",
+        "Google IT 지원 인증서",
+        "Google 프로젝트 관리 인증서",
+        "Google UX 디자인 인증서",
+        "IBM AI 엔지니어링 자격증",
+        "IBM AI 제품 관리자 자격증",
+        "IBM 데이터 사이언스 자격증",
+        "Intuit 아카데미 부기 자격증",
+        "AI 에센셜 전문 과정",
+        "비즈니스를 위한 AI 특화 과정",
+        "모두를 위한 AI 강좌",
+        "의료 전문 분야의 AI",
+        "딥 러닝 특화 과정",
+        "비즈니스를 위한 Excel 기술 특화",
+        "금융 시장 과정",
+        "머신러닝 특화 과정",
+        "채팅을 위한 프롬프트 엔지니어링GPT",
+        "모두를 위한 Python 특화 과정"
+      ]
+    },
+    "colors": {
+      "text": [
+        "#0d0f12 ×248",
+        "#48546e ×67",
+        "#ffffff ×12",
+        "#0056d2 ×12",
+        "#e9eef7 ×4",
+        "#53617e ×3",
+        "#0d2f60 ×2",
+        "#404b5e ×2"
+      ],
+      "bg": [
+        "#ffffff ×35",
+        "#dae1ed ×20",
+        "#0056d2 ×9",
+        "#f2f5fa ×5",
+        "#e9eef7 ×5",
+        "#0060eb ×5",
+        "#0b408b ×3",
+        "#cfe2ff ×2"
+      ],
+      "button": [
+        "#dae1ed ×20",
+        "#ffffff ×7",
+        "#0056d2 ×4",
+        "#8495b0 ×2",
+        "#48546e ×1"
+      ]
+    },
+    "fonts": {
+      "all": [
+        "Source Sans Pro ×354"
+      ],
+      "heading": "Source Sans Pro",
+      "bodySize": [
+        "14px ×200",
+        "16px ×91",
+        "20px ×40",
+        "30px ×8"
+      ]
+    }
+  },
+  "name": "09_coursera",
+  "url": "https://www.coursera.org/professional-certificates/google-data-analytics",
+  "scannedAt": "2026-12-24T10:09:17.630Z"
+}

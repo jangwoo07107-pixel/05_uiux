@@ -1,0 +1,491 @@
+{
+  "390": {
+    "title": "수학문제은행 1위 | 매쓰플랫",
+    "pageHeight": 6804,
+    "header": {
+      "height": 72,
+      "position": "fixed",
+      "buttons": [],
+      "visibleLinks": []
+    },
+    "menu": [
+      {
+        "label": "서비스 소개",
+        "sub": [
+          "서비스 소개",
+          "문제은행업계 최다 수학 콘텐츠 제공",
+          "오답관리학생별 취약유형 완벽 관리",
+          "내신·기출교과서·교재·기출 전체 지원",
+          "자체 교재학생별 맞춤 교재 제작",
+          "상담·홍보데이터 기반 명확한 진단 및 상담",
+          "프리미엄최고를 위한 프리미엄 서비스"
+        ]
+      },
+      {
+        "label": "설명회",
+        "sub": [
+          "설명회",
+          "온라인 설명회"
+        ]
+      },
+      {
+        "label": "요금 안내",
+        "sub": [
+          "요금 안내"
+        ]
+      },
+      {
+        "label": "사용 후기",
+        "sub": [
+          "사용 후기"
+        ]
+      },
+      {
+        "label": "매쓰플랫 소식",
+        "sub": [
+          "매쓰플랫 소식",
+          "업데이트 소식",
+          "뉴스룸",
+          "매쓰플랫 Blog",
+          "자주 묻는 질문"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "order": 1,
+        "top": 132,
+        "height": 990,
+        "bg": "#ffffff",
+        "title": "가장 완벽한 문제은행이 주는 수업 자신감",
+        "titleSize": "32px",
+        "titleFont": "Pretendard",
+        "buttons": [
+          "설명회 신청하기"
+        ],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 2,
+        "top": 1122,
+        "height": 880,
+        "bg": "#ffffff",
+        "title": "매쓰플랫은 대한민국 1등 수학문제은행",
+        "titleSize": "40px",
+        "titleFont": "Pretendard",
+        "buttons": [
+          "이전",
+          "다음"
+        ],
+        "images": 10,
+        "cards": 8,
+        "inputs": 0
+      },
+      {
+        "order": 3,
+        "top": 2002,
+        "height": 1130,
+        "bg": "#ffffff",
+        "title": "매쓰플랫 하나로, 가장 많은 수학 콘텐츠를 누리세요!",
+        "titleSize": "22px",
+        "titleFont": "Pretendard",
+        "buttons": [],
+        "images": 7,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 4,
+        "top": 3132,
+        "height": 723,
+        "bg": "#000000",
+        "title": "3,523,",
+        "titleSize": "42px",
+        "titleFont": "ITC",
+        "buttons": [],
+        "images": 3,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 5,
+        "top": 3855,
+        "height": 691,
+        "bg": "#ffffff",
+        "title": "왜, 모두 매쓰플랫을 선택할까요?",
+        "titleSize": "40px",
+        "titleFont": "Pretendard",
+        "buttons": [
+          "이전",
+          "다음"
+        ],
+        "images": 2,
+        "cards": 10,
+        "inputs": 0
+      },
+      {
+        "order": 6,
+        "top": 4546,
+        "height": 863,
+        "bg": "#ffffff",
+        "title": "<img src=\"https://www.mathflat.com/wp-content/them",
+        "titleSize": "16px",
+        "titleFont": "Pretendard",
+        "buttons": [
+          "설명회 신청하기"
+        ],
+        "images": 7,
+        "cards": 5,
+        "inputs": 0
+      },
+      {
+        "order": 7,
+        "top": 5409,
+        "height": 680,
+        "bg": "#ffffff",
+        "title": "",
+        "titleSize": "",
+        "titleFont": "",
+        "buttons": [],
+        "images": 0,
+        "cards": 0,
+        "inputs": 0
+      }
+    ],
+    "footer": {
+      "height": 715,
+      "bg": "#ffffff",
+      "has": {
+        "사업자등록번호": false,
+        "대표자": false,
+        "주소": false,
+        "전화": true,
+        "개인정보처리방침": true,
+        "이용약관": true,
+        "통신판매업": false,
+        "원격평생교육원": false
+      },
+      "links": [
+        "서비스 소개",
+        "문제은행",
+        "오답관리",
+        "내신·기출",
+        "자체 교재",
+        "상담·홍보",
+        "프리미엄",
+        "설명회",
+        "온라인 설명회",
+        "요금 안내",
+        "요금 안내",
+        "사용 후기",
+        "사용 후기",
+        "매쓰플랫 소식",
+        "업데이트 소식",
+        "뉴스룸",
+        "매쓰플랫 Blog",
+        "자주 묻는 질문",
+        "사용가이드",
+        "사용가이드",
+        "고객센터 1670-1930",
+        "이메일 contact@mathflat",
+        "마케팅 제휴 mkt@mathflat.",
+        "비즈니스 제휴 mathflat_sal",
+        "인스타그램",
+        "노션",
+        "네이버 블로그",
+        "유튜브",
+        "원격지원",
+        "서비스 이용약관"
+      ]
+    },
+    "colors": {
+      "text": [
+        "#ffffff ×211",
+        "#111111 ×26",
+        "#666666 ×15",
+        "#004fff ×4",
+        "#333333 ×2"
+      ],
+      "bg": [
+        "#eeeeee ×12",
+        "#f4f4f4 ×10",
+        "#0080ff ×6",
+        "#ffffff ×3",
+        "#000000 ×1"
+      ],
+      "button": [
+        "#eeeeee ×4",
+        "#ffffff ×2"
+      ]
+    },
+    "fonts": {
+      "all": [
+        "ITC ×183",
+        "Pretendard ×75"
+      ],
+      "heading": "Pretendard",
+      "bodySize": [
+        "42px ×183",
+        "15px ×17",
+        "14px ×15",
+        "12px ×10"
+      ]
+    }
+  },
+  "1440": {
+    "title": "수학문제은행 1위 | 매쓰플랫",
+    "pageHeight": 7820,
+    "header": {
+      "height": 72,
+      "position": "fixed",
+      "buttons": [
+        {
+          "text": "무료로 시작하기",
+          "bg": "#333333"
+        }
+      ],
+      "visibleLinks": [
+        "서비스 소개",
+        "설명회",
+        "요금 안내",
+        "사용 후기",
+        "매쓰플랫 소식",
+        "로그인",
+        "무료로 시작하기"
+      ]
+    },
+    "menu": [
+      {
+        "label": "서비스 소개",
+        "sub": [
+          "서비스 소개",
+          "문제은행업계 최다 수학 콘텐츠 제공",
+          "오답관리학생별 취약유형 완벽 관리",
+          "내신·기출교과서·교재·기출 전체 지원",
+          "자체 교재학생별 맞춤 교재 제작",
+          "상담·홍보데이터 기반 명확한 진단 및 상담",
+          "프리미엄최고를 위한 프리미엄 서비스"
+        ]
+      },
+      {
+        "label": "설명회",
+        "sub": [
+          "설명회",
+          "온라인 설명회"
+        ]
+      },
+      {
+        "label": "요금 안내",
+        "sub": [
+          "요금 안내"
+        ]
+      },
+      {
+        "label": "사용 후기",
+        "sub": [
+          "사용 후기"
+        ]
+      },
+      {
+        "label": "매쓰플랫 소식",
+        "sub": [
+          "매쓰플랫 소식",
+          "업데이트 소식",
+          "뉴스룸",
+          "매쓰플랫 Blog",
+          "자주 묻는 질문"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "order": 1,
+        "top": 151,
+        "height": 639,
+        "bg": "#ffffff",
+        "title": "가장 완벽한 문제은행이 주는 수업 자신감",
+        "titleSize": "31px",
+        "titleFont": "Pretendard",
+        "buttons": [
+          "설명회 신청하기"
+        ],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 2,
+        "top": 790,
+        "height": 1046,
+        "bg": "#ffffff",
+        "title": "매쓰플랫은 대한민국 1등 수학문제은행",
+        "titleSize": "53px",
+        "titleFont": "Pretendard",
+        "buttons": [
+          "이전",
+          "다음"
+        ],
+        "images": 10,
+        "cards": 8,
+        "inputs": 0
+      },
+      {
+        "order": 3,
+        "top": 1835,
+        "height": 1731,
+        "bg": "#ffffff",
+        "title": "매쓰플랫 하나로, 가장 많은 수학 콘텐츠를 누리세요!",
+        "titleSize": "29px",
+        "titleFont": "Pretendard",
+        "buttons": [],
+        "images": 7,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 4,
+        "top": 3566,
+        "height": 584,
+        "bg": "#000000",
+        "title": "3,523,",
+        "titleSize": "58px",
+        "titleFont": "ITC",
+        "buttons": [],
+        "images": 3,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 5,
+        "top": 4150,
+        "height": 1110,
+        "bg": "#ffffff",
+        "title": "왜, 모두 매쓰플랫을 선택할까요?",
+        "titleSize": "53px",
+        "titleFont": "Pretendard",
+        "buttons": [
+          "이전",
+          "다음"
+        ],
+        "images": 2,
+        "cards": 10,
+        "inputs": 0
+      },
+      {
+        "order": 6,
+        "top": 5259,
+        "height": 1158,
+        "bg": "#ffffff",
+        "title": "10일 무료로 시작하기",
+        "titleSize": "19px",
+        "titleFont": "Pretendard",
+        "buttons": [
+          "설명회 신청하기"
+        ],
+        "images": 7,
+        "cards": 5,
+        "inputs": 0
+      },
+      {
+        "order": 7,
+        "top": 6417,
+        "height": 739,
+        "bg": "#ffffff",
+        "title": "",
+        "titleSize": "",
+        "titleFont": "",
+        "buttons": [],
+        "images": 0,
+        "cards": 0,
+        "inputs": 0
+      }
+    ],
+    "footer": {
+      "height": 664,
+      "bg": "#ffffff",
+      "has": {
+        "사업자등록번호": false,
+        "대표자": false,
+        "주소": false,
+        "전화": true,
+        "개인정보처리방침": true,
+        "이용약관": true,
+        "통신판매업": false,
+        "원격평생교육원": false
+      },
+      "links": [
+        "서비스 소개",
+        "문제은행",
+        "오답관리",
+        "내신·기출",
+        "자체 교재",
+        "상담·홍보",
+        "프리미엄",
+        "설명회",
+        "온라인 설명회",
+        "요금 안내",
+        "요금 안내",
+        "사용 후기",
+        "사용 후기",
+        "매쓰플랫 소식",
+        "업데이트 소식",
+        "뉴스룸",
+        "매쓰플랫 Blog",
+        "자주 묻는 질문",
+        "사용가이드",
+        "사용가이드",
+        "고객센터 1670-1930",
+        "이메일 contact@mathflat",
+        "마케팅 제휴 mkt@mathflat.",
+        "비즈니스 제휴 mathflat_sal",
+        "인스타그램",
+        "노션",
+        "네이버 블로그",
+        "유튜브",
+        "원격지원",
+        "서비스 이용약관"
+      ]
+    },
+    "colors": {
+      "text": [
+        "#ffffff ×212",
+        "#111111 ×31",
+        "#666666 ×29",
+        "#004fff ×4",
+        "#333333 ×3"
+      ],
+      "bg": [
+        "#eeeeee ×12",
+        "#f4f4f4 ×10",
+        "#f8f8f8 ×7",
+        "#0080ff ×6",
+        "#ffffff ×3",
+        "#333333 ×1",
+        "#000000 ×1"
+      ],
+      "button": [
+        "#eeeeee ×4",
+        "#ffffff ×2",
+        "#333333 ×1"
+      ]
+    },
+    "fonts": {
+      "all": [
+        "ITC ×183",
+        "Pretendard ×96"
+      ],
+      "heading": "Pretendard",
+      "bodySize": [
+        "58.3784px ×184",
+        "17.5135px ×31",
+        "15.5676px ×21",
+        "13.6216px ×11"
+      ]
+    }
+  },
+  "name": "11_mathflat",
+  "url": "https://www.mathflat.com/",
+  "scannedAt": "2026-12-24T10:11:23.548Z"
+}

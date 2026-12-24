@@ -1,0 +1,485 @@
+{
+  "390": {
+    "title": "홈 : 멋사 부트캠프",
+    "pageHeight": 8239,
+    "header": {
+      "height": 0,
+      "position": "static",
+      "buttons": [],
+      "visibleLinks": []
+    },
+    "menu": [
+      {
+        "label": "부트캠프",
+        "sub": [
+          "부트캠프"
+        ]
+      },
+      {
+        "label": "재직자 과정",
+        "sub": [
+          "재직자 과정"
+        ]
+      },
+      {
+        "label": "취업 지원",
+        "sub": [
+          "취업 지원"
+        ]
+      },
+      {
+        "label": "블로그",
+        "sub": [
+          "블로그"
+        ]
+      },
+      {
+        "label": "내일배움카드",
+        "sub": [
+          "내일배움카드"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "order": 1,
+        "top": 98,
+        "height": 360,
+        "bg": "#f5f5f5",
+        "title": "",
+        "titleSize": "",
+        "titleFont": "",
+        "buttons": [],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 2,
+        "top": 458,
+        "height": 634,
+        "bg": "#ffffff",
+        "title": "K-디지털 트레이닝 부트캠프",
+        "titleSize": "24px",
+        "titleFont": "__pretendard_64e6b3",
+        "buttons": [
+          "내가 만약 IT회사 직원이라면? 테스",
+          "부트캠프 사전알림 신청 지금 사전알림"
+        ],
+        "images": 6,
+        "cards": 5,
+        "inputs": 3
+      },
+      {
+        "order": 3,
+        "top": 1092,
+        "height": 1879,
+        "bg": "#f6f8f9",
+        "title": "왜 멋쟁이사자처럼을 선택해야 할까요?",
+        "titleSize": "28px",
+        "titleFont": "__pretendard_64e6b3",
+        "buttons": [],
+        "images": 33,
+        "cards": 5,
+        "inputs": 0
+      },
+      {
+        "order": 4,
+        "top": 2971,
+        "height": 1567,
+        "bg": "#ffffff",
+        "title": "취업지원 프로그램을 통해",
+        "titleSize": "28px",
+        "titleFont": "__pretendard_64e6b3",
+        "buttons": [
+          "취업지원 프로그램 확인하기"
+        ],
+        "images": 3,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 5,
+        "top": 4539,
+        "height": 264,
+        "bg": "#ffffff",
+        "title": "6개월 후, 내가 원하는 기업의 IT 인재로 거듭나세요.",
+        "titleSize": "24px",
+        "titleFont": "__pretendard_64e6b3",
+        "buttons": [],
+        "images": 45,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 6,
+        "top": 4802,
+        "height": 539,
+        "bg": "#ffffff",
+        "title": "현직자들도 관심가지는",
+        "titleSize": "28px",
+        "titleFont": "__pretendard_64e6b3",
+        "buttons": [
+          "우수 포트폴리오 보러 가기"
+        ],
+        "images": 3,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 7,
+        "top": 5341,
+        "height": 603,
+        "bg": "#ffffff",
+        "title": "꿈을 이룬 3,618 +명의",
+        "titleSize": "28px",
+        "titleFont": "__pretendard_64e6b3",
+        "buttons": [
+          "성공 후기 보러 가기"
+        ],
+        "images": 7,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 8,
+        "top": 5944,
+        "height": 640,
+        "bg": "#ffffff",
+        "title": "부트캠프 지원 절차",
+        "titleSize": "28px",
+        "titleFont": "__pretendard_64e6b3",
+        "buttons": [],
+        "images": 5,
+        "cards": 5,
+        "inputs": 0
+      },
+      {
+        "order": 9,
+        "top": 6584,
+        "height": 1156,
+        "bg": "#ffffff",
+        "title": "자주 묻는 질문",
+        "titleSize": "28px",
+        "titleFont": "__pretendard_64e6b3",
+        "buttons": [
+          "사전알림",
+          "1:1 채팅 문의하기"
+        ],
+        "images": 0,
+        "cards": 0,
+        "inputs": 0
+      }
+    ],
+    "footer": {
+      "height": 499,
+      "bg": "#000000",
+      "has": {
+        "사업자등록번호": false,
+        "대표자": true,
+        "주소": true,
+        "전화": true,
+        "개인정보처리방침": true,
+        "이용약관": true,
+        "통신판매업": true,
+        "원격평생교육원": false
+      },
+      "links": [
+        "이용약관 (새 창)",
+        "개인정보처리방침 (새 창)",
+        "환불규정 (새 창)",
+        "사업자정보 확인 (새 창)",
+        "멋쟁이사자처럼(새 창)",
+        "멋사 커리어(새 창)",
+        "멋쟁이사자처럼 대학(새 창)",
+        "애니멀리그(새 창)"
+      ]
+    },
+    "colors": {
+      "text": [
+        "#1e1e1e ×46",
+        "#737373 ×36",
+        "#ffffff ×19",
+        "#b1b8c0 ×13",
+        "#a3a3a3 ×7",
+        "#d4d4d4 ×7",
+        "#ff6000 ×7",
+        "#262626 ×6"
+      ],
+      "bg": [
+        "#ffffff ×16",
+        "#fafafa ×15",
+        "#000000(0.5) ×8",
+        "#ff6000 ×7",
+        "#f5f5f5 ×4",
+        "#ffffff(0.08) ×3",
+        "#2b2b2b ×1",
+        "#ef4444 ×1"
+      ],
+      "button": [
+        "#ff6000 ×3",
+        "#ffffff ×1",
+        "#191c1f ×1"
+      ]
+    },
+    "fonts": {
+      "all": [
+        "__pretendard_64e6b3 ×128",
+        "pretendard ×16"
+      ],
+      "heading": "__pretendard_64e6b3",
+      "bodySize": [
+        "14px ×50",
+        "12px ×22",
+        "16px ×22",
+        "18px ×13"
+      ]
+    }
+  },
+  "1440": {
+    "title": "홈 : 멋사 부트캠프",
+    "pageHeight": 8687,
+    "header": {
+      "height": 44,
+      "position": "static",
+      "buttons": [],
+      "visibleLinks": [
+        "부트캠프",
+        "재직자 과정",
+        "취업 지원",
+        "블로그",
+        "내일배움카드"
+      ]
+    },
+    "menu": [
+      {
+        "label": "부트캠프",
+        "sub": [
+          "부트캠프"
+        ]
+      },
+      {
+        "label": "재직자 과정",
+        "sub": [
+          "재직자 과정"
+        ]
+      },
+      {
+        "label": "취업 지원",
+        "sub": [
+          "취업 지원"
+        ]
+      },
+      {
+        "label": "블로그",
+        "sub": [
+          "블로그"
+        ]
+      },
+      {
+        "label": "내일배움카드",
+        "sub": [
+          "내일배움카드"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "order": 1,
+        "top": 108,
+        "height": 640,
+        "bg": "#f5f5f5",
+        "title": "",
+        "titleSize": "",
+        "titleFont": "",
+        "buttons": [],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 2,
+        "top": 748,
+        "height": 821,
+        "bg": "#ffffff",
+        "title": "K-디지털 트레이닝 부트캠프",
+        "titleSize": "36px",
+        "titleFont": "__pretendard_64e6b3",
+        "buttons": [
+          "내가 만약 IT회사 직원이라면? 테스",
+          "부트캠프 오픈 소식, 가장 먼저 받고"
+        ],
+        "images": 6,
+        "cards": 5,
+        "inputs": 3
+      },
+      {
+        "order": 3,
+        "top": 1569,
+        "height": 944,
+        "bg": "#f6f8f9",
+        "title": "15,000+",
+        "titleSize": "46px",
+        "titleFont": "__pretendard_64e6b3",
+        "buttons": [],
+        "images": 33,
+        "cards": 5,
+        "inputs": 0
+      },
+      {
+        "order": 4,
+        "top": 2513,
+        "height": 1400,
+        "bg": "#ffffff",
+        "title": "3단계 취업지원 프로그램을 통해",
+        "titleSize": "42px",
+        "titleFont": "__pretendard_64e6b3",
+        "buttons": [
+          "취업지원 프로그램 확인하기"
+        ],
+        "images": 3,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 5,
+        "top": 3913,
+        "height": 366,
+        "bg": "#ffffff",
+        "title": "6개월 후, 내가 원하는 기업의 IT 인재로 거듭나세요.",
+        "titleSize": "36px",
+        "titleFont": "__pretendard_64e6b3",
+        "buttons": [],
+        "images": 45,
+        "cards": 24,
+        "inputs": 0
+      },
+      {
+        "order": 6,
+        "top": 4279,
+        "height": 821,
+        "bg": "#ffffff",
+        "title": "현직자들도 관심가지는",
+        "titleSize": "42px",
+        "titleFont": "__pretendard_64e6b3",
+        "buttons": [
+          "우수 포트폴리오 보러 가기"
+        ],
+        "images": 3,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 7,
+        "top": 5100,
+        "height": 1053,
+        "bg": "#ffffff",
+        "title": "꿈을 이룬 3,618 +명의",
+        "titleSize": "42px",
+        "titleFont": "__pretendard_64e6b3",
+        "buttons": [
+          "성공 후기 보러 가기"
+        ],
+        "images": 6,
+        "cards": 15,
+        "inputs": 0
+      },
+      {
+        "order": 8,
+        "top": 6153,
+        "height": 526,
+        "bg": "#ffffff",
+        "title": "부트캠프 지원 절차",
+        "titleSize": "36px",
+        "titleFont": "__pretendard_64e6b3",
+        "buttons": [],
+        "images": 5,
+        "cards": 9,
+        "inputs": 0
+      },
+      {
+        "order": 9,
+        "top": 6679,
+        "height": 1707,
+        "bg": "#ffffff",
+        "title": "자주 묻는 질문",
+        "titleSize": "36px",
+        "titleFont": "__pretendard_64e6b3",
+        "buttons": [
+          "사전알림",
+          "1:1 채팅 문의하기"
+        ],
+        "images": 0,
+        "cards": 14,
+        "inputs": 0
+      }
+    ],
+    "footer": {
+      "height": 302,
+      "bg": "#000000",
+      "has": {
+        "사업자등록번호": false,
+        "대표자": true,
+        "주소": true,
+        "전화": true,
+        "개인정보처리방침": true,
+        "이용약관": true,
+        "통신판매업": true,
+        "원격평생교육원": false
+      },
+      "links": [
+        "이용약관 (새 창)",
+        "개인정보처리방침 (새 창)",
+        "환불규정 (새 창)",
+        "사업자정보 확인 (새 창)",
+        "멋쟁이사자처럼(새 창)",
+        "멋사 커리어(새 창)",
+        "멋쟁이사자처럼 대학(새 창)",
+        "애니멀리그(새 창)"
+      ]
+    },
+    "colors": {
+      "text": [
+        "#737373 ×67",
+        "#1e1e1e ×46",
+        "#a3a3a3 ×37",
+        "#ffffff ×20",
+        "#b1b8c0 ×13",
+        "#262626 ×10",
+        "#ff6000 ×8",
+        "#d4d4d4 ×7"
+      ],
+      "bg": [
+        "#fafafa ×15",
+        "#d9d9d9 ×12",
+        "#ffffff ×11",
+        "#ff6000 ×8",
+        "#000000(0.5) ×8",
+        "#f5f5f5 ×4",
+        "#ffffff(0.08) ×3",
+        "#2b2b2b ×1"
+      ],
+      "button": [
+        "#ff6000 ×3",
+        "#ffffff ×1",
+        "#191c1f ×1"
+      ]
+    },
+    "fonts": {
+      "all": [
+        "__pretendard_64e6b3 ×195",
+        "pretendard ×16"
+      ],
+      "heading": "__pretendard_64e6b3",
+      "bodySize": [
+        "15px ×62",
+        "16px ×37",
+        "18px ×26",
+        "20px ×23"
+      ]
+    }
+  },
+  "name": "08_likelion",
+  "url": "https://bootcamp.likelion.net/",
+  "scannedAt": "2026-12-24T10:09:00.419Z"
+}
