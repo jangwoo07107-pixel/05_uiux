@@ -1,0 +1,403 @@
+{
+  "390": {
+    "title": "URBAN BARRIER | 어반베리어",
+    "pageHeight": 10356,
+    "header": {
+      "height": 53,
+      "position": "relative",
+      "buttons": [],
+      "visibleLinks": [
+        "KO",
+        "EN"
+      ]
+    },
+    "menu": [],
+    "sections": [
+      {
+        "order": 1,
+        "top": 1539,
+        "height": 864,
+        "bg": "#f4f5f1",
+        "title": "BARRIER PRODUCTS",
+        "titleSize": "40px",
+        "titleFont": "minerva-modern",
+        "buttons": [
+          "View More"
+        ],
+        "images": 7,
+        "cards": 5,
+        "inputs": 0
+      },
+      {
+        "order": 2,
+        "top": 2403,
+        "height": 945,
+        "bg": "#fffdf7",
+        "title": "SKIN & INSIGHT",
+        "titleSize": "58px",
+        "titleFont": "Tenor Sans",
+        "buttons": [],
+        "images": 7,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 3,
+        "top": 3347,
+        "height": 1443,
+        "bg": "#050505",
+        "title": "A NEW STANDARD",
+        "titleSize": "70px",
+        "titleFont": "minerva-modern",
+        "buttons": [
+          "BRAND STORY"
+        ],
+        "images": 4,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 4,
+        "top": 4791,
+        "height": 961,
+        "bg": "#f4f5f1",
+        "title": "CORE VALUES",
+        "titleSize": "58px",
+        "titleFont": "minerva-modern",
+        "buttons": [],
+        "images": 5,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 5,
+        "top": 5751,
+        "height": 1585,
+        "bg": "#fffcf5",
+        "title": "BRAND HISTORY",
+        "titleSize": "58px",
+        "titleFont": "minerva-modern",
+        "buttons": [
+          "VIEW MORE"
+        ],
+        "images": 2,
+        "cards": 6,
+        "inputs": 0
+      },
+      {
+        "order": 6,
+        "top": 7336,
+        "height": 1604,
+        "bg": "#fffcf5",
+        "title": "CORE INGREDIENTS",
+        "titleSize": "58px",
+        "titleFont": "minerva-modern",
+        "buttons": [],
+        "images": 10,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 7,
+        "top": 8940,
+        "height": 580,
+        "bg": "#fffcf5",
+        "title": "B2B COLLABORATION & PARTNERSHIP",
+        "titleSize": "40px",
+        "titleFont": "minerva-modern",
+        "buttons": [
+          "CONTACT US"
+        ],
+        "images": 1,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 8,
+        "top": 53,
+        "height": 1486,
+        "bg": "#fffcf5",
+        "title": "COMFORT, DESIGNED",
+        "titleSize": "78px",
+        "titleFont": "minerva-modern",
+        "buttons": [],
+        "images": 1,
+        "cards": 3,
+        "inputs": 0
+      }
+    ],
+    "footer": {
+      "height": 836,
+      "bg": "#fffdf7",
+      "has": {
+        "사업자등록번호": false,
+        "대표자": false,
+        "주소": true,
+        "전화": false,
+        "개인정보처리방침": true,
+        "이용약관": false,
+        "통신판매업": false,
+        "원격평생교육원": false
+      },
+      "links": [
+        "@urbanbarrier",
+        "Home",
+        "Product List",
+        "Brand Story",
+        "News",
+        "Contact Us",
+        "partnerships@urbanba",
+        "info@urbanbarrier.co",
+        "partnerships@urbanba",
+        "개인정보처리방침"
+      ]
+    },
+    "colors": {
+      "text": [
+        "#050505 ×59",
+        "#ffffff ×27",
+        "#050505(0.8) ×17",
+        "#fffcf5 ×11",
+        "#030607(0.8) ×7",
+        "#ededed ×4",
+        "#050505(0.5) ×3",
+        "#05cfe7 ×2"
+      ],
+      "bg": [
+        "#5a6271(0.2) ×8",
+        "#05cfe7 ×7",
+        "#fffdf7 ×6",
+        "#fffcf5 ×5",
+        "#f5f1e9 ×5",
+        "#fff9ed(0.1) ×5",
+        "#050505 ×4",
+        "#ffffff ×4"
+      ],
+      "button": [
+        "#05cfe7 ×3",
+        "#f5f1e9 ×1"
+      ]
+    },
+    "fonts": {
+      "all": [
+        "Inter ×48",
+        "minerva-modern ×19",
+        "Pretendard Regular ×19",
+        "Pretendard Medium ×13",
+        "Inter Display ×11"
+      ],
+      "heading": "minerva-modern",
+      "bodySize": [
+        "13px ×26",
+        "14px ×18",
+        "15px ×18",
+        "16px ×10"
+      ]
+    }
+  },
+  "1440": {
+    "title": "URBAN BARRIER | 어반베리어",
+    "pageHeight": 11954,
+    "header": {
+      "height": 63,
+      "position": "relative",
+      "buttons": [
+        {
+          "text": "CONTACT",
+          "bg": "#05cfe7"
+        }
+      ],
+      "visibleLinks": [
+        "KO",
+        "EN",
+        "CONTACT"
+      ]
+    },
+    "menu": [],
+    "sections": [
+      {
+        "order": 1,
+        "top": 63,
+        "height": 1522,
+        "bg": "#fffcf5",
+        "title": "COMFORT, DESIGNED",
+        "titleSize": "153px",
+        "titleFont": "minerva-modern",
+        "buttons": [],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 2,
+        "top": 1585,
+        "height": 1213,
+        "bg": "#f4f5f1",
+        "title": "BARRIER PRODUCTS",
+        "titleSize": "94px",
+        "titleFont": "minerva-modern",
+        "buttons": [
+          "View More"
+        ],
+        "images": 5,
+        "cards": 5,
+        "inputs": 0
+      },
+      {
+        "order": 3,
+        "top": 2798,
+        "height": 939,
+        "bg": "#fffdf7",
+        "title": "SKIN &",
+        "titleSize": "119px",
+        "titleFont": "Tenor Sans",
+        "buttons": [],
+        "images": 8,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 4,
+        "top": 3738,
+        "height": 2600,
+        "bg": "#050505",
+        "title": "A NEW STANDARD",
+        "titleSize": "170px",
+        "titleFont": "minerva-modern",
+        "buttons": [
+          "BRAND STORY"
+        ],
+        "images": 4,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 5,
+        "top": 6338,
+        "height": 1017,
+        "bg": "#f4f5f1",
+        "title": "CORE VALUES",
+        "titleSize": "100px",
+        "titleFont": "minerva-modern",
+        "buttons": [],
+        "images": 5,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 6,
+        "top": 7355,
+        "height": 1749,
+        "bg": "#fffcf5",
+        "title": "BRAND HISTORY",
+        "titleSize": "143px",
+        "titleFont": "minerva-modern",
+        "buttons": [
+          "VIEW MORE"
+        ],
+        "images": 2,
+        "cards": 6,
+        "inputs": 0
+      },
+      {
+        "order": 7,
+        "top": 9104,
+        "height": 1353,
+        "bg": "#fffcf5",
+        "title": "CORE INGREDIENTS",
+        "titleSize": "143px",
+        "titleFont": "minerva-modern",
+        "buttons": [],
+        "images": 5,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 8,
+        "top": 10457,
+        "height": 868,
+        "bg": "#fffcf5",
+        "title": "B2B COLLABORATION",
+        "titleSize": "143px",
+        "titleFont": "minerva-modern",
+        "buttons": [
+          "CONTACT US"
+        ],
+        "images": 1,
+        "cards": 3,
+        "inputs": 0
+      }
+    ],
+    "footer": {
+      "height": 629,
+      "bg": "#fffdf7",
+      "has": {
+        "사업자등록번호": false,
+        "대표자": false,
+        "주소": true,
+        "전화": false,
+        "개인정보처리방침": true,
+        "이용약관": false,
+        "통신판매업": false,
+        "원격평생교육원": false
+      },
+      "links": [
+        "@urbanbarrier",
+        "Home",
+        "Product List",
+        "Brand Story",
+        "News",
+        "Contact Us",
+        "partnerships@urbanba",
+        "info@urbanbarrier.co",
+        "partnerships@urbanba",
+        "개인정보처리방침"
+      ]
+    },
+    "colors": {
+      "text": [
+        "#050505 ×71",
+        "#050505(0.8) ×18",
+        "#ffffff ×13",
+        "#fffcf5 ×11",
+        "#030607(0.8) ×7",
+        "#ededed ×4",
+        "#050505(0.5) ×3",
+        "#05cfe7 ×2"
+      ],
+      "bg": [
+        "#05cfe7 ×7",
+        "#f5f1e9 ×7",
+        "#fffdf7 ×6",
+        "#fffcf5 ×5",
+        "#050505 ×4",
+        "#ffffff ×4",
+        "#5a6271(0.2) ×4",
+        "#f4f5f1 ×2"
+      ],
+      "button": [
+        "#05cfe7 ×3",
+        "#f5f1e9 ×3"
+      ]
+    },
+    "fonts": {
+      "all": [
+        "Inter ×48",
+        "Pretendard Medium ×20",
+        "minerva-modern ×19",
+        "Pretendard Regular ×14",
+        "Inter Display ×11"
+      ],
+      "heading": "minerva-modern",
+      "bodySize": [
+        "14px ×30",
+        "15px ×19",
+        "16px ×15",
+        "11px ×13"
+      ]
+    }
+  },
+  "name": "04_urbanbarrier",
+  "url": "https://www.urbanbarrier.global/",
+  "scannedAt": "2026-12-24T12:01:54.805Z"
+}

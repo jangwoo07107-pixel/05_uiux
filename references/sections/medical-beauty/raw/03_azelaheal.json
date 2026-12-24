@@ -1,0 +1,296 @@
+{
+  "390": {
+    "title": "아젤라힐 | GC녹십자의 아젤라산 여드름 치료제",
+    "pageHeight": 11702,
+    "header": {
+      "height": 80,
+      "position": "fixed",
+      "buttons": [],
+      "visibleLinks": []
+    },
+    "menu": [
+      {
+        "label": "Brand",
+        "sub": [
+          "Brand"
+        ]
+      },
+      {
+        "label": "Product",
+        "sub": [
+          "Product"
+        ]
+      },
+      {
+        "label": "Media",
+        "sub": [
+          "Media"
+        ]
+      },
+      {
+        "label": "FAQ",
+        "sub": [
+          "FAQ"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "order": 1,
+        "top": 0,
+        "height": 1117,
+        "bg": "#f5f5f5",
+        "title": "면포성 여드름에서 염증성 여드름까지,",
+        "titleSize": "30px",
+        "titleFont": "Freesentation",
+        "buttons": [],
+        "images": 8,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 2,
+        "top": 8713,
+        "height": 622,
+        "bg": "#ffffff",
+        "title": "아젤라힐 크림 주요 제품정보",
+        "titleSize": "30px",
+        "titleFont": "Freesentation",
+        "buttons": [],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 3,
+        "top": 9335,
+        "height": 656,
+        "bg": "#ffffff",
+        "title": "A NEW CHAPTER BEGINS IN 2027",
+        "titleSize": "46px",
+        "titleFont": "Freesentation",
+        "buttons": [],
+        "images": 0,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 4,
+        "top": 9991,
+        "height": 919,
+        "bg": "#ffffff",
+        "title": "아젤라힐 크림에 대해 자주 묻는 질문",
+        "titleSize": "30px",
+        "titleFont": "Freesentation",
+        "buttons": [],
+        "images": 0,
+        "cards": 0,
+        "inputs": 0
+      }
+    ],
+    "footer": {
+      "height": 792,
+      "bg": "#fdf7f4",
+      "has": {
+        "사업자등록번호": false,
+        "대표자": false,
+        "주소": false,
+        "전화": true,
+        "개인정보처리방침": false,
+        "이용약관": false,
+        "통신판매업": false,
+        "원격평생교육원": false
+      },
+      "links": [
+        "Brand",
+        "Product",
+        "Media",
+        "FAQ"
+      ]
+    },
+    "colors": {
+      "text": [
+        "#0f0f0f ×36",
+        "#e73c3e ×7",
+        "#4d4d4d ×5",
+        "#808080 ×4",
+        "#f5f5f5 ×2",
+        "#fce3eb ×1",
+        "#0f0f0f(0.3) ×1"
+      ],
+      "bg": [
+        "#f5f5f5 ×3",
+        "#e73c3e ×1",
+        "#ffffff ×1",
+        "#0f0f0f ×1",
+        "#fdf7f4 ×1"
+      ],
+      "button": [
+        "#e73c3e ×1"
+      ]
+    },
+    "fonts": {
+      "all": [
+        "Freesentation ×56"
+      ],
+      "heading": "Freesentation",
+      "bodySize": [
+        "18px ×15",
+        "24px ×14",
+        "16px ×10",
+        "12px ×9"
+      ]
+    }
+  },
+  "1440": {
+    "title": "아젤라힐 | GC녹십자의 아젤라산 여드름 치료제",
+    "pageHeight": 11428,
+    "header": {
+      "height": 90,
+      "position": "fixed",
+      "buttons": [],
+      "visibleLinks": [
+        "Brand",
+        "Product",
+        "Media",
+        "FAQ"
+      ]
+    },
+    "menu": [
+      {
+        "label": "Brand",
+        "sub": [
+          "Brand"
+        ]
+      },
+      {
+        "label": "Product",
+        "sub": [
+          "Product"
+        ]
+      },
+      {
+        "label": "Media",
+        "sub": [
+          "Media"
+        ]
+      },
+      {
+        "label": "FAQ",
+        "sub": [
+          "FAQ"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "order": 1,
+        "top": 0,
+        "height": 900,
+        "bg": "#ffffff",
+        "title": "면포성 여드름에서 염증성 여드름까지,",
+        "titleSize": "47px",
+        "titleFont": "Freesentation",
+        "buttons": [],
+        "images": 8,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 2,
+        "top": 8100,
+        "height": 644,
+        "bg": "#ffffff",
+        "title": "아젤라힐 크림 주요 제품정보",
+        "titleSize": "40px",
+        "titleFont": "Freesentation",
+        "buttons": [],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 3,
+        "top": 8744,
+        "height": 829,
+        "bg": "#ffffff",
+        "title": "A NEW CHAPTER BEGINS IN 2027",
+        "titleSize": "83px",
+        "titleFont": "Freesentation",
+        "buttons": [],
+        "images": 0,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 4,
+        "top": 9573,
+        "height": 955,
+        "bg": "#ffffff",
+        "title": "아젤라힐 크림에 대해 자주 묻는 질문",
+        "titleSize": "40px",
+        "titleFont": "Freesentation",
+        "buttons": [],
+        "images": 0,
+        "cards": 0,
+        "inputs": 0
+      }
+    ],
+    "footer": {
+      "height": 900,
+      "bg": "#fdf7f4",
+      "has": {
+        "사업자등록번호": false,
+        "대표자": false,
+        "주소": false,
+        "전화": true,
+        "개인정보처리방침": false,
+        "이용약관": false,
+        "통신판매업": false,
+        "원격평생교육원": false
+      },
+      "links": [
+        "Brand",
+        "Product",
+        "Media",
+        "FAQ"
+      ]
+    },
+    "colors": {
+      "text": [
+        "#0f0f0f ×40",
+        "#e73c3e ×7",
+        "#4d4d4d ×5",
+        "#808080 ×4",
+        "#f5f5f5 ×2",
+        "#fce3eb ×1",
+        "#0f0f0f(0.3) ×1"
+      ],
+      "bg": [
+        "#f5f5f5 ×2",
+        "#e73c3e ×1",
+        "#ffffff ×1",
+        "#0f0f0f ×1",
+        "#fdf7f4 ×1"
+      ],
+      "button": [
+        "#e73c3e ×1"
+      ]
+    },
+    "fonts": {
+      "all": [
+        "Freesentation ×60"
+      ],
+      "heading": "Freesentation",
+      "bodySize": [
+        "20px ×13",
+        "18px ×11",
+        "28px ×10",
+        "12px ×6"
+      ]
+    }
+  },
+  "name": "03_azelaheal",
+  "url": "https://azelaheal.co.kr/",
+  "scannedAt": "2026-12-24T12:01:40.656Z"
+}

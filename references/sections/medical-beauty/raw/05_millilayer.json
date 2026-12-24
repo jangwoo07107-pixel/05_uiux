@@ -1,0 +1,654 @@
+{
+  "390": {
+    "title": "MILLILAYER | Korean Skincare & K-Beauty in the UK & Europe",
+    "pageHeight": 6839,
+    "header": {
+      "height": 56,
+      "position": "sticky",
+      "buttons": [],
+      "visibleLinks": [
+        "0"
+      ]
+    },
+    "menu": [
+      {
+        "label": "Skincare",
+        "sub": []
+      },
+      {
+        "label": "Brands",
+        "sub": []
+      },
+      {
+        "label": "Skin analysis",
+        "sub": [
+          "Skin analysis"
+        ]
+      },
+      {
+        "label": "New",
+        "sub": [
+          "New"
+        ]
+      },
+      {
+        "label": "Best Sellers",
+        "sub": [
+          "Best Sellers"
+        ]
+      },
+      {
+        "label": "Sale",
+        "sub": [
+          "Sale"
+        ]
+      },
+      {
+        "label": "Loyalty",
+        "sub": [
+          "Loyalty"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "order": 1,
+        "top": 56,
+        "height": 360,
+        "bg": "#ffffff",
+        "title": "Healthy Skin Starts with a Strong Barrier",
+        "titleSize": "24px",
+        "titleFont": "Geist",
+        "buttons": [],
+        "images": 7,
+        "cards": 7,
+        "inputs": 0
+      },
+      {
+        "order": 2,
+        "top": 416,
+        "height": 401,
+        "bg": "#ffffff",
+        "title": "Analyse your skin",
+        "titleSize": "20px",
+        "titleFont": "Geist",
+        "buttons": [
+          "Start analysis"
+        ],
+        "images": 2,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 3,
+        "top": 818,
+        "height": 383,
+        "bg": "#ffffff",
+        "title": "Best Sellers",
+        "titleSize": "20px",
+        "titleFont": "Geist",
+        "buttons": [
+          "View all",
+          "1",
+          "Urban Barrier",
+          "Panto Ectoin Air-Cal"
+        ],
+        "images": 15,
+        "cards": 5,
+        "inputs": 0
+      },
+      {
+        "order": 4,
+        "top": 1201,
+        "height": 858,
+        "bg": "#ffffff",
+        "title": "Haruharu Wonder Black Rice line",
+        "titleSize": "20px",
+        "titleFont": "Geist",
+        "buttons": [
+          "SALE BEST",
+          "Haruharu Wonder",
+          "Black Rice Moisture ",
+          "Cleanser"
+        ],
+        "images": 11,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 5,
+        "top": 2060,
+        "height": 687,
+        "bg": "#ffffff",
+        "title": "What are your skin concerns?",
+        "titleSize": "20px",
+        "titleFont": "Geist",
+        "buttons": [
+          "Breakouts",
+          "Pores & Blackheads",
+          "Fine Lines & Firmnes",
+          "Redness"
+        ],
+        "images": 29,
+        "cards": 12,
+        "inputs": 0
+      },
+      {
+        "order": 6,
+        "top": 2747,
+        "height": 173,
+        "bg": "#ffffff",
+        "title": "Get your comfortable day",
+        "titleSize": "18px",
+        "titleFont": "Geist",
+        "buttons": [
+          "Urban Barrier Get yo"
+        ],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 7,
+        "top": 2919,
+        "height": 844,
+        "bg": "#ffffff",
+        "title": "The PDRN Line by Anua",
+        "titleSize": "20px",
+        "titleFont": "Geist",
+        "buttons": [
+          "SALE",
+          "Anua",
+          "PDRN Hyaluronic Acid",
+          "Serum"
+        ],
+        "images": 7,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 8,
+        "top": 3763,
+        "height": 556,
+        "bg": "#ffffff",
+        "title": "The Winter Skin Edit",
+        "titleSize": "20px",
+        "titleFont": "Geist",
+        "buttons": [
+          "Cream",
+          "Serum",
+          "Masks",
+          "SALE BEST"
+        ],
+        "images": 16,
+        "cards": 6,
+        "inputs": 0
+      },
+      {
+        "order": 9,
+        "top": 4319,
+        "height": 527,
+        "bg": "#ffffff",
+        "title": "milliLayer Pick",
+        "titleSize": "20px",
+        "titleFont": "Geist",
+        "buttons": [
+          "#Fine Lines & Firmne",
+          "#Redness",
+          "#Pigmentation",
+          "View all"
+        ],
+        "images": 14,
+        "cards": 5,
+        "inputs": 0
+      },
+      {
+        "order": 10,
+        "top": 4847,
+        "height": 502,
+        "bg": "#ffffff",
+        "title": "Routine essentials",
+        "titleSize": "20px",
+        "titleFont": "Geist",
+        "buttons": [
+          "CLEANSER Start with ",
+          "MOISTURISER Your dai",
+          "SUN CARE Sun protect",
+          "LIP CARE Soft lips, "
+        ],
+        "images": 4,
+        "cards": 4,
+        "inputs": 0
+      },
+      {
+        "order": 11,
+        "top": 5445,
+        "height": 572,
+        "bg": "#ffffff",
+        "title": "Join free. Get 10% off.",
+        "titleSize": "36px",
+        "titleFont": "Geist",
+        "buttons": [
+          "Join Rewards",
+          "Explore member benef"
+        ],
+        "images": 2,
+        "cards": 0,
+        "inputs": 0
+      }
+    ],
+    "footer": {
+      "height": 815,
+      "bg": "#2e2e2e",
+      "has": {
+        "사업자등록번호": false,
+        "대표자": false,
+        "주소": false,
+        "전화": false,
+        "개인정보처리방침": false,
+        "이용약관": false,
+        "통신판매업": false,
+        "원격평생교육원": false
+      },
+      "links": [
+        "Bestsellers",
+        "New product",
+        "Brands",
+        "Contact Us",
+        "Delivery information",
+        "Request a return",
+        "FAQ",
+        "Terms of use",
+        "Privacy Policies",
+        "Return & Refund poli",
+        "Shipping policy"
+      ]
+    },
+    "colors": {
+      "text": [
+        "#0d0d0f ×112",
+        "#6b6b73 ×96",
+        "#46464c ×77",
+        "#ffffff ×63",
+        "#7d4d1d ×61",
+        "#d81b60 ×32",
+        "#2e2e2e ×11",
+        "#f0f0fa ×10"
+      ],
+      "bg": [
+        "#f6f6f6 ×74",
+        "#fff7ec ×61",
+        "#ffffff ×58",
+        "#e645cb ×28",
+        "#0d0d0f ×13",
+        "#2e2e2e ×3",
+        "#46464c ×2",
+        "#d9d9d9 ×1"
+      ],
+      "button": [
+        "#f6f6f6 ×63",
+        "#fff7ec ×61",
+        "#ffffff ×53",
+        "#6f86d6 ×1",
+        "#f2edfa ×1",
+        "#774eeb ×1"
+      ]
+    },
+    "fonts": {
+      "all": [
+        "Geist ×473",
+        "Outfit ×9"
+      ],
+      "heading": "Geist",
+      "bodySize": [
+        "13px ×155",
+        "10px ×136",
+        "12px ×60",
+        "11px ×54"
+      ]
+    }
+  },
+  "1440": {
+    "title": "MILLILAYER | Korean Skincare & K-Beauty in the UK & Europe",
+    "pageHeight": 6747,
+    "header": {
+      "height": 108,
+      "position": "sticky",
+      "buttons": [
+        {
+          "text": "SKIN ANALYSIS Analys",
+          "bg": "#ffffff"
+        }
+      ],
+      "visibleLinks": [
+        "0",
+        "Menu",
+        "New",
+        "Best Sellers",
+        "Sale",
+        "Brand",
+        "Skincare",
+        "SKIN ANALYSIS Analys",
+        "Loyalty"
+      ]
+    },
+    "menu": [
+      {
+        "label": "Skincare",
+        "sub": []
+      },
+      {
+        "label": "Brands",
+        "sub": []
+      },
+      {
+        "label": "Skin analysis",
+        "sub": [
+          "Skin analysis"
+        ]
+      },
+      {
+        "label": "New",
+        "sub": [
+          "New"
+        ]
+      },
+      {
+        "label": "Best Sellers",
+        "sub": [
+          "Best Sellers"
+        ]
+      },
+      {
+        "label": "Sale",
+        "sub": [
+          "Sale"
+        ]
+      },
+      {
+        "label": "Loyalty",
+        "sub": [
+          "Loyalty"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "order": 1,
+        "top": 108,
+        "height": 468,
+        "bg": "#ffffff",
+        "title": "Healthy Skin Starts with a Strong Barrier",
+        "titleSize": "38px",
+        "titleFont": "Geist",
+        "buttons": [
+          "Shop Urban Barrier",
+          "Analyse my skin"
+        ],
+        "images": 12,
+        "cards": 7,
+        "inputs": 0
+      },
+      {
+        "order": 2,
+        "top": 576,
+        "height": 494,
+        "bg": "#ffffff",
+        "title": "Analyse your skin",
+        "titleSize": "40px",
+        "titleFont": "Geist",
+        "buttons": [
+          "Start analysis"
+        ],
+        "images": 2,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 3,
+        "top": 1069,
+        "height": 462,
+        "bg": "#ffffff",
+        "title": "Best Sellers",
+        "titleSize": "20px",
+        "titleFont": "Geist",
+        "buttons": [
+          "1",
+          "Add to cart",
+          "Urban Barrier",
+          "Panto Ectoin Air-Cal"
+        ],
+        "images": 10,
+        "cards": 5,
+        "inputs": 0
+      },
+      {
+        "order": 4,
+        "top": 1531,
+        "height": 661,
+        "bg": "#ffffff",
+        "title": "Haruharu Wonder Black Rice line",
+        "titleSize": "40px",
+        "titleFont": "Geist",
+        "buttons": [
+          "View all",
+          "SALE BEST",
+          "Add to cart",
+          "Haruharu Wonder"
+        ],
+        "images": 8,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 5,
+        "top": 2192,
+        "height": 550,
+        "bg": "#ffffff",
+        "title": "What are your skin concerns?",
+        "titleSize": "40px",
+        "titleFont": "Geist",
+        "buttons": [
+          "View all",
+          "Breakouts",
+          "Pores & Blackheads",
+          "Fine Lines & Firmnes"
+        ],
+        "images": 17,
+        "cards": 12,
+        "inputs": 0
+      },
+      {
+        "order": 6,
+        "top": 2742,
+        "height": 343,
+        "bg": "#ffffff",
+        "title": "Get your comfortable day",
+        "titleSize": "38px",
+        "titleFont": "Geist",
+        "buttons": [
+          "Urban Barrier Get yo"
+        ],
+        "images": 2,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 7,
+        "top": 3085,
+        "height": 686,
+        "bg": "#ffffff",
+        "title": "The PDRN Line by Anua",
+        "titleSize": "24px",
+        "titleFont": "Geist",
+        "buttons": [
+          "SALE",
+          "Anua",
+          "PDRN Hyaluronic Acid",
+          "Serum"
+        ],
+        "images": 7,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 8,
+        "top": 3770,
+        "height": 961,
+        "bg": "#ffffff",
+        "title": "The Winter Skin Edit",
+        "titleSize": "20px",
+        "titleFont": "Geist",
+        "buttons": [
+          "Cream",
+          "Serum",
+          "Masks",
+          "SALE BEST"
+        ],
+        "images": 11,
+        "cards": 6,
+        "inputs": 0
+      },
+      {
+        "order": 9,
+        "top": 4732,
+        "height": 521,
+        "bg": "#ffffff",
+        "title": "milliLayer Pick",
+        "titleSize": "20px",
+        "titleFont": "Geist",
+        "buttons": [
+          "#Fine Lines & Firmne",
+          "#Redness",
+          "#Pigmentation",
+          "SALE BEST"
+        ],
+        "images": 9,
+        "cards": 5,
+        "inputs": 0
+      },
+      {
+        "order": 10,
+        "top": 5253,
+        "height": 516,
+        "bg": "#ffffff",
+        "title": "Routine essentials",
+        "titleSize": "20px",
+        "titleFont": "Geist",
+        "buttons": [
+          "CLEANSER Start with ",
+          "MOISTURISER Your dai",
+          "SUN CARE Sun protect",
+          "LIP CARE Soft lips, "
+        ],
+        "images": 4,
+        "cards": 4,
+        "inputs": 0
+      },
+      {
+        "order": 11,
+        "top": 5769,
+        "height": 146,
+        "bg": "#ffffff",
+        "title": "Our Brands View all",
+        "titleSize": "14px",
+        "titleFont": "Geist",
+        "buttons": [
+          "View all"
+        ],
+        "images": 40,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 12,
+        "top": 5915,
+        "height": 390,
+        "bg": "#ffffff",
+        "title": "Join free. Get 10% off.",
+        "titleSize": "38px",
+        "titleFont": "Geist",
+        "buttons": [
+          "Join Rewards",
+          "Explore member benef"
+        ],
+        "images": 2,
+        "cards": 0,
+        "inputs": 0
+      }
+    ],
+    "footer": {
+      "height": 351,
+      "bg": "#2e2e2e",
+      "has": {
+        "사업자등록번호": false,
+        "대표자": false,
+        "주소": false,
+        "전화": false,
+        "개인정보처리방침": false,
+        "이용약관": false,
+        "통신판매업": false,
+        "원격평생교육원": false
+      },
+      "links": [
+        "Bestsellers",
+        "New product",
+        "Brands",
+        "Contact Us",
+        "Delivery information",
+        "Request a return",
+        "FAQ",
+        "Terms of use",
+        "Privacy Policies",
+        "Return & Refund poli",
+        "Shipping policy"
+      ]
+    },
+    "colors": {
+      "text": [
+        "#0d0d0f ×164",
+        "#ffffff ×96",
+        "#46464c ×85",
+        "#6b6b73 ×64",
+        "#7d4d1d ×61",
+        "#a2a2a6 ×35",
+        "#d81b60 ×32",
+        "#2e2e2e ×10"
+      ],
+      "bg": [
+        "#f6f6f6 ×76",
+        "#ffffff ×65",
+        "#fff7ec ×61",
+        "#2e2e2e ×39",
+        "#e645cb ×28",
+        "#0d0d0f ×14",
+        "#774eeb ×3",
+        "#d9d9d9 ×2"
+      ],
+      "button": [
+        "#f6f6f6 ×64",
+        "#fff7ec ×61",
+        "#2e2e2e ×36",
+        "#ffffff ×26",
+        "#774eeb ×3",
+        "#f2edfa ×1"
+      ]
+    },
+    "fonts": {
+      "all": [
+        "Geist ×554",
+        "Outfit ×10"
+      ],
+      "heading": "Geist",
+      "bodySize": [
+        "9.00001px ×218",
+        "14px ×102",
+        "12px ×80",
+        "16px ×66"
+      ]
+    }
+  },
+  "name": "05_millilayer",
+  "url": "https://millilayer.com/",
+  "scannedAt": "2026-12-24T12:02:14.286Z"
+}

@@ -127,8 +127,8 @@ html:has(.page-nav) { scroll-padding-top: calc(var(--header-height) + var(--cont
 .hero--full .hero__media img { width: 100%; height: 100%; aspect-ratio: auto; border-radius: 0; }
 .hero__media img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: var(--radius-2xl); background: var(--bg-muted); }
 @media (min-width: 1024px) {
-  .hero:not(.hero--center, .hero--full, .hero--bento, .hero--paths, .hero--expand, .hero--shelf, .hero--countdown, .hero--slide) .hero__inner:has(.hero__media:not([hidden])) { row-gap: var(--space-4); }
-  .hero:not(.hero--center, .hero--full, .hero--bento, .hero--paths, .hero--expand, .hero--shelf, .hero--countdown, .hero--slide) .hero__inner:has(.hero__media:not([hidden])) .hero__copy { grid-row: span 2; }
+  .hero:not(.hero--center, .hero--full, .hero--bento, .hero--paths, .hero--expand, .hero--shelf, .hero--countdown, .hero--slide, .hero--booking, .hero--mosaic, .hero--person) .hero__inner:has(.hero__media:not([hidden])) { row-gap: var(--space-4); }
+  .hero:not(.hero--center, .hero--full, .hero--bento, .hero--paths, .hero--expand, .hero--shelf, .hero--countdown, .hero--slide, .hero--booking, .hero--mosaic, .hero--person) .hero__inner:has(.hero__media:not([hidden])) .hero__copy { grid-row: span 2; }
 }
 
 /* ---------- 히어로 스타일 추가 3가지 (B2B·SaaS) ----------
@@ -233,3 +233,41 @@ html:has(.page-nav) { scroll-padding-top: calc(var(--header-height) + var(--cont
 .bento__big { display: grid; gap: var(--space-4); align-content: center; }
 .bento__big strong { font-size: calc(var(--font-size-display) * 1.4); line-height: 1; color: var(--text-brand); }
 @media (min-width: 768px) { .bento { grid-template-columns: 3fr 2fr; } .bento__big { grid-row: span 2; } }
+
+/* ---------- 히어로 3가지 더 (의료·뷰티) ----------
+   .hero__book(예약창), .hero__mosaic(사진 모음), .hero__person(대표 인물)은 해당 스타일에서만 보인다. */
+.hero__book, .hero__mosaic, .hero__person { display: none; margin: 0; }
+.hero--booking .hero__media, .hero--mosaic .hero__media, .hero--person .hero__media { display: none; }
+
+/* 10) 예약창 중심 */
+.hero--booking { background: var(--bg-subdued); padding-top: var(--space-10); }
+.hero--booking .hero__inner { grid-template-columns: minmax(0, 1fr); justify-items: center; gap: var(--space-8); }
+.hero--booking .hero__copy { align-items: center; max-width: 800px; text-align: center; }
+.hero--booking .hero__copy .btn-group { display: none; }
+.hero--booking .hero__book { display: grid; gap: var(--space-4); width: 100%; max-width: 880px; padding: var(--space-6); border-radius: var(--radius-2xl); background: var(--bg-base); box-shadow: var(--shadow-lg); }
+@media (min-width: 768px) { .hero--booking .hero__book { grid-template-columns: 1fr 1fr auto; align-items: end; } }
+.hero--booking .summary { width: 100%; max-width: 880px; }
+@media (min-width: 1024px) { .hero--booking .summary__list { grid-auto-flow: column; grid-template-columns: none; grid-template-rows: auto auto; justify-content: space-between; gap: var(--space-1) var(--space-6); } }
+
+/* 11) 사진 모자이크 */
+.hero--mosaic { padding-top: var(--space-8); }
+.hero--mosaic .summary { display: none; }
+.hero--mosaic .hero__mosaic { display: grid; grid-template-columns: 1fr 1fr; grid-auto-rows: 140px; gap: var(--space-3); width: 100%; }
+.hero__mosaic img { width: 100%; height: 100%; object-fit: cover; border-radius: var(--radius-xl); }
+.hero__mosaic img:first-child { grid-row: span 2; }
+@media (min-width: 1024px) { .hero--mosaic .hero__mosaic { grid-auto-rows: 220px; } }
+
+/* 12) 대표 인물 */
+.hero--person { padding-top: var(--space-8); }
+.hero--person .summary { display: none; }
+.hero--person .hero__person { display: grid; gap: var(--space-4); }
+.hero__person { max-width: 400px; margin-inline: auto; }
+.hero__person img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 999px 999px var(--radius-xl) var(--radius-xl); }
+.hero__person figcaption { padding-left: var(--space-4); border-left: var(--border-width-strong) solid var(--border-brand); }
+@media (max-width: 1023px) { .hero__person img { max-width: 360px; margin-inline: auto; } }
+
+/* 사람 소개 줄: 사진 + 약력 가로 배치 */
+.people { display: grid; gap: var(--space-6); margin: 0; padding: 0; list-style: none; }
+.people > li { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: var(--space-4); align-items: start; padding-bottom: var(--space-6); border-bottom: var(--border-width) solid var(--border-subtle); }
+@media (min-width: 768px) { .people > li { grid-template-columns: 160px minmax(0, 1fr); gap: var(--space-8); } }
+.people img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 50%; }

@@ -1,0 +1,448 @@
+{
+  "390": {
+    "title": "더힐피부과 | 신사역피부과",
+    "pageHeight": 20086,
+    "header": {
+      "height": 78,
+      "position": "fixed",
+      "buttons": [],
+      "visibleLinks": [
+        "MENU",
+        "LOGIN"
+      ]
+    },
+    "menu": [
+      {
+        "label": "한국어",
+        "sub": [
+          "한국어"
+        ]
+      },
+      {
+        "label": "English",
+        "sub": [
+          "English"
+        ]
+      },
+      {
+        "label": "日本語",
+        "sub": [
+          "日本語"
+        ]
+      },
+      {
+        "label": "中文",
+        "sub": [
+          "中文"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "order": 1,
+        "top": 0,
+        "height": 844,
+        "bg": "#fdfaf5",
+        "title": "SINSA",
+        "titleSize": "18px",
+        "titleFont": "Belleza",
+        "buttons": [],
+        "images": 4,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 2,
+        "top": 844,
+        "height": 844,
+        "bg": "#fdfaf5",
+        "title": "13,000",
+        "titleSize": "65px",
+        "titleFont": "Belleza",
+        "buttons": [],
+        "images": 3,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 3,
+        "top": 2920,
+        "height": 2040,
+        "bg": "#ffffff",
+        "title": "울쎄라피 프라임 × 써마지 FLX",
+        "titleSize": "28px",
+        "titleFont": "Belleza",
+        "buttons": [],
+        "images": 5,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 4,
+        "top": 4960,
+        "height": 3882,
+        "bg": "#ffffff",
+        "title": "Ultherapy Prime",
+        "titleSize": "69px",
+        "titleFont": "Belleza",
+        "buttons": [],
+        "images": 5,
+        "cards": 5,
+        "inputs": 0
+      },
+      {
+        "order": 5,
+        "top": 8843,
+        "height": 1270,
+        "bg": "#ffffff",
+        "title": "더힐 피부과 전문의",
+        "titleSize": "28px",
+        "titleFont": "Belleza",
+        "buttons": [],
+        "images": 112,
+        "cards": 48,
+        "inputs": 0
+      },
+      {
+        "order": 6,
+        "top": 10113,
+        "height": 2532,
+        "bg": "#ffffff",
+        "title": "신사 피부과에서 리프팅 시술, 피부 탄력 고민에 맞는 방법은?",
+        "titleSize": "28px",
+        "titleFont": "Belleza",
+        "buttons": [],
+        "images": 3,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 7,
+        "top": 12645,
+        "height": 4957,
+        "bg": "#fdfaf5",
+        "title": "Precision Diagnosis",
+        "titleSize": "36px",
+        "titleFont": "Belleza",
+        "buttons": [],
+        "images": 5,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 8,
+        "top": 17601,
+        "height": 985,
+        "bg": "#cbb8a6",
+        "title": "당신의 아름다움이 시작되는 곳, 더힐피부과의원",
+        "titleSize": "28px",
+        "titleFont": "Belleza",
+        "buttons": [],
+        "images": 2,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 9,
+        "top": 18585,
+        "height": 746,
+        "bg": "#ffffff",
+        "title": "빠른 상담 신청",
+        "titleSize": "28px",
+        "titleFont": "Belleza",
+        "buttons": [
+          "상담 신청"
+        ],
+        "images": 4,
+        "cards": 0,
+        "inputs": 4
+      }
+    ],
+    "footer": {
+      "height": 756,
+      "bg": "#fdfaf5",
+      "has": {
+        "사업자등록번호": true,
+        "대표자": true,
+        "주소": true,
+        "전화": true,
+        "개인정보처리방침": true,
+        "이용약관": true,
+        "통신판매업": false,
+        "원격평생교육원": false
+      },
+      "links": [
+        "병원소개",
+        "비급여 진료안내",
+        "개인정보처리방침",
+        "이용약관",
+        "미성년자동의서 다운로드",
+        "02-541-9790"
+      ]
+    },
+    "colors": {
+      "text": [
+        "#f9f6ef ×96",
+        "#ffffff ×89",
+        "#3c281d ×37",
+        "#67504b ×25",
+        "#705642 ×14",
+        "#333333 ×14",
+        "#cbb8a6 ×6",
+        "#ff5227 ×3"
+      ],
+      "bg": [
+        "#fdfaf5 ×101",
+        "#ffffff ×4",
+        "#b19a87(0.5) ×3",
+        "#3c281d ×1",
+        "#67504b ×1",
+        "#cbb8a6 ×1",
+        "#705642 ×1",
+        "#705642(0.3) ×1"
+      ],
+      "button": [
+        "#705642 ×1"
+      ]
+    },
+    "fonts": {
+      "all": [
+        "Belleza ×285"
+      ],
+      "heading": "Belleza",
+      "bodySize": [
+        "27.69px ×70",
+        "18px ×59",
+        "13px ×49",
+        "15px ×22"
+      ]
+    }
+  },
+  "1440": {
+    "title": "더힐피부과 | 신사역피부과",
+    "pageHeight": 20758,
+    "header": {
+      "height": 90,
+      "position": "fixed",
+      "buttons": [],
+      "visibleLinks": [
+        "MENU",
+        "LOGIN",
+        "LANGUAGE"
+      ]
+    },
+    "menu": [
+      {
+        "label": "한국어",
+        "sub": [
+          "한국어"
+        ]
+      },
+      {
+        "label": "English",
+        "sub": [
+          "English"
+        ]
+      },
+      {
+        "label": "日本語",
+        "sub": [
+          "日本語"
+        ]
+      },
+      {
+        "label": "中文",
+        "sub": [
+          "中文"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "order": 1,
+        "top": 0,
+        "height": 900,
+        "bg": "#fdfaf5",
+        "title": "SINSA",
+        "titleSize": "18px",
+        "titleFont": "Belleza",
+        "buttons": [],
+        "images": 2,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 2,
+        "top": 900,
+        "height": 900,
+        "bg": "#fdfaf5",
+        "title": "13,000",
+        "titleSize": "150px",
+        "titleFont": "Belleza",
+        "buttons": [],
+        "images": 3,
+        "cards": 6,
+        "inputs": 0
+      },
+      {
+        "order": 3,
+        "top": 3240,
+        "height": 3600,
+        "bg": "#ffffff",
+        "title": "울쎄라피 프라임 × 써마지 FLX",
+        "titleSize": "30px",
+        "titleFont": "Belleza",
+        "buttons": [
+          "1.5mm",
+          "3.0mm",
+          "4.5mm"
+        ],
+        "images": 14,
+        "cards": 5,
+        "inputs": 0
+      },
+      {
+        "order": 4,
+        "top": 5940,
+        "height": 5400,
+        "bg": "#ffffff",
+        "title": "",
+        "titleSize": "",
+        "titleFont": "",
+        "buttons": [],
+        "images": 0,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 5,
+        "top": 11340,
+        "height": 1148,
+        "bg": "#ffffff",
+        "title": "더힐 피부과 전문의",
+        "titleSize": "40px",
+        "titleFont": "Belleza",
+        "buttons": [],
+        "images": 113,
+        "cards": 48,
+        "inputs": 0
+      },
+      {
+        "order": 6,
+        "top": 12488,
+        "height": 900,
+        "bg": "#fdfaf5",
+        "title": "The Heal WebBlog",
+        "titleSize": "28px",
+        "titleFont": "Belleza",
+        "buttons": [],
+        "images": 13,
+        "cards": 6,
+        "inputs": 0
+      },
+      {
+        "order": 7,
+        "top": 13838,
+        "height": 4391,
+        "bg": "#ffffff",
+        "title": "Precision Diagnosis",
+        "titleSize": "68px",
+        "titleFont": "Belleza",
+        "buttons": [],
+        "images": 3,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 8,
+        "top": 18228,
+        "height": 961,
+        "bg": "#cbb8a6",
+        "title": "당신의 아름다움이 시작되는 곳, 더힐피부과의원",
+        "titleSize": "40px",
+        "titleFont": "Belleza",
+        "buttons": [],
+        "images": 2,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 9,
+        "top": 19187,
+        "height": 866,
+        "bg": "#ffffff",
+        "title": "빠른 상담 신청",
+        "titleSize": "40px",
+        "titleFont": "Belleza",
+        "buttons": [
+          "상담 신청"
+        ],
+        "images": 4,
+        "cards": 0,
+        "inputs": 4
+      }
+    ],
+    "footer": {
+      "height": 706,
+      "bg": "#fdfaf5",
+      "has": {
+        "사업자등록번호": true,
+        "대표자": true,
+        "주소": true,
+        "전화": true,
+        "개인정보처리방침": true,
+        "이용약관": true,
+        "통신판매업": false,
+        "원격평생교육원": false
+      },
+      "links": [
+        "병원소개",
+        "비급여 진료안내",
+        "개인정보처리방침",
+        "이용약관",
+        "미성년자동의서 다운로드",
+        "02-541-9790"
+      ]
+    },
+    "colors": {
+      "text": [
+        "#f9f6ef ×96",
+        "#ffffff ×40",
+        "#67504b ×22",
+        "#3c281d ×19",
+        "#705642 ×14",
+        "#333333 ×14",
+        "#cbb8a6 ×6",
+        "#ff5227 ×4"
+      ],
+      "bg": [
+        "#fdfaf5 ×101",
+        "#7e5f4a ×6",
+        "#ffffff ×2",
+        "#f3dcc3 ×1",
+        "#3c281d ×1",
+        "#b19a87(0.5) ×1",
+        "#cbb8a6 ×1",
+        "#705642 ×1"
+      ],
+      "button": [
+        "#705642 ×1"
+      ]
+    },
+    "fonts": {
+      "all": [
+        "Belleza ×221"
+      ],
+      "heading": "Belleza",
+      "bodySize": [
+        "16px ×57",
+        "24px ×49",
+        "18px ×35",
+        "40px ×27"
+      ]
+    }
+  },
+  "name": "01_theheal",
+  "url": "https://www.thehealskin.co.kr/",
+  "scannedAt": "2026-12-24T12:00:59.022Z"
+}

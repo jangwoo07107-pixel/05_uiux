@@ -132,6 +132,18 @@
   --color-rust-800: #65250f;
   --color-rust-900: #431907;
 
+  /* 딥 플럼 (뷰티·프리미엄 클리닉). 근거: references/trends/color-guide.md */
+  --color-plum-50: #faf5f9;
+  --color-plum-100: #f3e8f1;
+  --color-plum-200: #e6cfe2;
+  --color-plum-300: #d3abcd;
+  --color-plum-400: #b57fac;
+  --color-plum-500: #8f5585;
+  --color-plum-600: #4a2545;
+  --color-plum-700: #3d1e39;
+  --color-plum-800: #30182d;
+  --color-plum-900: #1f0f1d;
+
   /* 따뜻한 회색 (주황·로즈처럼 따뜻한 브랜드와 짝) */
   --color-stone-50:  #fafaf8;
   --color-stone-100: #f4f3f0;
@@ -191,7 +203,7 @@
 }
 
 /* 따뜻한 회색으로 바꾸는 묶음 (주황·로즈 세트에서 사용) */
-[data-brand="orange"], [data-brand="rose"], [data-brand="rust"], [data-neutral="warm"] {
+[data-brand="orange"], [data-brand="rose"], [data-brand="rust"], [data-brand="plum"], [data-neutral="warm"] {
   --neutral-50:  var(--color-stone-50);
   --neutral-100: var(--color-stone-100);
   --neutral-200: var(--color-stone-200);
@@ -246,6 +258,13 @@
   --accent-50: var(--color-rust-100); --accent-100: var(--color-rust-200);
   --accent-500: var(--color-rust-500); --accent-600: var(--color-rust-600);
   --neutral-50: #fffbf5;
+}
+/* 세트 8. 딥 플럼: 뷰티·프리미엄 · 샴페인 골드는 선·장식에만 (--color-champagne) */
+[data-brand="plum"] {
+  --brand-50: var(--color-plum-50); --brand-100: var(--color-plum-100); --brand-200: var(--color-plum-200); --brand-300: var(--color-plum-300); --brand-400: var(--color-plum-400); --brand-500: var(--color-plum-500); --brand-600: var(--color-plum-600); --brand-700: var(--color-plum-700); --brand-800: var(--color-plum-800); --brand-900: var(--color-plum-900);
+  --accent-50: var(--color-plum-50); --accent-100: var(--color-plum-100);
+  --accent-500: var(--color-plum-500); --accent-600: var(--color-plum-600);
+  --neutral-50: #faf7f4;
 }
 /* 세트 6. 로즈 (감성): 뷰티, 패션, 라이프스타일 · 강조 보라 · 따뜻한 회색 */
 [data-brand="rose"] {

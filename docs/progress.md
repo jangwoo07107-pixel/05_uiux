@@ -72,6 +72,13 @@
 
 ## 변경 기록
 
+### 2026-12-24 (의료 · 뷰티 · 웰니스 업종 v1.0)
+
+- 관찰 5곳: 더힐피부과, 라피엘한의원, 아젤라힐, 어반베리어, 밀리레이어
+- `medical-beauty-homepage.md`·`-landing.md`, 가상 클리닉 `showcase\clinic-landing.html`, `plum` 색 세트
+- 히어로 `hero--booking`·`--mosaic`·`--person`
+- 남은 것: 웰니스, 예약 화면 관찰
+
 ### 2026-12-24 (커머스 색, 업종별 배치)
 
 - `references\trends\color-guide.md`(사용자 정리) 검토. `rust` 세트 추가, 업종별 팔레트 표를 `color-combinations.md`에

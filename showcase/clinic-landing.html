@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="ko" data-brand="plum" data-mmenu="combined">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>[예시] 피부과 예약 · 온결 클리닉</title>
+  <link rel="stylesheet" href="../guide/tokens/tokens.css">
+  <link rel="stylesheet" href="../guide/tokens/base.css">
+  <link rel="stylesheet" href="../guide/components/components.css">
+  <link rel="stylesheet" href="../guide/patterns/sections.css">
+  <link rel="stylesheet" href="../guide/components/motion.css">
+  <link rel="stylesheet" href="../guide/components/mobile-menu.css">
+  <script src="../guide/components/components.js" defer></script>
+  <script src="../guide/components/motion.js" defer></script>
+  <script src="../guide/components/mobile-menu.js" defer></script>
+  <style>
+    /* 예시 전용: 모바일 메뉴 고르기 */
+    .mmenu-picker { display: flex; flex-basis: 100%; align-items: center; gap: var(--space-2); }
+    .mmenu-picker .field__input { width: auto; }
+    @media (min-width: 1024px) { .mmenu-picker { display: none; } }
+  </style>
+</head>
+<!-- 디자인 가이드 적용 예시. 병원·의료진·비용·위치는 모두 가상이다. 순서: guide/patterns/industries/medical-beauty-landing.md -->
+<body class="has-cta-bar">
+  <a class="skip-link" href="#main">본문 바로가기</a>
+
+  <header class="site-header" data-progress>
+    <div class="container site-header__inner">
+      <a class="site-header__logo" href="#main">온결</a>
+      <div class="site-header__actions">
+        <span class="badge badge--neutral" style="align-self: center;">가상 예시 화면</span>
+        <button class="btn btn--ghost btn--sm" type="button" data-motion-toggle aria-pressed="false">효과 꺼짐</button>
+        <a class="btn btn--outline btn--md btn--hide-mobile" href="#apply">예약</a>
+        <button class="site-header__menu-btn mmenu-open" type="button" data-dialog-open="mmenu" aria-label="전체 메뉴 열기">
+          <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <dialog class="mmenu" id="mmenu" aria-label="전체 메뉴" data-dismissable>
+    <div class="mmenu__head">
+      <button class="btn btn--ghost btn--md" type="button" data-mmenu-back hidden>‹ 뒤로</button>
+      <strong class="mmenu__title">메뉴</strong>
+      <button class="btn btn--ghost btn--md" type="button" data-dialog-close>닫기</button>
+    </div>
+    <nav aria-label="모바일 메뉴">
+      <ul class="mmenu__groups">
+        <li><button class="mmenu__group" type="button">진료</button><ul class="mmenu__sub"><li><a href="#concerns">고민별 진료</a></li><li><a href="#price">비용</a></li><li><a href="#doctors">의료진</a></li></ul></li>
+        <li><button class="mmenu__group" type="button">방문</button><ul class="mmenu__sub"><li><a href="#visit">방문 절차</a></li><li><a href="#location">오시는 길</a></li><li><a href="#faq">자주 묻는 질문</a></li><li><a href="#apply">예약</a></li></ul></li>
+      </ul>
+    </nav>
+  </dialog>
+
+  <nav class="tabbar" aria-label="아래 주 메뉴">
+    <a href="#price"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16M4 12h16M4 19h10"/></svg>비용</a>
+    <a href="#doctors" data-only="tabbar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 20c1-4 4-5 8-5s7 1 8 5"/></svg>의료진</a>
+    <a href="#concerns"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18v10H3zM12 14.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg>진료</a>
+    <a href="#location"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"/></svg>위치</a>
+    <button type="button" data-only="combined" data-dialog-open="mmenu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>전체</button>
+    <a class="tabbar__cta" href="#apply"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>예약</a>
+  </nav>
+
+  <main id="main" data-cards="lift">
+    <div class="container" role="group" aria-label="히어로 스타일 비교 (예시 전용)" style="display: flex; flex-wrap: wrap; gap: var(--space-2); align-items: center; padding-block: var(--space-3);">
+      <span class="text-subdued">히어로 스타일</span>
+      <button class="btn btn--sm btn--soft" type="button" data-hero="hero--booking" aria-pressed="true">예약창</button>
+      <button class="btn btn--sm btn--ghost" type="button" data-hero="hero--mosaic" aria-pressed="false">사진 모자이크</button>
+      <button class="btn btn--sm btn--ghost" type="button" data-hero="hero--person" aria-pressed="false">대표 인물</button>
+      <label class="mmenu-picker"><span class="text-subdued">모바일 메뉴</span>
+        <select class="field__input" data-mmenu-select>
+          <option value="slide">슬라이드</option><option value="full">풀스크린</option><option value="dropdown">드롭다운</option><option value="accordion">아코디언</option><option value="drill">드릴 메뉴</option><option value="tabbar">하단 탭바</option><option value="combined" selected>복합형</option>
+        </select>
+      </label>
+    </div>
+
+    <section class="hero hero--booking" id="top" aria-labelledby="h-hero">
+      <div class="container hero__inner">
+        <div class="hero__copy" data-enter>
+          <p class="section-heading__eyebrow">피부과 진료 · 온결역 2번 출구 3분 (가상)</p>
+          <h1 class="hero__title" id="h-hero">충분히 듣고<br>설명한 뒤 진료합니다</h1>
+          <p class="hero__desc">여드름, 색소, 민감 피부를 진료합니다. 필요한 것과 비용을 먼저 말씀드립니다.</p>
+          <div class="btn-group btn-group--stack-mobile">
+            <a class="btn btn--solid btn--xl" href="#apply">예약 신청 <span class="btn__arrow" aria-hidden="true"></span></a>
+            <a class="btn btn--soft btn--xl" href="tel:000-0000-0000">전화하기</a>
+          </div>
+        </div>
+        <figure class="hero__media" hidden></figure>
+        <div class="hero__book" role="group" aria-label="빠른 예약">
+          <label class="field"><span class="field__label">상담할 고민</span><select class="field__input field__input--xl" id="b-what"><option>여드름</option><option>색소</option><option>건조·민감</option></select></label>
+          <label class="field"><span class="field__label">원하는 날짜</span><input class="field__input field__input--xl" id="b-date" type="date"></label>
+          <a class="btn btn--solid btn--xl" id="b-go" href="#apply">이어서 예약 <span class="btn__arrow" aria-hidden="true"></span></a>
+        </div>
+        <div class="hero__mosaic" data-reveal="stagger">
+          <img src="clinic-room1.svg" alt="대기 공간 그림"><img src="clinic-room2.svg" alt="상담실 그림"><img src="clinic-room3.svg" alt="진료실 그림">
+        </div>
+        <figure class="hero__person"><img src="clinic-doctor1.svg" alt="대표원장 그림"><figcaption><strong>이온결 대표원장 (가상)</strong><br>피부과 전문의 · 평일 진료</figcaption></figure>
+        <aside class="summary" aria-label="진료 한눈에 보기">
+          <dl class="summary__list">
+            <dt>평일</dt><dd>10:00~19:00</dd>
+            <dt>토요일</dt><dd>10:00~14:00</dd>
+            <dt>휴진</dt><dd>일요일·공휴일</dd>
+            <dt>전화</dt><dd>000-0000-0000</dd>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <nav class="page-nav" aria-label="페이지 안 메뉴">
+      <ul class="container">
+        <li><a href="#concerns">고민별 진료</a></li>
+        <li><a href="#price">비용</a></li>
+        <li><a href="#doctors">의료진</a></li>
+        <li><a href="#visit">방문 절차</a></li>
+        <li><a href="#location">오시는 길</a></li>
+        <li><a href="#faq">자주 묻는 질문</a></li>
+      </ul>
+    </nav>
+
+    <section class="section" id="concerns" aria-labelledby="h-concerns">
+      <div class="container container--narrow">
+        <div class="section-heading" data-reveal><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3s6 6.500 6 11a6 6 0 0 1-12 0c0-4.500 6-11 6-11z"/></svg></span><h2 class="section-heading__title" id="h-concerns">어떤 고민으로 오시나요</h2></div>
+        <div class="tabs" role="tablist" aria-label="고민 고르기">
+          <button class="tabs__tab" type="button" role="tab" id="t1" aria-controls="p-t1" aria-selected="true"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3s6 6.500 6 11a6 6 0 0 1-12 0c0-4.500 6-11 6-11z"/></svg>여드름</button>
+          <button class="tabs__tab" type="button" role="tab" id="t2" aria-controls="p-t2" aria-selected="false"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM12 3v2M12 19v2M3 12h2M19 12h2M6 6l1 1M17 17l1 1M18 6l-1 1M7 17l-1 1"/></svg>색소</button>
+          <button class="tabs__tab" type="button" role="tab" id="t3" aria-controls="p-t3" aria-selected="false"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19C5 9 11 5 20 5c0 9-4 14-12 14zM5 19c3-5 6-7 9-8"/></svg>건조·민감</button>
+        </div>
+        <div class="tab-panel" id="p-t1" role="tabpanel" aria-labelledby="t1"><h3 class="card__title">여드름로 오시면</h3><p class="card__text">언제부터 어디에 생겼는지, 지금 쓰는 약과 화장품을 확인합니다.</p><p class="card__text">진행: 진찰 → 필요하면 검사 → 치료 방법과 비용 설명</p></div>
+        <div class="tab-panel" id="p-t2" role="tabpanel" aria-labelledby="t2" hidden><h3 class="card__title">색소로 오시면</h3><p class="card__text">기미·잡티는 종류에 따라 방법이 다릅니다. 먼저 구분합니다.</p><p class="card__text">진행: 확대 진단 → 종류 설명 → 관리 계획과 주의점</p></div>
+        <div class="tab-panel" id="p-t3" role="tabpanel" aria-labelledby="t3" hidden><h3 class="card__title">건조·민감로 오시면</h3><p class="card__text">자극이 되는 습관과 성분을 함께 찾습니다.</p><p class="card__text">진행: 문진 → 피부 상태 확인 → 생활 관리 안내</p></div>
+        <p class="source-note">증상과 피부 상태에 따라 결과와 방법이 다르며, 치료에는 부작용이 있을 수 있습니다. 진찰 후 안내합니다.</p>
+      </div>
+    </section>
+    <section class="section section--subdued" id="price" aria-labelledby="h-price">
+      <div class="container container--narrow">
+        <div class="section-heading" data-reveal><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4zM8 10l1.500 4L12 10l2.500 4L16 10M7 12h10"/></svg></span><h2 class="section-heading__title" id="h-price">비급여 비용 안내</h2><p class="section-heading__desc">진찰 후 필요한 항목만 안내합니다.</p></div>
+        <div class="table-scroll" tabindex="0" role="region" aria-label="비용 표">
+          <table class="table">
+            <thead><tr><th scope="col">항목</th><th scope="col">금액</th><th scope="col">비고</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">피부 확대 진단</th><td>20,000원</td><td>진료비 별도</td></tr>
+              <tr><th scope="row">여드름 관리</th><td>60,000원</td><td>1회</td></tr>
+              <tr><th scope="row">색소 레이저</th><td>80,000~150,000원</td><td>범위에 따라 다름</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="source-note">2026년 12월 기준의 가상 금액입니다. 건강보험이 적용되는 진료는 따로 계산합니다.</p>
+      </div>
+    </section>
+    <section class="section" id="doctors" aria-labelledby="h-doctors">
+      <div class="container">
+        <div class="sidehead"><div class="section-heading" data-reveal><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 20c1-4 4-5 8-5s7 1 8 5"/></svg></span><h2 class="section-heading__title" id="h-doctors">의료진</h2></div><ul class="people">
+          <li><img src="clinic-doctor1.svg" alt=""><div><h3 class="card__title">이온결 대표원장 (가상)</h3><p class="card__eyebrow">피부과 전문의</p><ul class="checklist"><li>진료 분야: 여드름, 민감 피부</li><li>진료: 월·화·목·금</li></ul></div></li>
+          <li><img src="clinic-doctor2.svg" alt=""><div><h3 class="card__title">박다온 원장 (가상)</h3><p class="card__eyebrow">피부과 전문의</p><ul class="checklist"><li>진료 분야: 색소</li><li>진료: 수·토</li></ul></div></li>
+        </ul></div>
+      </div>
+    </section>
+    <section class="section section--subdued" id="visit" aria-labelledby="h-visit">
+      <div class="container container--narrow">
+        <div class="section-heading" data-reveal><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19h5v-5h5V9h6"/></svg></span><h2 class="section-heading__title" id="h-visit">방문하면 이렇게 진행됩니다</h2></div>
+        <ol class="timeline" data-reveal="stagger">
+          <li><strong>1. 예약</strong><div><h3 class="card__title">신청 후 확인 전화</h3><p class="card__text">영업일 안에 시간을 확정합니다.</p></div></li>
+          <li><strong>2. 접수</strong><div><h3 class="card__title">신분 확인</h3><p class="card__text">신분증을 가져오세요.</p></div></li>
+          <li><strong>3. 진찰</strong><div><h3 class="card__title">듣고 살펴봅니다</h3><p class="card__text">방법, 주의점, 비용을 설명합니다.</p></div></li>
+          <li><strong>4. 결정</strong><div><h3 class="card__title">동의한 것만 진행</h3><p class="card__text">그날 결정하지 않으셔도 됩니다.</p></div></li>
+        </ol>
+      </div>
+    </section>
+    <section class="section" id="location" aria-labelledby="h-location">
+      <div class="container">
+        <div class="split"><div><div class="section-heading" data-reveal><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 7v5l3 2"/></svg></span><h2 class="section-heading__title" id="h-location">진료시간과 오시는 길</h2></div>
+          <dl class="summary__list"><dt>평일</dt><dd>10:00~19:00 (점심 13:00~14:00)</dd><dt>토요일</dt><dd>10:00~14:00</dd><dt>휴진</dt><dd>일요일·공휴일</dd><dt>주소</dt><dd>가상시 온결로 1, 3층</dd><dt>교통</dt><dd>온결역 2번 출구에서 걸어서 3분</dd><dt>전화</dt><dd><a href="tel:000-0000-0000">000-0000-0000</a></dd></dl></div>
+          <img class="split__media" src="clinic-map.svg" alt="온결역 근처 약도 (가상)"></div>
+      </div>
+    </section>
+    <section class="section section--subdued" id="faq" aria-labelledby="h-faq">
+      <div class="container container--narrow">
+        <div class="section-heading" data-reveal><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM9.500 9.500a2.500 2.500 0 1 1 3.500 2.300c-.800.400-1 1-1 1.700M12 17v.5"/></svg></span><h2 class="section-heading__title" id="h-faq">자주 묻는 질문</h2></div>
+        <div class="accordion">
+          <details class="accordion__item" name="faq"><summary>예약 없이 가도 되나요?</summary><div class="accordion__body">가능하지만 예약하신 분을 먼저 안내합니다.</div></details>
+          <details class="accordion__item" name="faq"><summary>처음 방문할 때 준비할 것이 있나요?</summary><div class="accordion__body">신분증을 가져오세요. 복용 중인 약 이름을 알려 주시면 좋습니다.</div></details>
+          <details class="accordion__item" name="faq"><summary>비용은 언제 알 수 있나요?</summary><div class="accordion__body">진찰 후 필요한 항목과 금액을 먼저 설명하고, 동의하신 것만 진행합니다.</div></details>
+          <details class="accordion__item" name="faq"><summary>주차할 수 있나요?</summary><div class="accordion__body">건물 지하 주차장을 1시간 무료로 이용합니다 (가상 안내).</div></details>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="apply" aria-labelledby="h-apply">
+      <div class="container contact">
+        <div class="section-heading" style="margin-bottom: 0;">
+          <span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4zM4 7l8 6 8-6"/></svg></span><p class="section-heading__eyebrow">예약 신청</p>
+          <h2 class="section-heading__title" id="h-apply">원하는 시간에 예약하세요</h2>
+          <p class="section-heading__desc">확인 전화로 시간을 확정합니다. 증상을 자세히 적지 않으셔도 됩니다.</p>
+          <p>전화 상담 <a href="tel:000-0000-0000">000-0000-0000</a> (평일 10:00~18:00, 가상 번호)</p>
+        </div>
+        <form class="contact__form" id="apply-form" method="post" action="" data-validate>
+          <div class="field">
+            <label class="field__label" for="a-name">이름</label>
+            <input class="field__input field__input--xl" id="a-name" name="name" autocomplete="name" required data-error="이름을 입력해 주세요.">
+            <p class="field__error" id="a-name-err" hidden></p>
+          </div>
+          <div class="field">
+            <label class="field__label" for="a-phone">연락처</label>
+            <input class="field__input field__input--xl" id="a-phone" name="phone" type="tel" autocomplete="tel" inputmode="numeric" required pattern="[0-9\- ]{9,13}" data-error="숫자로 입력해 주세요. 예: 010-1234-5678">
+            <p class="field__error" id="a-phone-err" hidden></p>
+          </div>
+          <div class="field">
+            <label class="field__label" for="a-work">원하는 날짜와 상담할 고민 <span class="text-subdued">(선택)</span></label>
+            <textarea class="field__input" id="a-work" name="work"></textarea>
+          </div>
+          <div class="field">
+            <label class="check"><input type="checkbox" id="a-agree" name="agree" required data-error="동의해야 신청할 수 있습니다."> 개인정보 수집·이용에 동의합니다 (필수)</label>
+            <p class="field__error" id="a-agree-err" hidden></p>
+            <p class="field__help">수집 항목: 이름, 연락처 · 목적: 예약 확인 · 보관: 진료일 후 3개월. 동의하지 않을 수 있으며, 그 경우 신청이 어렵습니다.</p>
+          </div>
+          <div class="field">
+            <label class="check"><input type="checkbox" id="a-health" name="health" data-error="동의해야 신청할 수 있습니다."> 건강 정보(상담할 고민) 수집·이용에 동의합니다 (고민을 적은 경우 필수)</label>
+            <p class="field__error" id="a-health-err" hidden></p>
+            <p class="field__help">민감정보입니다. 목적: 예약 준비 · 보관: 진료일 후 3개월. 고민을 적지 않고 전화로 예약하셔도 됩니다.</p>
+          </div>
+          <button class="btn btn--solid btn--xl btn--block" type="submit">예약 신청하기</button>
+          <div class="alert alert--info" id="apply-note" role="status" hidden>예시 화면이라 입력한 내용은 전송되지 않았습니다.</div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__top">
+        <div class="site-footer__brand">
+          <a class="site-header__logo" href="#main">온결</a>
+          <p>디자인 가이드 적용을 보여 주는 <strong>가상 의원</strong>입니다. 의료진, 비용, 위치, 연락처는 모두 지어낸 것입니다.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <aside class="cta-bar" aria-label="예약 바로가기" data-show-after="#top">
+    <div class="container cta-bar__inner">
+      <p class="cta-bar__text">온결 · 평일 19시까지</p>
+      <a class="btn btn--solid" href="#apply">예약</a>
+    </div>
+  </aside>
+
+  <script>
+    // 건강 정보를 적은 경우에만 동의를 요구한다 (검사보다 먼저 실행되도록 capture).
+    document.addEventListener('submit', () => { document.getElementById('a-health').required = !!document.getElementById('a-work').value.trim(); }, true);
+    // 예시 화면: 빠른 예약에서 고른 값을 신청서에 옮긴다.
+    document.getElementById('b-go').addEventListener('click', () => {
+      document.getElementById('a-work').value = [document.getElementById('b-what').value, document.getElementById('b-date').value].filter(Boolean).join(' · ');
+    });
+
+    // 예시 화면: 히어로 3가지 비교. 주소 뒤에 ?hero=mosaic 또는 ?hero=person 로도 연다.
+    (() => {
+      const hero = document.getElementById('top');
+      const buttons = [...document.querySelectorAll('[data-hero]')];
+      const show = (name) => {
+        hero.className = ('hero ' + name).trim();
+        buttons.forEach((b) => {
+          const on = b.dataset.hero === name;
+          b.setAttribute('aria-pressed', String(on));
+          b.classList.toggle('btn--soft', on);
+          b.classList.toggle('btn--ghost', !on);
+        });
+      };
+      buttons.forEach((b) => b.addEventListener('click', () => show(b.dataset.hero)));
+      const asked = 'hero--' + new URLSearchParams(location.search).get('hero');
+      if (buttons.some((b) => b.dataset.hero === asked)) show(asked);
+    })();
+
+    // 예시 화면: 검사를 통과해도 전송하지 않는다.
+    document.addEventListener('DOMContentLoaded', () => {
+      document.getElementById('apply-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        document.getElementById('apply-note').hidden = false;
+      });
+    });
+  </script>
+</body>
+</html>
