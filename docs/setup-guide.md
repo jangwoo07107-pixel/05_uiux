@@ -58,6 +58,8 @@ npm install
 |---|---|---|
 | `tools\check-contrast.js` | 색상표의 흰 배경 대비 검사 (500단계 3:1, 600단계 이상 4.5:1) | `node tools\check-contrast.js` 또는 `node tools\check-contrast.js 검사할파일.css` |
 | `tools\section-scan.js` | 업종별 사이트의 메뉴·섹션·색·글꼴 분석 + 캡처 | `node tools\section-scan.js <저장폴더> <이름> <주소>` |
+| `tools\check-a11y.js` | 접근성 자동 검사 + 가로 넘침 + 콘솔 오류 (axe-core) | `node tools\check-a11y.js showcase\index.html` |
+| `tools\new-project.js` | 새 프로젝트 시작 파일 만들기 | `node tools\new-project.js <만들 폴더>` |
 | `showcase\index.html` | 디자인 가이드 견본 페이지 | VS Code에서 파일 우클릭 → **Open with Live Server** |
 | `showcase\fonts.html` | 무료 웹폰트 13종 견본 (불러오기 상태 표시) | 위와 같음 |
 | `showcase\colors.html` | 브랜드 세트 6가지와 배경 조합 패턴 견본 | 위와 같음 |

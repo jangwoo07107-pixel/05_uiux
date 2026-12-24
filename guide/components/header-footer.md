@@ -14,7 +14,7 @@
     <div class="site-header__actions">
       <a class="btn btn--ghost btn--md btn--hide-mobile" href="/login">로그인</a>
       <a class="btn btn--solid btn--md" href="/apply">상담 신청</a>
-      <button class="site-header__menu-btn" type="button" aria-label="전체 메뉴 열기">☰</button>
+      <button class="site-header__menu-btn" type="button" data-dialog-open="menu" aria-label="전체 메뉴 열기">☰</button>
     </div>
   </div>
 </header>
@@ -34,7 +34,7 @@
 규칙
 - 언어 선택에 국기를 쓰지 않습니다. "English", "한국어"처럼 글로 씁니다 (KRDS).
 - 햄버거처럼 아이콘만 있는 버튼에는 `aria-label`을 넣습니다.
-- 햄버거 메뉴를 펼치는 동작(JavaScript)은 프로젝트마다 만듭니다. (가이드에는 모양만 있음)
+- 햄버거를 누르면 열리는 서랍 메뉴는 `interactive.md` "모바일 메뉴"를 씁니다.
 
 ## 푸터
 ```html

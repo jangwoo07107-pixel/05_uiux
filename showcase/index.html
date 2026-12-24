@@ -8,6 +8,7 @@
   <link rel="stylesheet" href="../guide/tokens/tokens.css">
   <link rel="stylesheet" href="../guide/tokens/base.css">
   <link rel="stylesheet" href="../guide/components/components.css">
+  <script src="../guide/components/components.js" defer></script>
   <style>
     /* 쇼케이스 페이지 전용 (가이드에는 포함되지 않음) */
     .sc-nav { display: flex; flex-wrap: wrap; gap: var(--space-1); }
@@ -44,7 +45,7 @@
   <a class="skip-link" href="#main">본문 바로가기</a>
 
   <!-- 브랜드 바꾸기 (B안 구조 시연) -->
-  <div class="sc-brand-bar">
+  <aside class="sc-brand-bar" aria-label="견본 브랜드 바꾸기">
     <div class="container sc-row">
       <span>브랜드 색 바꿔 보기:</span>
       <button class="btn btn--sm btn--outline" type="button" data-set-brand="">파랑 (기본)</button>
@@ -56,7 +57,7 @@
       <a class="btn btn--sm btn--ghost" href="colors.html">세트 한눈에 비교 <span class="btn__arrow" aria-hidden="true"></span></a>
       <span class="text-caption">버튼을 누르면 <code>&lt;html data-brand="…"&gt;</code>만 바뀌고 페이지 전체 색이 따라 바뀝니다.</span>
     </div>
-  </div>
+  </aside>
 
   <header class="site-header">
     <div class="container site-header__inner">
@@ -73,12 +74,17 @@
       <div class="site-header__actions">
         <a class="btn btn--ghost btn--md btn--hide-mobile" href="#">로그인</a>
         <a class="btn btn--solid btn--md" href="#">상담 신청</a>
-        <button class="site-header__menu-btn" type="button" aria-label="전체 메뉴 열기">
+        <button class="site-header__menu-btn" type="button" data-dialog-open="menu" aria-label="전체 메뉴 열기">
           <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
         </button>
       </div>
     </div>
   </header>
+
+  <dialog class="drawer" id="menu" aria-label="전체 메뉴" data-dismissable>
+    <div class="drawer__header"><strong>메뉴</strong><button class="btn btn--ghost btn--md" type="button" data-dialog-close>닫기</button></div>
+    <nav class="drawer__nav" aria-label="모바일 주 메뉴"><a href="#color">색상</a><a href="#type">글자</a><a href="#space">여백</a><a href="#button">버튼</a><a href="#input">입력창</a><a href="#interactive">동작 부품</a></nav>
+  </dialog>
 
   <main id="main">
     <!-- 히어로 예시 -->
@@ -262,6 +268,54 @@
       </div>
     </section>
 
+    <!-- 7. 동작 부품 -->
+    <section class="section section--subdued" id="interactive">
+      <div class="container">
+        <h2 class="sc-title">7. 동작 부품</h2>
+        <p class="sc-desc">HTML 속성만 붙이면 동작합니다 (components.js). 키보드로도 눌러 보세요. 전체 페이지 예시는 <a href="../guide/starter/landing.html">랜딩 시작 화면</a>.</p>
+        <div class="sc-block">
+          <p class="sc-label">탭</p>
+          <div class="tabs" role="tablist" aria-label="예시 탭">
+            <button class="tabs__tab" type="button" role="tab" id="t1" aria-controls="p1" aria-selected="true">개요</button>
+            <button class="tabs__tab" type="button" role="tab" id="t2" aria-controls="p2">비용</button>
+          </div>
+          <div class="tab-panel" id="p1" role="tabpanel" aria-labelledby="t1">개요 내용입니다. 좌우 화살표 키로 이동합니다.</div>
+          <div class="tab-panel" id="p2" role="tabpanel" aria-labelledby="t2" hidden>비용 내용입니다.</div>
+        </div>
+        <div class="sc-block">
+          <p class="sc-label">펼치기</p>
+          <div class="accordion">
+            <details class="accordion__item" name="demo"><summary>첫 번째 질문</summary><div class="accordion__body">하나를 열면 다른 것은 닫힙니다.</div></details>
+            <details class="accordion__item" name="demo"><summary>두 번째 질문</summary><div class="accordion__body">답입니다.</div></details>
+          </div>
+        </div>
+        <div class="sc-block">
+          <p class="sc-label">모달 · 토스트</p>
+          <div class="sc-row">
+            <button class="btn btn--outline" type="button" data-dialog-open="demo-modal">모달 열기</button>
+            <button class="btn btn--ghost" type="button" data-toast="저장됨">토스트 보기</button>
+          </div>
+        </div>
+        <div class="sc-block">
+          <p class="sc-label">알림 · 파일 올리기</p>
+          <div class="alert alert--info"><div class="alert__body"><p class="alert__title">안내</p><p>접수 마감은 평일 18시입니다.</p></div></div>
+          <div class="field" style="margin-top: var(--space-4)">
+            <label class="field__label" for="f-file">첨부 파일</label>
+            <input class="field__file" id="f-file" type="file" aria-describedby="f-file-help">
+            <p class="field__help" id="f-file-help">PDF·JPG, 10MB 이하</p>
+          </div>
+        </div>
+        <div class="sc-block">
+          <p class="sc-label">표 · 이동 경로 · 페이지 나누기</p>
+          <ol class="breadcrumb"><li><a href="#interactive">홈</a></li><li aria-current="page">공지</li></ol>
+          <div class="table-scroll" tabindex="0" role="region" aria-label="일정 표">
+            <table class="table"><thead><tr><th scope="col">과정</th><th scope="col">개강</th></tr></thead><tbody><tr><td>기초반</td><td>2027-03-02</td></tr><tr><td>심화반</td><td>2027-04-06</td></tr></tbody></table>
+          </div>
+          <nav class="pagination" aria-label="페이지"><span>12건 중 1–10</span><ul class="pagination__pages" role="list"><li><span aria-current="page">1</span></li><li><a href="#interactive">2</a></li></ul></nav>
+        </div>
+      </div>
+    </section>
+
     <!-- 마지막 CTA 예시 -->
     <section class="section section--inverse">
       <div class="container">
@@ -301,6 +355,12 @@
     </div>
   </footer>
 
+  <dialog class="modal" id="demo-modal" aria-labelledby="demo-modal-title" data-dismissable>
+    <div class="modal__header"><h2 id="demo-modal-title" class="text-body-lg">모달 예시</h2></div>
+    <div class="modal__body"><p>Esc 키, 취소 버튼, 바깥 누르기로 닫힙니다.</p></div>
+    <div class="modal__footer"><button class="btn btn--outline btn--md" type="button" data-dialog-close>취소</button><button class="btn btn--solid btn--md" type="button" data-dialog-close data-toast="확인됨">확인</button></div>
+  </dialog>
+
   <script>
     // ---------- 대비 계산 ----------
     const lum = (rgb) => rgb.map((v) => v / 255).map((v) => (v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4)))
@@ -317,7 +377,7 @@
       document.getElementById('palettes').innerHTML = palettes.map((p) => `
         <div class="sc-palette"><span class="sc-palette__name">${p}</span>${steps.map((s) => {
           const c = resolve(`--color-${p}-${s}`); const r = ratio(c, 'rgb(255,255,255)');
-          const fg = r >= 4.5 ? '#fff' : '#141b26';
+          const fg = r >= ratio(c, 'rgb(0,0,0)') ? '#fff' : '#000';   // 흰색·검정 중 대비가 큰 쪽
           return `<div class="sc-swatch" style="background:${c};color:${fg}"><b>${s}</b><span>${raw(`--color-${p}-${s}`)}<br>${r.toFixed(2)}</span></div>`;
         }).join('')}</div>`).join('');
     }

@@ -1,6 +1,7 @@
 /* ==========================================================================
    관리자 부품 (admin.css)  ·  tokens.css → base.css → components.css 다음에 불러온다
    <html lang="ko" data-app="admin"> 에서 사용. 2층 의미 이름과 --admin-* 만 쓴다.
+   모달·탭·알림·토스트·이동 경로·페이지 나누기는 components.css에 있다 (홈페이지와 공통).
    설명과 규칙: guide/admin/README.md, components.md, patterns/screens.md
    ========================================================================== */
 
@@ -112,9 +113,10 @@
   .admin { grid-template-columns: 1fr; grid-template-areas: "top" "main"; }
   .admin-sidebar {
     position: fixed; left: 0; top: var(--admin-topbar); bottom: 0; width: 280px; height: auto; z-index: var(--z-dropdown);
-    transform: translateX(-100%); transition: transform var(--duration) var(--ease); box-shadow: var(--shadow-lg);
+    transform: translateX(-100%); visibility: hidden;   /* 닫힌 메뉴에 Tab이 들어가지 않게 */
+    transition: transform var(--duration) var(--ease), visibility var(--duration); box-shadow: var(--shadow-lg);
   }
-  .admin[data-menu-open="true"] .admin-sidebar { transform: none; }
+  .admin[data-menu-open="true"] .admin-sidebar { transform: none; visibility: visible; }
   .admin[data-menu-open="true"]::after { content: ""; position: fixed; inset: var(--admin-topbar) 0 0 0; background: var(--bg-dim); z-index: calc(var(--z-dropdown) - 1); }
   .admin-topbar__search { display: none; }
   .admin-main { padding: var(--space-4); }
@@ -132,10 +134,6 @@
 .page-header__title { display: flex; align-items: center; gap: var(--space-2); flex-wrap: wrap; }
 .page-header__desc { color: var(--text-subdued); font-size: var(--admin-font-size-sm); }
 .page-header__actions { margin-left: auto; display: flex; flex-wrap: wrap; gap: var(--space-2); }
-.breadcrumb { display: flex; gap: var(--space-1); font-size: var(--admin-font-size-sm); color: var(--text-subdued); list-style: none; margin: 0; padding: 0; }
-.breadcrumb li + li::before { content: "/"; margin-right: var(--space-1); color: var(--text-disabled); }
-.breadcrumb a { color: var(--text-subdued); text-decoration: none; }
-.breadcrumb a:hover { color: var(--text-solid); text-decoration: underline; }
 
 /* 페이지 배치 */
 .page-grid { display: grid; gap: var(--admin-gap); }
@@ -182,7 +180,7 @@
 
 
 /* ==========================================================================
-   5. 표 도구줄 + 데이터 표 + 페이지 나누기
+   5. 표 도구줄 + 데이터 표
    도구줄·일괄 처리 막대·페이지 나누기는 표 줄과 같은 높이 (Carbon)
    ========================================================================== */
 .table-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2); min-height: calc(var(--admin-row) + 16px); padding: var(--space-2) var(--admin-card-padding); }
@@ -211,13 +209,8 @@
 .data-table .sub { display: block; font-size: var(--admin-font-size-sm); color: var(--text-subdued); font-weight: var(--font-weight-regular); }
 .sort-btn { display: inline-flex; align-items: center; gap: 4px; border: 0; background: none; padding: 0; color: inherit; font: inherit; cursor: pointer; }
 .sort-btn:hover { color: var(--text-solid); }
-.sort-btn[aria-sort] { color: var(--text-solid); }
+th[aria-sort] .sort-btn { color: var(--text-solid); }
 
-.pagination { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-2); min-height: calc(var(--admin-row) + 8px); padding: var(--space-2) var(--admin-card-padding); font-size: var(--admin-font-size-sm); color: var(--text-subdued); }
-.pagination__pages { display: flex; gap: 2px; list-style: none; margin: 0; padding: 0; }
-.pagination__pages a, .pagination__pages span { display: inline-grid; place-items: center; min-width: var(--admin-control-sm); height: var(--admin-control-sm); padding: 0 6px; border-radius: var(--radius-md); color: var(--text-soft); text-decoration: none; }
-.pagination__pages a:hover { background: var(--action-ghost-hover); }
-.pagination__pages [aria-current="page"] { background: var(--action-solid); color: var(--text-on-solid); font-weight: var(--font-weight-semibold); }
 
 
 /* ==========================================================================
@@ -232,32 +225,7 @@
 
 
 /* ==========================================================================
-   7. 알림 배너 (alert): 페이지·패널 위. 색 + 아이콘 + 글 (KRDS·Polaris)
-   ========================================================================== */
-.alert { display: flex; gap: var(--space-3); padding: var(--space-3) var(--space-4); border-radius: var(--radius-md); border: var(--border-width) solid; font-size: var(--admin-font-size); }
-.alert__icon { flex: none; width: 20px; height: 20px; margin-top: 1px; }
-.alert__body { flex: 1; min-width: 0; display: grid; gap: 2px; }
-.alert__title { font-weight: var(--font-weight-semibold); color: var(--text-solid); }
-.alert__actions { display: flex; gap: var(--space-2); margin-top: var(--space-2); }
-.alert__close { flex: none; border: 0; background: none; cursor: pointer; color: var(--text-subdued); width: 28px; height: 28px; border-radius: var(--radius-sm); }
-.alert__close:hover { background: var(--action-ghost-hover); }
-.alert--info    { background: var(--info-bg);    border-color: var(--info-border);    color: var(--info-text); }
-.alert--success { background: var(--success-bg); border-color: var(--success-border); color: var(--success-text); }
-.alert--warning { background: var(--warning-bg); border-color: var(--warning-border); color: var(--warning-text); }
-.alert--danger  { background: var(--danger-bg);  border-color: var(--danger-border);  color: var(--danger-text); }
-
-
-/* ==========================================================================
-   8. 토스트 (toast): 위쪽 가운데, 3초, 짧은 완료 확인. 오류에는 쓰지 않음
-   <div class="toast-region" role="status" aria-live="polite"></div>
-   ========================================================================== */
-.toast-region { position: fixed; top: calc(var(--admin-topbar) + var(--space-3)); left: 50%; transform: translateX(-50%); z-index: var(--z-modal); display: grid; gap: var(--space-2); pointer-events: none; }
-.toast { display: inline-flex; align-items: center; gap: var(--space-2); padding: var(--space-2) var(--space-4); border-radius: var(--radius-md); background: var(--bg-inverse); color: var(--text-on-solid); font-weight: var(--font-weight-semibold); box-shadow: var(--shadow-lg); animation: toast-in var(--duration) var(--ease); pointer-events: auto; }
-@keyframes toast-in { from { opacity: 0; transform: translateY(-8px); } }
-
-
-/* ==========================================================================
-   9. 저장 막대 (save bar): 바뀐 내용이 있을 때만 위에 나타남 (Polaris)
+   7. 저장 막대 (save bar): 바뀐 내용이 있을 때만 위에 나타남 (Polaris)
    ========================================================================== */
 .save-bar { position: sticky; top: var(--admin-topbar); z-index: calc(var(--z-header) - 1); display: none; align-items: center; gap: var(--space-3); padding: var(--space-2) var(--space-4); margin: calc(var(--space-6) * -1) calc(var(--space-6) * -1) var(--space-5); background: var(--bg-inverse); color: var(--text-on-solid); }
 .save-bar[data-visible="true"] { display: flex; }
@@ -269,31 +237,7 @@
 
 
 /* ==========================================================================
-   10. 모달 (dialog): 짧은 결정·확인만. 모달 안에서 모달 금지
-   <dialog class="modal">…</dialog>
-   ========================================================================== */
-.modal { border: 0; padding: 0; border-radius: var(--radius-xl); box-shadow: var(--shadow-xl); width: min(480px, calc(100vw - 32px)); color: var(--text-soft); }
-.modal::backdrop { background: var(--bg-dim); }
-.modal__header { padding: var(--space-5) var(--space-5) 0; }
-.modal__body { padding: var(--space-3) var(--space-5) var(--space-5); }
-.modal__footer { display: flex; justify-content: flex-end; gap: var(--space-2); padding: var(--space-3) var(--space-5); border-top: var(--border-width) solid var(--border-subtle); background: var(--bg-subdued); }
-
-/* 위험 버튼 (삭제) */
-.btn--danger { --btn-bg: var(--danger-solid); --btn-color: var(--text-on-solid); }
-.btn--danger:hover { --btn-bg: var(--danger-solid-hover); }
-
-
-/* ==========================================================================
-   11. 탭: 탭 아래만 바뀜, 두 줄로 넘어가지 않게 (Polaris)
-   ========================================================================== */
-.tabs { display: flex; gap: var(--space-1); border-bottom: var(--border-width) solid var(--border-subtle); overflow-x: auto; }
-.tabs__tab { flex: none; height: var(--admin-control-lg); padding: 0 var(--space-3); border: 0; background: none; cursor: pointer; color: var(--text-subdued); font-weight: var(--font-weight-semibold); border-bottom: 2px solid transparent; margin-bottom: -1px; }
-.tabs__tab:hover { color: var(--text-solid); }
-.tabs__tab[aria-selected="true"] { color: var(--text-brand); border-bottom-color: var(--border-brand); }
-
-
-/* ==========================================================================
-   12. 설정 배치: 왼쪽 설명 + 오른쪽 패널 (Polaris settings)
+   8. 설정 배치: 왼쪽 설명 + 오른쪽 패널 (Polaris settings)
    ========================================================================== */
 .settings-group { display: grid; gap: var(--space-4); padding-block: var(--space-6); border-bottom: var(--border-width) solid var(--border-subtle); }
 .settings-group:first-child { padding-top: 0; }
@@ -313,7 +257,7 @@
 
 
 /* ==========================================================================
-   13. 로그인 · 예외 페이지 (메뉴 없는 화면)
+   9. 로그인 · 예외 페이지 (메뉴 없는 화면)
    ========================================================================== */
 .auth { min-height: 100vh; display: grid; place-items: center; padding: var(--space-6) var(--space-4); background: var(--bg-subdued); }
 .auth__card { width: min(400px, 100%); background: var(--bg-base); border: var(--border-width) solid var(--border-subtle); border-radius: var(--radius-xl); padding: var(--space-8); display: grid; gap: var(--space-5); }
@@ -325,7 +269,7 @@
 
 
 /* ==========================================================================
-   14. 불러오는 중: 뼈대 화면 (skeleton)
+   10. 불러오는 중: 뼈대 화면 (skeleton)
    ========================================================================== */
 .skeleton { display: block; height: 12px; border-radius: var(--radius-xs); background: linear-gradient(90deg, var(--bg-muted) 25%, var(--border-subtle) 50%, var(--bg-muted) 75%); background-size: 200% 100%; animation: skeleton 1.4s ease-in-out infinite; }
 @keyframes skeleton { to { background-position: -200% 0; } }

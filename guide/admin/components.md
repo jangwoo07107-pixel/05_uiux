@@ -1,6 +1,6 @@
 # 관리자 부품 사용 규칙
 
-> 코드: `guide\admin\admin.css` · 견본: `showcase\admin.html` · 근거: `references\admin\`
+> 코드: `guide\admin\admin.css` (알림·토스트·모달·탭·페이지 나누기는 `guide\components\components.css`) · 견본: `showcase\admin.html` · 근거: `references\admin\`
 
 ## 1. 페이지 머리
 ```html

@@ -318,3 +318,132 @@ select.field__input {
 .site-footer__policy { display: flex; flex-wrap: wrap; gap: var(--space-4); list-style: none; margin: 0; padding: 0; }
 /* 개인정보 처리방침은 다른 링크와 구분되게 굵게 (KRDS, 법적 요구) */
 .site-footer__policy .is-privacy { font-weight: var(--font-weight-bold); color: var(--text-solid); }
+
+
+/* ==========================================================================
+   7. 이동 경로, 페이지 나누기 (홈페이지·관리자 공통)
+   ========================================================================== */
+.breadcrumb { display: flex; gap: var(--space-1); font-size: var(--admin-font-size-sm, var(--font-size-body-sm)); color: var(--text-subdued); list-style: none; margin: 0; padding: 0; }
+.breadcrumb li + li::before { content: "/"; margin-right: var(--space-1); color: var(--text-disabled); }
+.breadcrumb a { color: var(--text-subdued); text-decoration: none; }
+.breadcrumb a:hover { color: var(--text-solid); text-decoration: underline; }
+
+.pagination { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-2); min-height: calc(var(--admin-row, var(--control-md)) + 8px); padding: var(--space-2) var(--admin-card-padding, 0px); font-size: var(--admin-font-size-sm, var(--font-size-body-sm)); color: var(--text-subdued); }
+.pagination__pages { display: flex; gap: 2px; list-style: none; margin: 0; padding: 0; }
+.pagination__pages a, .pagination__pages span { display: inline-grid; place-items: center; min-width: var(--admin-control-sm, var(--control-md)); height: var(--admin-control-sm, var(--control-md)); padding: 0 6px; border-radius: var(--radius-md); color: var(--text-soft); text-decoration: none; }
+.pagination__pages a:hover { background: var(--action-ghost-hover); }
+.pagination__pages [aria-current="page"] { background: var(--action-solid); color: var(--text-on-solid); font-weight: var(--font-weight-semibold); }
+
+
+/* ==========================================================================
+   8. 알림 배너 (alert): 페이지·패널 위. 색 + 아이콘 + 글 (KRDS·Polaris)
+   ========================================================================== */
+.alert { display: flex; gap: var(--space-3); padding: var(--space-3) var(--space-4); border-radius: var(--radius-md); border: var(--border-width) solid; font-size: var(--admin-font-size, var(--font-size-body-sm)); }
+.alert__icon { flex: none; width: 20px; height: 20px; margin-top: 1px; }
+.alert__body { flex: 1; min-width: 0; display: grid; gap: 2px; }
+.alert__title { font-weight: var(--font-weight-semibold); color: var(--text-solid); }
+.alert__actions { display: flex; gap: var(--space-2); margin-top: var(--space-2); }
+.alert__close { flex: none; border: 0; background: none; cursor: pointer; color: var(--text-subdued); width: 28px; height: 28px; border-radius: var(--radius-sm); }
+.alert__close:hover { background: var(--action-ghost-hover); }
+.alert--info    { background: var(--info-bg);    border-color: var(--info-border);    color: var(--info-text); }
+.alert--success { background: var(--success-bg); border-color: var(--success-border); color: var(--success-text); }
+.alert--warning { background: var(--warning-bg); border-color: var(--warning-border); color: var(--warning-text); }
+.alert--danger  { background: var(--danger-bg);  border-color: var(--danger-border);  color: var(--danger-text); }
+
+
+/* ==========================================================================
+   9. 토스트 (toast): 위쪽 가운데, 3초, 짧은 완료 확인. 오류에는 쓰지 않음
+   <div class="toast-region" role="status" aria-live="polite"></div>
+   ========================================================================== */
+.toast-region { position: fixed; top: calc(var(--admin-topbar, var(--header-height)) + var(--space-3)); left: 50%; transform: translateX(-50%); z-index: var(--z-modal); display: grid; gap: var(--space-2); pointer-events: none; }
+.toast { display: inline-flex; align-items: center; gap: var(--space-2); padding: var(--space-2) var(--space-4); border-radius: var(--radius-md); background: var(--bg-inverse); color: var(--text-on-solid); font-weight: var(--font-weight-semibold); box-shadow: var(--shadow-lg); animation: toast-in var(--duration) var(--ease); pointer-events: auto; }
+@keyframes toast-in { from { opacity: 0; transform: translateY(-8px); } }
+
+
+/* ==========================================================================
+   10. 모달 (dialog): 짧은 결정·확인만. 모달 안에서 모달 금지
+   <dialog class="modal">…</dialog>
+   ========================================================================== */
+.modal { border: 0; padding: 0; border-radius: var(--radius-xl); box-shadow: var(--shadow-xl); width: min(480px, calc(100vw - 32px)); color: var(--text-soft); }
+.modal::backdrop { background: var(--bg-dim); }
+.modal__header { padding: var(--space-5) var(--space-5) 0; }
+.modal__body { padding: var(--space-3) var(--space-5) var(--space-5); }
+.modal__footer { display: flex; justify-content: flex-end; gap: var(--space-2); padding: var(--space-3) var(--space-5); border-top: var(--border-width) solid var(--border-subtle); background: var(--bg-subdued); }
+
+/* 위험 버튼 (삭제) */
+.btn--danger { --btn-bg: var(--danger-solid); --btn-color: var(--text-on-solid); }
+.btn--danger:hover { --btn-bg: var(--danger-solid-hover); }
+
+
+/* ==========================================================================
+   11. 탭: 탭 아래만 바뀜, 두 줄로 넘어가지 않게 (Polaris)
+   ========================================================================== */
+.tabs { display: flex; gap: var(--space-1); border-bottom: var(--border-width) solid var(--border-subtle); overflow-x: auto; }
+.tabs__tab { flex: none; height: var(--admin-control-lg, var(--control-lg)); padding: 0 var(--space-3); border: 0; background: none; cursor: pointer; color: var(--text-subdued); font-weight: var(--font-weight-semibold); border-bottom: 2px solid transparent; margin-bottom: -1px; }
+.tabs__tab:hover { color: var(--text-solid); }
+.tabs__tab[aria-selected="true"] { color: var(--text-brand); border-bottom-color: var(--border-brand); }
+.tab-panel { padding-top: var(--space-5); }
+
+
+/* ==========================================================================
+   12. 펼치기 (accordion): FAQ, 커리큘럼. 자바스크립트 없이 <details>
+   <div class="accordion">
+     <details class="accordion__item" name="faq"><summary>질문</summary><div class="accordion__body">답</div></details>
+   </div>
+   name이 같으면 하나만 열림 (최신 브라우저)
+   ========================================================================== */
+.accordion { border-top: var(--border-width) solid var(--border-subtle); }
+.accordion__item { border-bottom: var(--border-width) solid var(--border-subtle); }
+.accordion__item > summary {
+  display: flex; align-items: center; justify-content: space-between; gap: var(--space-4);
+  min-height: var(--control-xl); padding: var(--space-3) 0; cursor: pointer; list-style: none;
+  font-weight: var(--font-weight-semibold); color: var(--text-solid);
+}
+.accordion__item > summary::-webkit-details-marker { display: none; }
+.accordion__item > summary::after {
+  content: ""; flex: none; width: 8px; height: 8px; margin-right: var(--space-1);
+  border-right: 2px solid var(--text-subdued); border-bottom: 2px solid var(--text-subdued);
+  transform: rotate(45deg); transition: transform var(--duration-fast) var(--ease);
+}
+.accordion__item[open] > summary::after { transform: rotate(225deg); }
+.accordion__body { padding: 0 0 var(--space-5); color: var(--text-soft); max-width: var(--text-max); }
+
+
+/* ==========================================================================
+   13. 서랍 (drawer): 모바일 메뉴. <dialog>라서 Esc 닫기·포커스 가두기가 기본
+   <button class="site-header__menu-btn" type="button" data-dialog-open="menu" aria-label="전체 메뉴 열기">
+   <dialog class="drawer" id="menu" aria-label="전체 메뉴" data-dismissable>
+   ========================================================================== */
+.drawer {
+  position: fixed; inset: 0 0 0 auto; margin: 0 0 0 auto; padding: var(--space-4); border: 0;
+  width: min(320px, 85vw); height: 100%; max-height: 100%;
+  background: var(--bg-base); color: var(--text-soft); box-shadow: var(--shadow-xl);
+}
+.drawer[open] { display: flex; flex-direction: column; gap: var(--space-4); }
+.drawer::backdrop { background: var(--bg-dim); }
+.drawer__header { display: flex; align-items: center; justify-content: space-between; }
+.drawer__nav { display: grid; gap: 2px; }
+.drawer__nav a { display: flex; align-items: center; min-height: var(--control-lg); padding: 0 var(--space-3); border-radius: var(--radius-md); color: var(--text-solid); font-weight: var(--font-weight-semibold); text-decoration: none; }
+.drawer__nav a:hover { background: var(--action-ghost-hover); }
+.drawer__nav a[aria-current="page"] { color: var(--text-brand); }
+
+
+/* ==========================================================================
+   14. 표 (홈페이지용. 관리자 데이터 표는 admin.css의 .data-table)
+   ========================================================================== */
+.table-scroll { overflow-x: auto; }
+.table { width: 100%; border-collapse: collapse; font-size: var(--font-size-body-sm); }
+.table th, .table td { padding: var(--space-3) var(--space-4); text-align: left; vertical-align: top; border-bottom: var(--border-width) solid var(--border-default); }
+.table thead th, .table tbody th { background: var(--bg-subdued); color: var(--text-solid); font-weight: var(--font-weight-semibold); }
+
+
+/* ==========================================================================
+   15. 파일 올리기: 기본 파일 입력을 꾸민 것 (키보드·낭독기 동작 유지)
+   ========================================================================== */
+.field__file { width: 100%; font-size: var(--font-size-body-sm); color: var(--text-subdued); }
+.field__file::file-selector-button {
+  min-height: var(--admin-control, var(--control-md)); margin-right: var(--space-3); padding: 0 var(--space-4);
+  border: var(--border-width) solid var(--action-outline); border-radius: var(--radius-md);
+  background: var(--bg-base); color: var(--text-brand); font: inherit; font-weight: var(--font-weight-semibold); cursor: pointer;
+}
+.field__file::file-selector-button:hover { border-color: var(--action-solid); background: var(--action-soft); }

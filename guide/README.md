@@ -1,4 +1,4 @@
-# 나의 디자인 가이드 (v1.0, 2026-12-24)
+# 나의 디자인 가이드 (v1.1, 2026-12-24)
 
 KRDS(공공), 토스(국내 서비스), Stripe(해외 B2B)를 분석해서 만든 웹 디자인 기준입니다.
 **값의 체계와 접근성은 KRDS, 한글 사용성은 토스, 랜딩 페이지 표현은 Stripe**에서 가져왔습니다.
@@ -9,7 +9,7 @@ KRDS(공공), 토스(국내 서비스), Stripe(해외 B2B)를 분석해서 만�
 ## 구조 (3층)
 
 ```
-3층 패턴      섹션·업종별 페이지 구성        guide\patterns\     (다음 단계)
+3층 패턴      섹션·업종별 페이지 구성        guide\patterns\
 2층 컴포넌트  버튼, 입력창, 카드, 헤더…      guide\components\
 1층 기초      색상, 글자, 여백, 모서리…      guide\foundations\
               └ 코드: guide\tokens\tokens.css
@@ -19,20 +19,32 @@ KRDS(공공), 토스(국내 서비스), Stripe(해외 B2B)를 분석해서 만�
 |---|---|
 | `tokens\tokens.css` | 디자인 토큰 (CSS 변수). **가이드의 핵심** |
 | `tokens\base.css` | HTML 요소 기본 모양, 글꼴, 레이아웃 도우미 |
-| `components\components.css` | 버튼, 입력창, 카드, 섹션 제목, 헤더, 푸터 |
+| `components\components.css` | 버튼, 입력창, 카드, 섹션 제목, 헤더, 푸터 + 모달·서랍·탭·펼치기·알림·토스트·표·파일·페이지 나누기 |
+| `components\components.js` | 모바일 메뉴, 모달, 탭, 토스트, 입력 검사 동작 (`components\interactive.md`) |
 | `foundations\*.md` | 색상, **컬러 조합**, 글자, **무료 웹폰트**, 여백·레이아웃, 모서리·그림자 설명과 이유 |
 | `components\*.md` | 컴포넌트별 사용 규칙과 HTML 예시 |
-| `patterns\` | 섹션·업종별 구성 (교육 예시 + 업종 공통 원칙) |
+| `patterns\` | 섹션 9종(`sections\`, `sections.css`) + 업종 예시(교육) |
+| `starter\landing.html` | 새 프로젝트 시작 화면 (섹션을 모두 담은 랜딩) |
 | `admin\` | **관리자 가이드**: 업무용 14px·36px 높이·촘촘함 3단계, `admin.css`, 화면 템플릿 7종 (`admin\README.md`) |
 
 ## 프로젝트에서 쓰는 법
 
-### 1. 파일 세 개를 순서대로 불러오기
+### 0. 새 프로젝트를 바로 시작하기
+```cmd
+cd /d D:\MyStudio\01_Projects\05_uiux
+node tools\new-project.js D:\MyStudio\01_Projects\새프로젝트
+```
+`guide\` 복사본과 시작 화면 `index.html`이 만들어집니다. 이미 있으면 덮어쓰지 않고 멈춥니다.
+만든 뒤에는 `node tools\check-a11y.js <파일>`로 접근성·가로 넘침·오류를 검사합니다.
+
+### 1. 파일을 순서대로 불러오기
 ```html
 <link rel="stylesheet" href="guide/tokens/tokens.css">
 <link rel="stylesheet" href="guide/tokens/base.css">
 <link rel="stylesheet" href="guide/components/components.css">
+<link rel="stylesheet" href="guide/patterns/sections.css">   <!-- 섹션 패턴을 쓸 때 -->
 <link rel="stylesheet" href="css/my-project.css">  <!-- 내 프로젝트 CSS는 맨 마지막 -->
+<script src="guide/components/components.js" defer></script>  <!-- 동작 부품을 쓸 때 -->
 ```
 새 프로젝트에서 쓸 때는 `guide` 폴더를 그 프로젝트로 복사하는 것을 권합니다 (프로젝트마다 독립적으로 관리). 같은 컴퓨터에서 시험할 때는 상대 경로(`../05_uiux/guide/...`)로 연결해도 됩니다.
 글꼴(Pretendard)은 인터넷으로 불러오므로 인터넷 연결이 필요합니다.

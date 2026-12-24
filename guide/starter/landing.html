@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="ko" data-brand="blue">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>[서비스 이름] · [한 줄 소개]</title>
+  <meta name="description" content="[검색 결과에 보일 소개 1~2문장]">
+  <link rel="stylesheet" href="../tokens/tokens.css">
+  <link rel="stylesheet" href="../tokens/base.css">
+  <link rel="stylesheet" href="../components/components.css">
+  <link rel="stylesheet" href="../patterns/sections.css">
+  <script src="../components/components.js" defer></script>
+</head>
+<body class="has-cta-bar">
+  <!-- [대괄호] 문구를 바꾸고, 필요 없는 섹션은 통째로 지운다. 섹션 설명: guide/patterns/sections/ -->
+  <a class="skip-link" href="#main">본문 바로가기</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="site-header__logo" href="#main">[로고]</a>
+      <nav class="site-header__nav" aria-label="주 메뉴">
+        <ul><li><a href="#feature">특징</a></li><li><a href="#process">진행 과정</a></li><li><a href="#pricing">가격</a></li><li><a href="#faq">자주 묻는 질문</a></li></ul>
+      </nav>
+      <div class="site-header__actions">
+        <a class="btn btn--outline btn--md btn--hide-mobile" href="#contact">문의하기</a>
+        <button class="site-header__menu-btn" type="button" data-dialog-open="menu" aria-label="전체 메뉴 열기">
+          <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <dialog class="drawer" id="menu" aria-label="전체 메뉴" data-dismissable>
+    <div class="drawer__header"><strong>메뉴</strong><button class="btn btn--ghost btn--md" type="button" data-dialog-close>닫기</button></div>
+    <nav class="drawer__nav" aria-label="모바일 주 메뉴"><a href="#feature">특징</a><a href="#process">진행 과정</a><a href="#pricing">가격</a><a href="#faq">자주 묻는 질문</a><a href="#contact">문의하기</a></nav>
+  </dialog>
+
+  <main id="main">
+    <!-- 1. 히어로 -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__copy">
+          <p class="section-heading__eyebrow">[분야 · 대상]</p>
+          <h1 class="hero__title">[방문자가 얻는 것을<br>한 문장으로]</h1>
+          <p class="hero__desc">[누구를 위해 무엇을 하는 곳인지 1~2문장]</p>
+          <div class="btn-group btn-group--stack-mobile">
+            <a class="btn btn--soft btn--xl" href="#feature">자세히 보기</a>
+          </div>
+        </div>
+        <aside class="summary" aria-label="한눈에 보기">
+          <dl class="summary__list">
+            <dt>대상</dt><dd>[누구]</dd>
+            <dt>기간</dt><dd>[얼마 동안]</dd>
+            <dt>비용</dt><dd>[얼마]</dd>
+            <dt>마감</dt><dd>[실제 마감일. 없으면 이 줄 삭제]</dd>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 2. 신뢰 근거: 숫자에는 출처를 붙인다. 실제 값이 없으면 섹션을 지운다 -->
+    <section class="section section--subdued" aria-labelledby="h-trust">
+      <div class="container">
+        <h2 class="sr-only" id="h-trust">실적</h2>
+        <ul class="stats">
+          <li><span class="stats__value">[00%]</span><span class="stats__label">[무엇의 비율인지]</span></li>
+          <li><span class="stats__value">[0,000]</span><span class="stats__label">[누적 이용자]</span></li>
+          <li><span class="stats__value">[0년]</span><span class="stats__label">[운영 기간]</span></li>
+        </ul>
+        <p class="source-note">[출처와 기준일]</p>
+      </div>
+    </section>
+
+    <!-- 3. 특징 -->
+    <section class="section" id="feature" aria-labelledby="h-feature">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-heading__eyebrow">특징</p>
+          <h2 class="section-heading__title" id="h-feature">[왜 여기인지]. <span>[이어지는 설명]</span></h2>
+        </div>
+        <div class="card-grid card-grid--3">
+          <article class="card"><div class="card__body"><h3 class="card__title">[특징 1]</h3><p class="card__text">[방문자에게 좋은 점]</p></div></article>
+          <article class="card"><div class="card__body"><h3 class="card__title">[특징 2]</h3><p class="card__text">[방문자에게 좋은 점]</p></div></article>
+          <article class="card"><div class="card__body"><h3 class="card__title">[특징 3]</h3><p class="card__text">[방문자에게 좋은 점]</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. 진행 과정 -->
+    <section class="section section--subdued" id="process" aria-labelledby="h-process">
+      <div class="container">
+        <div class="section-heading"><p class="section-heading__eyebrow">진행 과정</p><h2 class="section-heading__title" id="h-process">[신청부터 완료까지]</h2></div>
+        <ol class="steps">
+          <li><h3 class="card__title">[상담]</h3><p class="card__text">[무엇을, 얼마나 걸려]</p></li>
+          <li><h3 class="card__title">[계획]</h3><p class="card__text">[무엇을, 얼마나 걸려]</p></li>
+          <li><h3 class="card__title">[신청]</h3><p class="card__text">[무엇을, 얼마나 걸려]</p></li>
+          <li><h3 class="card__title">[시작]</h3><p class="card__text">[무엇을, 얼마나 걸려]</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 5. 후기: 실제 이용자의 말만, 동의를 받아서 -->
+    <section class="section" aria-labelledby="h-review">
+      <div class="container">
+        <div class="section-heading"><p class="section-heading__eyebrow">후기</p><h2 class="section-heading__title" id="h-review">[이용한 사람의 이야기]</h2></div>
+        <div class="card-grid card-grid--3">
+          <figure class="quote card"><div class="card__body"><blockquote>[후기 내용]</blockquote><figcaption>[이름 또는 익명 · 상황]</figcaption></div></figure>
+          <figure class="quote card"><div class="card__body"><blockquote>[후기 내용]</blockquote><figcaption>[이름 또는 익명 · 상황]</figcaption></div></figure>
+          <figure class="quote card"><div class="card__body"><blockquote>[후기 내용]</blockquote><figcaption>[이름 또는 익명 · 상황]</figcaption></div></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. 가격 -->
+    <section class="section section--subdued" id="pricing" aria-labelledby="h-price">
+      <div class="container">
+        <div class="section-heading section-heading--center"><p class="section-heading__eyebrow">가격</p><h2 class="section-heading__title" id="h-price">[가격 안내]</h2></div>
+        <div class="card-grid card-grid--3">
+          <article class="card"><div class="card__body"><h3 class="card__title">[기본]</h3><p class="price">[0원] <small>/ [단위]</small></p><ul class="checklist"><li>[포함 항목]</li><li>[포함 항목]</li></ul><div class="card__footer"><a class="btn btn--outline btn--block" href="#contact">[기본] 문의</a></div></div></article>
+          <article class="card plan--featured"><div class="card__body"><span class="badge badge--accent">추천</span><h3 class="card__title">[표준]</h3><p class="price">[0원] <small>/ [단위]</small></p><ul class="checklist"><li>[포함 항목]</li><li>[포함 항목]</li></ul><div class="card__footer"><a class="btn btn--soft btn--block" href="#contact">[표준] 문의</a></div></div></article>
+          <article class="card"><div class="card__body"><h3 class="card__title">[확장]</h3><p class="price">[0원] <small>/ [단위]</small></p><ul class="checklist"><li>[포함 항목]</li><li>[포함 항목]</li></ul><div class="card__footer"><a class="btn btn--outline btn--block" href="#contact">[확장] 문의</a></div></div></article>
+        </div>
+        <p class="source-note">[부가세 포함 여부, 환불 조건]</p>
+      </div>
+    </section>
+
+    <!-- 7. 문의 양식 (마지막 행동 유도) -->
+    <section class="section" id="contact" aria-labelledby="h-contact">
+      <div class="container contact">
+        <div class="section-heading" style="margin-bottom: 0;">
+          <p class="section-heading__eyebrow">상담 신청</p>
+          <h2 class="section-heading__title" id="h-contact">[지금 신청하세요]</h2>
+          <p class="section-heading__desc">회원가입 없이 신청합니다. [언제, 어떻게 연락드리는지]</p>
+        </div>
+        <!-- action을 실제 접수 주소로 바꾼다. 그 전에는 아래 스크립트가 전송을 막는다 -->
+        <form class="contact__form" id="contact-form" method="post" action="" data-validate>
+          <div class="field">
+            <label class="field__label" for="c-name">이름</label>
+            <input class="field__input" id="c-name" name="name" autocomplete="name" required data-error="이름을 입력해 주세요.">
+            <p class="field__error" id="c-name-err" hidden></p>
+          </div>
+          <div class="field">
+            <label class="field__label" for="c-phone">연락처</label>
+            <input class="field__input" id="c-phone" name="phone" type="tel" autocomplete="tel" inputmode="numeric" required pattern="[0-9\- ]{9,13}" data-error="숫자로 입력해 주세요. 예: 010-1234-5678">
+            <p class="field__error" id="c-phone-err" hidden></p>
+          </div>
+          <div class="field">
+            <label class="field__label" for="c-msg">문의 내용 <span class="text-subdued">(선택)</span></label>
+            <textarea class="field__input" id="c-msg" name="message"></textarea>
+          </div>
+          <div class="field">
+            <label class="check"><input type="checkbox" id="c-agree" name="agree" required data-error="동의해야 신청할 수 있습니다."> 개인정보 수집·이용에 동의합니다 (필수)</label>
+            <p class="field__error" id="c-agree-err" hidden></p>
+            <p class="field__help">수집 항목: 이름, 연락처, 문의 내용 · 목적: 상담 연락 · 보관: [기간]. 동의하지 않을 수 있으며, 그 경우 신청이 어렵습니다.</p>
+          </div>
+          <button class="btn btn--solid btn--xl btn--block" type="submit">상담 신청하기</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- 8. 자주 묻는 질문 (마지막 행동 유도 뒤) -->
+    <section class="section section--subdued" id="faq" aria-labelledby="h-faq">
+      <div class="container container--narrow">
+        <div class="section-heading section-heading--center"><h2 class="section-heading__title" id="h-faq">자주 묻는 질문</h2></div>
+        <div class="accordion">
+          <details class="accordion__item" name="faq"><summary>[가장 많이 묻는 것]</summary><div class="accordion__body">[답]</div></details>
+          <details class="accordion__item" name="faq"><summary>[비용·환불]</summary><div class="accordion__body">[답]</div></details>
+          <details class="accordion__item" name="faq"><summary>[자격·조건]</summary><div class="accordion__body">[답]</div></details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__top">
+        <div class="site-footer__brand">
+          <a class="site-header__logo" href="#main">[로고]</a>
+          <dl class="site-footer__contact">
+            <div><dt>대표전화</dt><dd>[번호]</dd></div>
+            <div><dt>이메일</dt><dd>[주소]</dd></div>
+            <div><dt>사업자</dt><dd>[상호 · 대표자 · 사업자 번호]</dd></div>
+          </dl>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        <!-- 실제 문서 주소로 바꾼다 -->
+        <ul class="site-footer__policy"><li><a class="is-privacy" href="#main">개인정보 처리방침</a></li><li><a href="#main">이용약관</a></li></ul>
+        <p>© [연도] [회사 이름]</p>
+      </div>
+    </div>
+  </footer>
+
+  <aside class="cta-bar" aria-label="신청 바로가기">
+    <div class="container cta-bar__inner">
+      <p class="cta-bar__text">[서비스 이름 · 마감 정보]</p>
+      <a class="btn btn--solid" href="#contact">상담 신청</a>
+    </div>
+  </aside>
+
+  <script>
+    // 접수 주소(action)를 정하기 전: 전송하지 않고 알려 준다. 정한 뒤에는 이 부분을 지운다.
+    document.addEventListener('DOMContentLoaded', () => {
+      const form = document.getElementById('contact-form');
+      form.addEventListener('submit', (e) => {
+        if (form.getAttribute('action')) return;
+        e.preventDefault();
+        window.alert('아직 접수 주소가 연결되지 않았습니다. 입력한 내용은 전송되지 않았습니다.');
+      });
+    });
+  </script>
+</body>
+</html>

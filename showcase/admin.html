@@ -321,13 +321,13 @@
   <div class="toast-region" role="status" aria-live="polite" id="toasts"></div>
 
   <!-- 견본 전용 막대 -->
-  <div class="demo-bar" aria-label="견본 조작">
+  <aside class="demo-bar" aria-label="견본 조작">
     <b>화면</b>
     <a class="btn btn--outline" href="#dashboard">대시보드</a><a class="btn btn--outline" href="#list">목록</a><a class="btn btn--outline" href="#detail">상세</a>
     <a class="btn btn--outline" href="#empty">빈 화면</a><a class="btn btn--outline" href="#settings">설정</a><a class="btn btn--outline" href="#login">로그인</a><a class="btn btn--outline" href="#404">404</a>
     <b style="margin-left:8px">브랜드</b>
     <button class="btn btn--ghost" type="button" data-brand-set="">파랑</button><button class="btn btn--ghost" type="button" data-brand-set="teal">청록</button><button class="btn btn--ghost" type="button" data-brand-set="purple">보라</button>
-  </div>
+  </aside>
 
   <script>
     // ---------- 데이터 ----------
@@ -350,7 +350,7 @@
 
     document.getElementById('list-table').innerHTML =
       `<thead><tr><th scope="col" class="is-check"><input type="checkbox" id="check-all" aria-label="전체 선택"></th>
-        <th scope="col"><button class="sort-btn" type="button" aria-sort="descending">신청 번호 ↓</button></th><th scope="col">신청자</th><th scope="col">관심 과정</th>
+        <th scope="col" aria-sort="descending"><button class="sort-btn" type="button">신청 번호 ↓</button></th><th scope="col">신청자</th><th scope="col">관심 과정</th>
         <th scope="col">상태</th><th scope="col" class="is-num">결제 금액</th><th scope="col"><button class="sort-btn" type="button">신청일 ⇅</button></th><th scope="col" class="is-actions"><span class="sr-only">행동</span></th></tr></thead><tbody>` +
       rows.map((r) => `<tr><td class="is-check"><input type="checkbox" class="row-check" aria-label="${r[1]} 선택"></td>
         <td class="num">${r[0]}</td><td><a class="row-link" href="#detail">${r[1]}</a><span class="sub num">${r[2]}</span></td><td>${r[3]}</td>

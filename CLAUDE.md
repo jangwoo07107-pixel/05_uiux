@@ -11,7 +11,7 @@ UIUX 시스템이 잘 갖춰진 웹사이트를 분석해 디자인 시스템(�
 - `guide\admin\`: 관리자 가이드 (홈페이지 가이드와 토큰 공유).
 - `references\admin\`: 관리자 디자인 시스템 분석, `references\sections\업종\`: 업종 섹션 관찰, `references\trends\`: 숏츠·SNS 요령 기록.
 - `showcase\`: guide를 브라우저에서 보는 HTML 페이지 (index, colors, fonts, admin).
-- `tools\`: 대비 검사(`check-contrast.js`), 섹션 분석(`section-scan.js`).
+- `tools\`: 대비 검사(`check-contrast.js`), 섹션 분석(`section-scan.js`), 접근성 검사(`check-a11y.js`), 새 프로젝트(`new-project.js`).
 - `docs\`: 진행 기록, 셋팅 방법, 작업 절차서, 사이트 목록.
 
 ## 작업 규칙
@@ -23,10 +23,10 @@ UIUX 시스템이 잘 갖춰진 웹사이트를 분석해 디자인 시스템(�
 - 사이트 분석은 프로젝트 스킬 `extract-design-system`을 사용한다.
 
 ## 현재 상태 (2026-12-24)
-- **디자인 가이드 v1.0 완성** (홈페이지 + 관리자). 입구는 `guide\README.md`, 관리자는 `guide\admin\README.md`.
+- **디자인 가이드 v1.1** (홈페이지 + 관리자, 동작 부품·섹션 패턴·시작 화면 포함). 입구는 `guide\README.md`, 관리자는 `guide\admin\README.md`.
 - 진행 상황 요약·다음 할 일·다른 컴퓨터에서 이어 시작하는 법: **`docs\progress.md` 맨 위**를 먼저 읽는다.
 - **가이드의 쓰임**: 01~04는 연습용 프로젝트(완성하지 않음). 이 가이드는 **앞으로의 새 프로젝트**에 적용한다.
-- 다음 추천 (사용자 결정 대기): ① 직접 이해하기 → ② 가상 교육기관 랜딩 + 관리자를 가이드로 만들어 보기(부족한 부품은 그때 추가) → ③ 시작 키트 + GitHub Pages 공개.
+- 다음 추천 (사용자 결정 대기): ① 직접 이해하기 → ② 가상 교육기관 랜딩 + 관리자를 가이드로 만들어 보기(부족한 부품은 그때 추가) → ③ GitHub Pages 공개 (시작 키트는 v1.1에서 완료).
 
 ## 확정된 결정 (요약)
 - 참고 사이트: KRDS, 토스, Stripe → 비교·결정 근거 `references\03_stripe\notes.md`

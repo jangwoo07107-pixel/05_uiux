@@ -1,0 +1,60 @@
+/* ==========================================================================
+   섹션 패턴 (sections.css)  ·  components.css 다음에 불러온다
+   설명: guide/patterns/sections/*.md · 전체 예시: guide/starter/landing.html
+   2층 의미 이름만 쓴다. 모바일 먼저.
+   ========================================================================== */
+
+/* 히어로 */
+.hero { padding-block: var(--space-12) var(--space-16); }
+.hero__inner { display: grid; gap: var(--space-10); align-items: center; }
+@media (min-width: 1024px) { .hero__inner { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: var(--space-16); } }
+.hero__copy { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-5); }
+.hero__title { font-size: var(--font-size-display); line-height: var(--line-height-display); letter-spacing: var(--letter-spacing-display); }
+.hero__desc { font-size: var(--font-size-body-lg); color: var(--text-subdued); max-width: var(--text-max); }
+
+/* 요약 카드: 결정에 필요한 정보 */
+.summary { display: grid; gap: var(--space-5); padding: var(--space-6); border: var(--border-width) solid var(--border-subtle); border-radius: var(--radius-xl); background: var(--bg-base); box-shadow: var(--shadow-md); }
+.summary__list { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: var(--space-3) var(--space-4); margin: 0; }
+.summary__list dt { color: var(--text-subdued); font-size: var(--font-size-body-sm); }
+.summary__list dd { margin: 0; color: var(--text-solid); font-weight: var(--font-weight-semibold); }
+
+/* 숫자 근거 */
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: var(--space-8); margin: 0; padding: 0; list-style: none; }
+.stats__value { display: block; font-size: var(--font-size-h1); font-weight: var(--font-weight-bold); color: var(--text-brand); line-height: var(--line-height-display); }
+.stats__label { display: block; color: var(--text-soft); }
+.source-note { margin-top: var(--space-6); font-size: var(--font-size-caption); color: var(--text-subdued); }
+
+/* 후기 */
+.quote { display: flex; flex-direction: column; gap: var(--space-4); margin: 0; }
+.quote figcaption { margin-top: auto; font-size: var(--font-size-body-sm); color: var(--text-subdued); }
+
+/* 진행 과정 */
+.steps { display: grid; gap: var(--space-6); margin: 0; padding: 0; list-style: none; counter-reset: step; }
+@media (min-width: 1024px) { .steps { grid-auto-flow: column; grid-auto-columns: 1fr; } }
+.steps > li { counter-increment: step; display: grid; gap: var(--space-2); align-content: start; padding-top: var(--space-4); border-top: var(--border-width-strong) solid var(--border-brand); }
+.steps > li::before { content: counter(step, decimal-leading-zero); color: var(--text-brand); font-weight: var(--font-weight-bold); font-size: var(--font-size-body-sm); }
+
+/* 가격 */
+.price { font-size: var(--font-size-h2); font-weight: var(--font-weight-bold); color: var(--text-solid); line-height: var(--line-height-heading); }
+.price small { font-size: var(--font-size-body-sm); font-weight: var(--font-weight-regular); color: var(--text-subdued); }
+.plan--featured { border: var(--border-width-strong) solid var(--border-brand); }
+.checklist { display: grid; gap: var(--space-2); margin: 0; padding: 0; list-style: none; font-size: var(--font-size-body-sm); }
+.checklist li { display: flex; gap: var(--space-2); }
+.checklist li::before { content: "✓"; color: var(--text-brand); font-weight: var(--font-weight-bold); }
+
+/* 문의 양식: 왼쪽 설명 + 오른쪽 양식 */
+.contact { display: grid; gap: var(--space-8); }
+@media (min-width: 1024px) { .contact { grid-template-columns: 1fr 480px; gap: var(--space-16); } }
+.contact__form { display: grid; gap: var(--space-5); align-content: start; }
+
+/* 좁은 가운데 (FAQ) */
+.container--narrow { max-width: 800px; }
+
+/* 아래 고정 신청 띠. 쓰는 페이지는 <body class="has-cta-bar"> */
+.cta-bar { position: fixed; inset: auto 0 0 0; z-index: var(--z-header); padding: var(--space-3) 0 calc(var(--space-3) + env(safe-area-inset-bottom)); background: var(--bg-base); border-top: var(--border-width) solid var(--border-subtle); box-shadow: var(--shadow-lg); }
+.cta-bar__inner { display: flex; align-items: center; justify-content: space-between; gap: var(--space-4); }
+.cta-bar__text { display: none; color: var(--text-solid); font-weight: var(--font-weight-semibold); }
+.cta-bar .btn { flex: 1; }
+@media (min-width: 768px) { .cta-bar__text { display: block; } .cta-bar .btn { flex: none; } }
+.has-cta-bar { padding-bottom: 80px; }
+.has-cta-bar .toast-region { top: auto; bottom: 96px; }
