@@ -1,7 +1,38 @@
 # 진행 기록
 
-## 현재 단계
-6단계(가이드 확정)를 마쳤습니다. `guide\`에 1층(기초)·2층(컴포넌트)과 코드(`tokens.css`, `base.css`, `components.css`)가 있고, `showcase\index.html`에서 눈으로 확인할 수 있습니다. 다음은 7단계(01~04 프로젝트에 적용)와 업종별 섹션 분석(3층)입니다.
+## 현재 상태 (2026-12-24, 다른 컴퓨터로 옮기기 전 정리)
+**디자인 가이드 v1.0 완성.** 홈페이지용과 관리자용 기준, 코드, 견본 페이지까지 갖춤.
+
+| 무엇 | 어디 | 상태 |
+|---|---|---|
+| 가이드 입구 (사용법, 핵심 값, 규칙 10가지) | `guide\README.md` | ✅ |
+| 디자인 토큰 (색·글자·간격·브랜드 세트 6종·관리자 값) | `guide\tokens\tokens.css`, `base.css` | ✅ |
+| 홈페이지 부품 (버튼, 입력창, 카드, 섹션 제목, 헤더, 푸터) | `guide\components\` | ✅ |
+| 기초 문서 (색상, 컬러 조합, 글자, 무료 웹폰트 13종, 여백, 모서리·그림자) | `guide\foundations\` | ✅ |
+| 섹션 원칙 + 업종 분석 예시(교육) | `guide\patterns\` | ✅ (예시) |
+| 관리자 가이드 (14px·36px, 촘촘함 3단계, 화면 7종) | `guide\admin\` | ✅ |
+| 견본 페이지 | `showcase\index.html`, `colors.html`, `fonts.html`, `admin.html` | ✅ |
+| 분석 원자료 | `references\` (KRDS·토스·Stripe, 관리자 3곳, 교육 6곳, 트렌드 기록표) | ✅ |
+| 도구 | `tools\check-contrast.js`, `tools\section-scan.js`, 스킬 `extract-design-system` | ✅ |
+
+## 다른 컴퓨터에서 이어서 시작하기
+1. `docs\setup-guide.md` "2. 프로젝트 받기"대로 clone(처음) 또는 `git pull`(이미 있으면) → `npm install` → `npx playwright install chromium`
+2. Claude Code를 이 폴더에서 열기. `CLAUDE.md`가 자동으로 읽혀서 규칙과 현재 상태를 압니다.
+3. 첫 마디 예: "docs\progress.md 읽고 다음 할 일 이어서 하자"
+4. 캡처 이미지는 Git에 없습니다. 필요하면 다시 캡처합니다 (setup-guide "Git에 없는 파일").
+
+## 다음 할 일 (추천 순서, 2026-12-24 제안)
+1. **직접 이해하기** (1~2일): 견본 4개를 Live Server로 열고 F12로 보기, `tokens.css` 값을 바꿔 보기, 결정 근거 문서(`references\03_stripe\notes.md`, `references\admin\03_antd\notes.md`) 읽기
+2. **연습 프로젝트 하나로 처음부터 끝까지 써 보기** ← 핵심: 예) 가상 교육기관 랜딩 + 상담 신청 양식 + 관리자(신청 목록·상세). 만들면서 없는 부품을 가이드에 추가
+3. **다시 쓰기 쉽게 정리**: 새 프로젝트용 시작 키트, GitHub Pages로 견본 공개(포트폴리오), 가이드 버전 기록
+4. 필요할 때 채우기: FAQ 펼치기·탭·모달·모바일 메뉴 동작 / 날짜 선택·파일 올리기·서랍·차트 / 섹션 정의(`guide\patterns\sections\`) / 접근성 자동 검사 / Figma 템플릿 구현 과제 / 다크 모드
+5. 상시: 숏츠·SNS 요령 기록·검증 (`references\trends\tips.md`)
+
+## 지난 계획 (완료·변경된 것, 기록용)
+1. ~~무료 웹폰트 정리~~ (완료, `guide\foundations\fonts.md`)
+2. ~~컬러 조합~~ (완료, `guide\foundations\color-combinations.md`, 견본 `showcase\colors.html`)
+3. ~~업종별 분석~~: 교육을 **예시(v0.1)** 로 남기고 멈춤. 새 프로젝트가 생기면 그 업종만 분석
+4. ~~관리자(Admin) 가이드~~ (v1.0 완료: `guide\admin\`, `showcase\admin.html`)
 
 ## 지금까지 정한 것
 - `references`(관찰 기록)와 `guide`(내 기준)를 나눈다.
@@ -18,15 +49,6 @@
 | 추출 스킬 | `.claude\skills\extract-design-system\SKILL.md` |
 | 추출 스크립트 | `.claude\skills\extract-design-system\scripts\extract.js` |
 
-## 다음 할 일
-1. ~~무료 웹폰트 정리~~ (완료, `guide\foundations\fonts.md`)
-2. ~~컬러 조합~~ (완료, `guide\foundations\color-combinations.md`, 견본 `showcase\colors.html`)
-3. ~~업종별 분석~~: 교육을 **예시(v0.1)** 로 남기고 멈춤. 새 프로젝트가 생기면 그 업종만 분석
-4. ~~관리자(Admin) 가이드~~ (v1.0 완료: `guide\admin\`, `showcase\admin.html`)
-5. 상시: 숏츠·SNS 요령 기록·검증 (`references\trends\tips.md`)
-6. 7단계: **새 프로젝트**에 가이드 적용
-7. 필요해지면: 모달, 탭, 아코디언(FAQ) 컴포넌트, 다크 모드, 업종 공통 섹션 정의(`guide\patterns\sections\`)
-
 ## 지금까지 정한 것 (가이드의 쓰임, 2026-12-24)
 - 01~04 프로젝트는 **연습용**이며 완성하지 않는다. 이 디자인 가이드는 **앞으로 진행할 새 프로젝트**에 적용한다.
 - 그래서 업종별 분석은 미리 하지 않고, 새 프로젝트가 생기면 그 업종만 분석한다. 교육 분석은 지우지 않고 **방법을 보여 주는 예시**로 남긴다 (업종과 상관없는 원칙은 `guide\patterns\README.md`에 정리).
@@ -36,7 +58,7 @@
 - 가이드에 추가: 업종별 **홈페이지** 메뉴·섹션 구성, 업종별 **랜딩페이지** 섹션 구성, **컬러 조합**, **무료 웹폰트**
 - 홈페이지와 랜딩페이지는 따로 정리한다 (목표·메뉴·섹션 순서 원리가 다름)
 - 숏츠·SNS 요령은 **조건부**: `references\trends\`에 기록 → 접근성·근거·범용성·구현 기준으로 검증 → 통과한 것만 반영. Claude는 영상을 직접 볼 수 없어 제목·설명·자막 글과 사용자 요약으로 검증한다
-- 업종은 3개(교육, 창업, B2B), 업종당 3~5곳으로 시작
+- ~~업종은 3개(교육, 창업, B2B), 업종당 3~5곳으로 시작~~ → 같은 날 변경: 교육만 예시로, 나머지는 새 프로젝트가 생길 때
 
 ## 지금까지 정한 것 (6단계, 2026-12-24)
 - 주 색상: **B안** 바꿀 수 있는 구조 (`--brand-*`). 기본 파랑 #2257db, 예시 green·purple

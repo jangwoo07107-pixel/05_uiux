@@ -9,9 +9,12 @@
 | Chrome | 최신 | - |
 
 ## 2. 프로젝트 받기와 도구 설치
+저장소: https://github.com/jangwoo07107-pixel/05_uiux (비공개라면 GitHub 로그인 필요)
+
+**이 컴퓨터에 처음 받을 때**
 ```cmd
 cd /d D:\MyStudio\01_Projects
-git clone <저장소 주소> 05_uiux
+git clone https://github.com/jangwoo07107-pixel/05_uiux.git 05_uiux
 cd /d D:\MyStudio\01_Projects\05_uiux
 rem package.json에 적힌 도구(Playwright) 설치
 npm install
@@ -19,6 +22,16 @@ rem Playwright가 쓰는 브라우저 설치
 npx playwright install chromium
 rem 설치 확인
 npx playwright --version
+rem 도구가 잘 도는지 확인 (모든 색상표가 기준을 통과했습니다 가 나오면 정상)
+node tools\check-contrast.js
+```
+
+**이미 받아 둔 컴퓨터에서 이어서 할 때**
+```cmd
+cd /d D:\MyStudio\01_Projects\05_uiux
+git pull
+rem package.json이 바뀌었을 수 있으니 한 번 더 (바뀐 것이 없으면 금방 끝남)
+npm install
 ```
 
 ## 3. VS Code 확장
@@ -59,6 +72,8 @@ npx playwright --version
 | Playwright 브라우저 | 사용자 폴더에 따로 설치됨 | `npx playwright install chromium` |
 | `references\*\screenshots\` | 캡처 용량이 큼 | 필요하면 추출 스크립트로 다시 캡처하거나 USB·클라우드로 복사 |
 | `references\sections\*\screenshots\` | 업종 분석 캡처, 용량이 큼 | `tools\section-scan.js`로 다시 캡처 (각 업종 폴더 README에 명령) |
+| `references\admin\*\screenshots\` | 관리자 디자인 시스템 문서 그림 (Shopify 등 저작물) | 필요하면 각 시스템 문서에서 다시 보기. 분석 내용은 문서에 모두 정리되어 있어 없어도 됨 |
+| Claude Code 메모리 (`C:\Users\사용자\.claude\projects\…\memory\`) | 컴퓨터마다 따로 저장됨 | 옮길 필요 없음. 중요한 결정은 모두 `CLAUDE.md`와 `docs\progress.md`에 적혀 있음 |
 
 ## 6. Git 사용 방법
 ### 처음 한 번
@@ -95,3 +110,6 @@ git push
 |---|---|
 | `npx playwright` 실행 시 브라우저가 없다고 나옴 | `npx playwright install chromium` |
 | `git push` 거절됨 | 먼저 `git pull` 한 뒤 다시 push |
+| 견본 페이지 글꼴이 이상함 | 인터넷 연결 확인 (Pretendard를 CDN에서 불러옴) |
+| 견본 페이지가 안 열림 / 스타일이 없음 | 파일을 직접 더블클릭하지 말고 VS Code **Open with Live Server**로 열기 (상대 경로 CSS) |
+| (Claude 작업 참고) Git Bash에서 `/경로` 인자가 `C:\Program Files\Git\경로`로 바뀜 | 명령 앞에 `MSYS_NO_PATHCONV=1` (2026-12-24 Carbon 분석 때 겪음) |
