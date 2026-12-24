@@ -1,7 +1,7 @@
 # 진행 기록
 
 ## 현재 단계
-5단계(사이트별 분석)를 마쳤습니다. KRDS(10개 페이지), 토스(9개 페이지), Stripe(8개 페이지). 다음은 6단계(세 곳 비교 → `guide\` 1~2층 확정)입니다. 결정 제안은 `references\03_stripe\notes.md`의 "3개 사이트 비교와 결정 제안" 표에 있습니다.
+6단계(가이드 확정)를 마쳤습니다. `guide\`에 1층(기초)·2층(컴포넌트)과 코드(`tokens.css`, `base.css`, `components.css`)가 있고, `showcase\index.html`에서 눈으로 확인할 수 있습니다. 다음은 7단계(01~04 프로젝트에 적용)와 업종별 섹션 분석(3층)입니다.
 
 ## 지금까지 정한 것
 - `references`(관찰 기록)와 `guide`(내 기준)를 나눈다.
@@ -19,17 +19,30 @@
 | 추출 스크립트 | `.claude\skills\extract-design-system\scripts\extract.js` |
 
 ## 다음 할 일
-1. 결정 제안 표 검토 (사용자) → 남은 결정: 주 색상, 다크 모드 여부
-2. `guide\` 1층(foundations)·2층(components) 확정 문서와 `guide\tokens\tokens.css` 작성
-3. `showcase\` 페이지로 눈으로 확인
-4. 업종별 섹션 분석 시작 (`guide\patterns\README.md`의 순서: 교육 → 창업 → B2B)
-5. 세 사이트 결과를 F12로 직접 확인해 보기
+1. 쇼케이스 직접 열어 보기 (VS Code → `showcase\index.html` 우클릭 → Open with Live Server)
+2. 업종별 섹션 분석 시작 (3층, `guide\patterns\README.md`의 순서: 교육 → 창업 → B2B)
+3. 7단계: 01~04 프로젝트 중 하나에 가이드 적용해 보기 (추천: 01_ybedu-landing, 교육 섹션 분석과 함께)
+4. 필요해지면: 모달, 탭, 아코디언(FAQ) 컴포넌트 추가, 다크 모드
+
+## 지금까지 정한 것 (6단계, 2026-12-24)
+- 주 색상: **B안** 바꿀 수 있는 구조 (`--brand-*`). 기본 파랑 #2257db, 예시 green·purple
+- 다크 모드: **B안** 나중에. 의미 이름(2층)만 쓰도록 해서 연결만 바꾸면 되게 준비
+- 핵심 값: Pretendard, 본문 16/400/1.6, 버튼·입력 8px·카드 12px, 높이 32/40/48/56, 콘텐츠 1200px, 화면 폭 768/1024/1280 (모바일 우선), 섹션 간격 72/120
+- 색상 규칙: 500단계 3:1 이상, 600단계 이상 4.5:1 이상 (`tools\check-contrast.js`로 검사)
 
 ## 지금까지 정한 것 (추가)
 - 업종별 섹션 구성은 디자인 가이드 3층(패턴)으로 넣는다. 3개 사이트 분석과 1~2층 확정 뒤에 시작한다 (2026-12-24)
 - 섹션 관찰 기록은 `references\sections\업종\`, 확정 기준은 `guide\patterns\`
 
 ## 변경 기록
+### 2026-12-24 (6단계: 가이드 확정)
+- 코드: `guide\tokens\tokens.css`(3층 토큰, 색상표 6종, 브랜드 교체 구조, 다크 모드 자리), `guide\tokens\base.css`(Pretendard, 기본 요소, 레이아웃·접근성 도우미), `guide\components\components.css`(버튼, 입력창, 카드·배지, 섹션 제목, 헤더, 푸터)
+- 문서: `guide\README.md`(사용법, 핵심 값, 규칙 10가지), `guide\foundations\`(color, typography, spacing-layout, shape-elevation), `guide\components\`(button, input, card, section-heading, header-footer)
+- 도구: `tools\check-contrast.js` (색상표 대비 검사, 현재 전부 통과)
+- 쇼케이스: `showcase\index.html` (색상표·대비, 글자, 여백, 모서리, 그림자, 버튼, 입력창, 카드, 헤더·푸터, 브랜드 바꾸기 시연)
+  - Playwright로 1440px·390px 화면 확인: 글꼴 로드됨, 가로 넘침 없음, 콘솔 오류 없음
+  - 확인 중 고친 것: 카드 안 배지가 폭 전체로 늘어나던 문제, 메뉴로 이동 시 고정 헤더가 제목을 가리던 문제
+
 ### 2026-12-24 (Stripe 세부 분석)
 - `references\03_stripe\` 작성 (첫 화면, 가격, 결제 제품, 고객 사례, 영업 문의, 회사소개, 대시보드 로그인, 개발자 문서)
   - CSS 변수 `--hds-*`에서 3층 토큰 구조 확인. 주 색상 #533afd(대비 6.19), 회색 neutral 25~990, 본문 16px/300, 모서리 버튼 4·카드 6px, 그림자 5단계(남색), 콘텐츠 1264px, 12칼럼, 화면 폭 640/940 (모바일 우선)

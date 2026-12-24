@@ -22,7 +22,14 @@ UIUX 시스템이 잘 갖춰진 웹사이트를 분석해 디자인 시스템(�
 
 ## 현재 상태
 - 1~4단계 완료. 참고 사이트 확정: 01 KRDS, 02 토스, 03 Stripe (`docs\site-list.md`).
-- 5단계 완료: 01 KRDS, 02 토스, 03 Stripe 세부 분석.
-- 3개 사이트 비교와 결정 제안: `references\03_stripe\notes.md`. 사용자 검토 후 6단계(`guide\` 1~2층 확정)로 진행.
+- 5단계 완료: 01 KRDS, 02 토스, 03 Stripe 세부 분석. 비교·결정 근거: `references\03_stripe\notes.md`.
+- 6단계 완료 (가이드 v1.0): `guide\README.md`가 입구. 코드는 `guide\tokens\tokens.css`, `base.css`, `guide\components\components.css`. 견본 `showcase\index.html`.
+- 결정: 브랜드 색은 바꿀 수 있는 구조(B안, `--brand-*`), 다크 모드는 나중(B안).
+- 다음: 업종별 섹션 분석(3층) → 01~04 프로젝트 적용(7단계).
+
+## 가이드 코드 규칙
+- 화면·컴포넌트 CSS에서는 2층 의미 이름(`--text-*`, `--bg-*`, `--border-*`, `--action-*`)만 쓴다. 색 코드나 1층(`--color-*`)을 직접 쓰지 않는다.
+- 색상표를 고치거나 새 브랜드 색을 만들면 `node tools\check-contrast.js`로 검사한다 (500단계 3:1, 600단계 이상 4.5:1).
+- 컴포넌트를 고치면 `showcase\index.html`을 Playwright로 1440px·390px에서 캡처해 확인한다.
 - 업종별 섹션 구성은 가이드 3층(`guide\patterns\`)으로 넣기로 결정. 3개 사이트 분석과 guide 1~2층 확정 뒤 시작.
 - 사이트 분석 결과 파일: meta.md, tokens.json, foundations.md, components.md, layout.md, notes.md, raw-extract.json

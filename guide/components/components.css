@@ -1,0 +1,306 @@
+/* ==========================================================================
+   컴포넌트 (components.css)  ·  tokens.css, base.css 다음에 불러온다
+   2층 의미 이름(--text-*, --action-* …)만 사용한다.
+   설명과 사용 규칙: guide/components/*.md
+   ========================================================================== */
+
+
+/* ==========================================================================
+   1. 버튼 (button.md)
+   <button class="btn btn--solid">신청하기</button>
+   종류: --solid(주) --soft(연한 채움) --outline(윤곽선) --ghost(글자)
+   크기: --sm(32) --md(40) 기본(48) --xl(56)   폭: --block(꽉 참)
+   ========================================================================== */
+.btn {
+  --btn-height: var(--control-lg);
+  --btn-padding-x: var(--space-5);
+  --btn-radius: var(--radius-md);
+  --btn-font-size: var(--font-size-body);
+  --btn-bg: transparent;
+  --btn-color: var(--text-solid);
+  --btn-border: transparent;
+
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-height: var(--btn-height);          /* 글자가 커져도 깨지지 않게 min-height */
+  padding: 0 var(--btn-padding-x);        /* 위아래 여백 0, 높이로 맞춤 (KRDS) */
+  border: var(--border-width) solid var(--btn-border);
+  border-radius: var(--btn-radius);
+  background: var(--btn-bg);
+  color: var(--btn-color);
+  font-size: var(--btn-font-size);
+  font-weight: var(--font-weight-semibold);  /* 한글 버튼은 600 (토스) */
+  line-height: var(--line-height-tight);
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  user-select: none;
+  transition: background-color var(--duration) var(--ease),
+              border-color var(--duration) var(--ease),
+              color var(--duration) var(--ease);
+}
+.btn:hover { color: var(--btn-color); }
+
+/* 종류 */
+.btn--solid   { --btn-bg: var(--action-solid); --btn-color: var(--text-on-solid); }
+.btn--solid:hover  { --btn-bg: var(--action-solid-hover); }
+.btn--solid:active { --btn-bg: var(--action-solid-active); }
+
+.btn--soft    { --btn-bg: var(--action-soft); --btn-color: var(--text-brand); }
+.btn--soft:hover  { --btn-bg: var(--action-soft-hover); }
+.btn--soft:active { --btn-bg: var(--action-soft-active); }
+
+.btn--outline { --btn-bg: var(--bg-base); --btn-color: var(--text-brand); --btn-border: var(--action-outline); }
+.btn--outline:hover  { --btn-border: var(--action-solid); --btn-bg: var(--action-soft); }
+.btn--outline:active { --btn-bg: var(--action-soft-hover); }
+
+.btn--ghost   { --btn-color: var(--text-solid); --btn-padding-x: var(--space-3); }
+.btn--ghost:hover  { --btn-bg: var(--action-ghost-hover); }
+.btn--ghost:active { --btn-bg: var(--action-ghost-active); }
+
+/* 어두운 배경 위 */
+.btn--inverse { --btn-bg: var(--color-white); --btn-color: var(--color-grey-900); }
+.btn--inverse:hover { --btn-bg: var(--color-grey-100); }
+
+/* 크기 */
+.btn--sm { --btn-height: var(--control-sm); --btn-padding-x: var(--space-3); --btn-radius: var(--radius-sm); --btn-font-size: var(--font-size-body-sm); }
+.btn--md { --btn-height: var(--control-md); --btn-padding-x: var(--space-4); --btn-font-size: var(--font-size-body-sm); }
+.btn--xl { --btn-height: var(--control-xl); --btn-padding-x: var(--space-6); --btn-font-size: var(--font-size-body-lg); }
+.btn--block { display: flex; width: 100%; }
+
+/* 오른쪽 화살표 (Stripe): <span class="btn__arrow" aria-hidden="true"></span> */
+.btn__arrow {
+  width: 0.45em; height: 0.45em;
+  border-top: 2px solid currentColor; border-right: 2px solid currentColor;
+  transform: rotate(45deg); margin-left: -2px;
+  transition: transform var(--duration) var(--ease);
+}
+.btn:hover .btn__arrow { transform: translateX(2px) rotate(45deg); }
+
+/* 비활성: 투명도 대신 고정 회색 (KRDS) */
+.btn:disabled, .btn[aria-disabled="true"] {
+  --btn-bg: var(--action-disabled-bg);
+  --btn-color: var(--action-disabled-text);
+  --btn-border: transparent;
+  cursor: not-allowed;
+}
+
+/* 로딩: 글자를 숨겨도 버튼 너비는 그대로 (토스) */
+.btn[aria-busy="true"] { color: transparent; pointer-events: none; }
+.btn[aria-busy="true"]::after {
+  content: ""; position: absolute; inset: 0; margin: auto;
+  width: 1.1em; height: 1.1em; border-radius: 50%;
+  border: 2px solid var(--btn-color); border-right-color: transparent;
+  animation: btn-spin 0.7s linear infinite;
+}
+@keyframes btn-spin { to { transform: rotate(360deg); } }
+
+/* 버튼 묶음: 주 버튼 + 보조 버튼 (Stripe) */
+.btn-group { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+@media (max-width: 767px) {
+  .btn-group--stack-mobile { flex-direction: column; }
+  .btn-group--stack-mobile > .btn { width: 100%; min-height: var(--control-xl); }
+}
+
+
+/* ==========================================================================
+   2. 입력창 (input.md)
+   <div class="field">
+     <label class="field__label" for="name">이름</label>
+     <input class="field__input" id="name" aria-describedby="name-help">
+     <p class="field__help" id="name-help">도움말</p>
+   </div>
+   ========================================================================== */
+.field { display: flex; flex-direction: column; gap: var(--space-2); }
+
+.field__label {
+  font-size: var(--font-size-body-sm);
+  font-weight: var(--font-weight-semibold);
+  color: var(--text-solid);
+  line-height: var(--line-height-tight);
+}
+.field__required { color: var(--danger-text); margin-left: 2px; }
+
+.field__input {
+  width: 100%;
+  min-height: var(--control-lg);
+  padding: var(--space-3) var(--space-4);
+  border: var(--border-width) solid var(--border-strong);   /* 대비 3:1 이상 (KRDS) */
+  border-radius: var(--radius-md);
+  background: var(--bg-base);
+  color: var(--text-solid);
+  font-size: 16px;   /* 16px 미만이면 아이폰이 화면을 확대해 버림 */
+  line-height: var(--line-height-tight);
+  transition: border-color var(--duration-fast) var(--ease), box-shadow var(--duration-fast) var(--ease);
+}
+.field__input::placeholder { color: var(--text-quiet); }
+.field__input:hover { border-color: var(--color-grey-600); }
+.field__input:focus {
+  outline: none;
+  border-color: var(--border-brand);
+  box-shadow: 0 0 0 3px var(--brand-100);
+}
+.field__input[aria-invalid="true"] { border-color: var(--danger-text); }
+.field__input[aria-invalid="true"]:focus { box-shadow: 0 0 0 3px var(--danger-border); }
+.field__input:disabled, .field__input[readonly] {
+  background: var(--bg-muted); color: var(--text-subdued); border-color: var(--border-default); cursor: not-allowed;
+}
+.field__input--xl { min-height: var(--control-xl); font-size: var(--font-size-body-lg); }
+
+textarea.field__input { min-height: 144px; resize: vertical; line-height: var(--line-height-body); }
+
+select.field__input {
+  appearance: none;
+  padding-right: var(--space-10);
+  background-image: linear-gradient(45deg, transparent 50%, var(--text-subdued) 50%),
+                    linear-gradient(135deg, var(--text-subdued) 50%, transparent 50%);
+  background-position: calc(100% - 20px) 50%, calc(100% - 15px) 50%;
+  background-size: 5px 5px;
+  background-repeat: no-repeat;
+}
+
+.field__help { font-size: var(--font-size-body-sm); color: var(--text-subdued); line-height: 1.5; }
+/* 오류: 색만 쓰지 않고 아이콘(!)과 글을 함께 (KRDS) */
+.field__error {
+  display: flex; gap: var(--space-1); align-items: flex-start;
+  font-size: var(--font-size-body-sm); color: var(--danger-text); line-height: 1.5;
+}
+.field__error::before {
+  content: "!"; flex: none; display: inline-grid; place-items: center;
+  width: 16px; height: 16px; margin-top: 2px; border-radius: 50%;
+  background: var(--danger-icon); color: var(--color-white);
+  font-size: 11px; font-weight: var(--font-weight-bold);
+}
+
+/* 입력창 + 버튼 한 줄 (예: 인증번호 받기) */
+.field__row { display: flex; gap: var(--space-2); }
+.field__row > .field__input { flex: 1; }
+
+/* 체크박스·라디오 */
+.check { display: inline-flex; align-items: center; gap: var(--space-2); min-height: var(--control-md); cursor: pointer; color: var(--text-solid); }
+.check input { width: 20px; height: 20px; margin: 0; accent-color: var(--action-solid); }
+
+
+/* ==========================================================================
+   3. 카드 (card.md)
+   기본: 테두리 + 그림자 없음 (3곳 공통) / 떠 있는 카드만 그림자
+   ========================================================================== */
+.card {
+  display: flex; flex-direction: column;
+  background: var(--bg-base);
+  border: var(--border-width) solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  color: var(--text-soft);
+}
+.card__media { aspect-ratio: 16 / 10; background: var(--bg-muted); object-fit: cover; width: 100%; }
+.card__body { display: flex; flex-direction: column; gap: var(--space-2); padding: var(--space-5); flex: 1; }
+@media (min-width: 1024px) { .card__body { padding: var(--space-6); } }
+.card__eyebrow { font-size: var(--font-size-caption); font-weight: var(--font-weight-semibold); color: var(--text-brand); }
+.card__title { font-size: var(--font-size-h4); color: var(--text-solid); line-height: var(--line-height-heading); }
+.card__text { font-size: var(--font-size-body-sm); color: var(--text-subdued); line-height: 1.6; }
+.card__footer { margin-top: auto; padding-top: var(--space-3); }
+
+.card--filled { background: var(--bg-subdued); border-color: transparent; }
+.card--elevated { border-color: transparent; box-shadow: var(--shadow-md); }
+
+/* 눌러서 이동하는 카드: 전체가 링크 */
+.card--interactive { text-decoration: none; transition: box-shadow var(--duration) var(--ease), transform var(--duration) var(--ease), border-color var(--duration) var(--ease); }
+.card--interactive:hover { box-shadow: var(--shadow-md); transform: translateY(-2px); border-color: var(--border-default); color: var(--text-soft); }
+
+.card-grid { display: grid; gap: var(--gap-list); grid-template-columns: 1fr; }
+@media (min-width: 768px)  { .card-grid--2, .card-grid--3 { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1024px) { .card-grid--3 { grid-template-columns: repeat(3, 1fr); } }
+
+/* 배지 */
+.badge {
+  display: inline-flex; align-items: center; gap: var(--space-1);
+  align-self: flex-start;   /* 세로 묶음 안에서도 글자 길이만큼만 */
+  height: 24px; padding: 0 var(--space-2); border-radius: var(--radius-xs);
+  font-size: var(--font-size-caption); font-weight: var(--font-weight-semibold);
+  background: var(--bg-brand-soft); color: var(--text-brand);
+}
+.badge--neutral { background: var(--bg-muted); color: var(--text-soft); }
+.badge--success { background: var(--success-bg); color: var(--success-text); }
+.badge--danger  { background: var(--danger-bg);  color: var(--danger-text); }
+
+
+/* ==========================================================================
+   4. 섹션 제목 (section-heading.md)
+   작은 머리글(토스) + 두 가지 색 제목(Stripe)
+   <div class="section-heading">
+     <p class="section-heading__eyebrow">커리큘럼</p>
+     <h2 class="section-heading__title">진한 제목. <span>연한 설명이 이어집니다.</span></h2>
+   </div>
+   ========================================================================== */
+.section-heading { display: flex; flex-direction: column; gap: var(--gap-heading-body); max-width: 720px; margin-bottom: var(--gap-block); }
+.section-heading--center { margin-inline: auto; text-align: center; align-items: center; }
+.section-heading__eyebrow {
+  font-size: var(--font-size-body-sm); font-weight: var(--font-weight-semibold);
+  color: var(--text-brand); letter-spacing: 0.02em;
+}
+.section-heading__title { font-size: var(--font-size-h2); }
+.section-heading__title > span { color: var(--text-subdued); }   /* 대비 5.7:1 */
+.section-heading__desc { font-size: var(--font-size-body-lg); color: var(--text-subdued); }
+.section-heading .btn-group { margin-top: var(--space-2); }
+.section-heading--center .btn-group { justify-content: center; }
+
+
+/* ==========================================================================
+   5. 헤더 (header-footer.md)
+   ========================================================================== */
+.site-header {
+  position: sticky; top: 0; z-index: var(--z-header);
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: saturate(180%) blur(12px);
+  border-bottom: var(--border-width) solid var(--border-subtle);
+}
+.site-header__inner { display: flex; align-items: center; gap: var(--space-8); height: var(--header-height); }
+.site-header__logo { font-size: 20px; font-weight: var(--font-weight-bold); color: var(--text-solid); text-decoration: none; letter-spacing: -0.02em; }
+.site-header__nav { display: none; }
+.site-header__nav ul { display: flex; gap: var(--space-1); list-style: none; margin: 0; padding: 0; }
+.site-header__nav a {
+  display: inline-flex; align-items: center; height: var(--control-md); padding: 0 var(--space-3);
+  border-radius: var(--radius-md); color: var(--text-soft); font-size: var(--font-size-body-sm);
+  font-weight: var(--font-weight-semibold); text-decoration: none;
+}
+.site-header__nav a:hover { background: var(--action-ghost-hover); color: var(--text-solid); }
+.site-header__nav a[aria-current="page"] { color: var(--text-brand); }
+.site-header__actions { margin-left: auto; display: flex; align-items: center; gap: var(--space-2); }
+.site-header__menu-btn {
+  display: inline-grid; place-items: center; width: var(--control-md); height: var(--control-md);
+  border: 0; border-radius: var(--radius-md); background: transparent; cursor: pointer; color: var(--text-solid);
+}
+.site-header__menu-btn:hover { background: var(--action-ghost-hover); }
+.site-header__actions .btn--hide-mobile { display: none; }
+@media (min-width: 1024px) {
+  .site-header__nav { display: block; }
+  .site-header__menu-btn { display: none; }
+  .site-header__actions .btn--hide-mobile { display: inline-flex; }
+}
+
+
+/* ==========================================================================
+   6. 푸터 (header-footer.md)
+   순서: 로고·연락처 → 링크 묶음 → 정책 링크 → 저작권 (KRDS)
+   ========================================================================== */
+.site-footer { background: var(--bg-subdued); border-top: var(--border-width) solid var(--border-subtle); padding-block: var(--space-12) var(--space-10); font-size: var(--font-size-body-sm); color: var(--text-subdued); }
+.site-footer__top { display: grid; gap: var(--space-10); grid-template-columns: 1fr; }
+@media (min-width: 768px)  { .site-footer__top { grid-template-columns: 1.4fr 2fr; } }
+.site-footer__brand { display: flex; flex-direction: column; gap: var(--space-3); }
+.site-footer__contact dt { font-weight: var(--font-weight-semibold); color: var(--text-soft); display: inline; }
+.site-footer__contact dd { display: inline; margin: 0 0 0 var(--space-2); }
+.site-footer__contact div { margin-top: var(--space-1); }
+.site-footer__links { display: grid; gap: var(--space-8); grid-template-columns: repeat(2, 1fr); }
+@media (min-width: 1024px) { .site-footer__links { grid-template-columns: repeat(3, 1fr); } }
+.site-footer__group h3 { font-size: var(--font-size-body-sm); color: var(--text-solid); margin-bottom: var(--space-3); letter-spacing: 0; }
+.site-footer__group ul { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-2); }
+.site-footer a { color: var(--text-subdued); text-decoration: none; }
+.site-footer a:hover { color: var(--text-solid); text-decoration: underline; }
+.site-footer__bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--space-4); margin-top: var(--space-10); padding-top: var(--space-6); border-top: var(--border-width) solid var(--border-subtle); }
+.site-footer__policy { display: flex; flex-wrap: wrap; gap: var(--space-4); list-style: none; margin: 0; padding: 0; }
+/* 개인정보 처리방침은 다른 링크와 구분되게 굵게 (KRDS, 법적 요구) */
+.site-footer__policy .is-privacy { font-weight: var(--font-weight-bold); color: var(--text-solid); }

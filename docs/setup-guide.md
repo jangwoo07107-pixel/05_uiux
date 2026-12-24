@@ -40,6 +40,14 @@ npx playwright --version
     node .claude\skills\extract-design-system\scripts\extract.js references\01_사이트이름 https://주소
     ```
 
+## 4-1. 프로젝트 도구 (설치 필요 없음)
+| 도구 | 용도 | 실행 (cmd) |
+|---|---|---|
+| `tools\check-contrast.js` | 색상표의 흰 배경 대비 검사 (500단계 3:1, 600단계 이상 4.5:1) | `node tools\check-contrast.js` 또는 `node tools\check-contrast.js 검사할파일.css` |
+| `showcase\index.html` | 디자인 가이드 견본 페이지 | VS Code에서 파일 우클릭 → **Open with Live Server** |
+
+- 가이드 글꼴(Pretendard)은 인터넷(CDN)에서 불러옵니다. 인터넷이 없으면 기본 글꼴로 보입니다.
+
 ## 5. Git에 없는 파일
 | 파일/폴더 | 이유 | 새 컴퓨터에서 준비하는 방법 |
 |---|---|---|

@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>디자인 가이드 쇼케이스</title>
+  <!-- 가이드 사용법: 이 세 파일을 순서대로 불러오면 된다 -->
+  <link rel="stylesheet" href="../guide/tokens/tokens.css">
+  <link rel="stylesheet" href="../guide/tokens/base.css">
+  <link rel="stylesheet" href="../guide/components/components.css">
+  <style>
+    /* 쇼케이스 페이지 전용 (가이드에는 포함되지 않음) */
+    .sc-nav { display: flex; flex-wrap: wrap; gap: var(--space-1); }
+    .sc-title { font-size: var(--font-size-h3); margin-bottom: var(--space-2); }
+    .sc-desc { color: var(--text-subdued); margin-bottom: var(--space-6); max-width: var(--text-max); }
+    .sc-block + .sc-block { margin-top: var(--space-12); }
+    .sc-label { font-size: var(--font-size-caption); font-weight: 600; color: var(--text-subdued); margin-bottom: var(--space-3); text-transform: uppercase; letter-spacing: .04em; }
+    .sc-row { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3); }
+    .sc-palette { display: grid; grid-template-columns: 72px repeat(10, minmax(0, 1fr)); gap: 4px; align-items: stretch; margin-bottom: 4px; font-size: 11px; }
+    .sc-palette__name { font-weight: 600; color: var(--text-solid); align-self: center; font-size: 13px; }
+    .sc-swatch { border-radius: var(--radius-xs); padding: 8px 6px; min-height: 64px; display: flex; flex-direction: column; justify-content: space-between; line-height: 1.3; }
+    .sc-swatch b { color: inherit; font-weight: 600; }
+    @media (max-width: 767px) { .sc-palette { grid-template-columns: repeat(5, minmax(0, 1fr)); } .sc-palette__name { grid-column: 1 / -1; } }
+    .sc-tokens { display: grid; gap: var(--space-3); grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+    .sc-token { display: flex; align-items: center; gap: var(--space-3); padding: var(--space-3); border: 1px solid var(--border-subtle); border-radius: var(--radius-md); font-size: 13px; }
+    .sc-token__chip { width: 36px; height: 36px; border-radius: var(--radius-sm); border: 1px solid var(--border-subtle); flex: none; }
+    .sc-token code { font-family: var(--font-mono); font-size: 12px; color: var(--text-solid); }
+    .sc-type { display: grid; grid-template-columns: 140px 1fr; gap: var(--space-4); align-items: baseline; padding-block: var(--space-4); border-bottom: 1px solid var(--border-subtle); }
+    .sc-type__meta { font-size: 12px; color: var(--text-subdued); font-family: var(--font-mono); }
+    @media (max-width: 767px) { .sc-type { grid-template-columns: 1fr; gap: var(--space-1); } }
+    .sc-space { display: flex; align-items: center; gap: var(--space-3); font-size: 12px; font-family: var(--font-mono); margin-bottom: 6px; }
+    .sc-space__bar { height: 12px; background: var(--brand-200); border-radius: 2px; }
+    .sc-boxes { display: grid; gap: var(--space-6); grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
+    .sc-box { height: 96px; background: var(--bg-base); border: 1px solid var(--border-subtle); display: grid; place-items: center; font-size: 12px; font-family: var(--font-mono); color: var(--text-subdued); text-align: center; }
+    .sc-brand-bar { background: var(--bg-subdued); border-bottom: 1px solid var(--border-subtle); padding-block: var(--space-3); font-size: 14px; }
+    .sc-hero { padding-block: var(--space-16) var(--space-12); }
+    .sc-hero h1 { font-size: var(--font-size-display); line-height: var(--line-height-display); letter-spacing: var(--letter-spacing-display); }
+    .sc-hero h1 span { color: var(--text-subdued); }
+    .sc-form { display: grid; gap: var(--space-6); grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+    .sc-demo-frame { border: 1px dashed var(--border-default); border-radius: var(--radius-lg); overflow: hidden; }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문 바로가기</a>
+
+  <!-- 브랜드 바꾸기 (B안 구조 시연) -->
+  <div class="sc-brand-bar">
+    <div class="container sc-row">
+      <span>브랜드 색 바꿔 보기:</span>
+      <button class="btn btn--sm btn--outline" type="button" data-set-brand="">파랑 (기본)</button>
+      <button class="btn btn--sm btn--outline" type="button" data-set-brand="green">초록</button>
+      <button class="btn btn--sm btn--outline" type="button" data-set-brand="purple">보라</button>
+      <span class="text-caption">버튼을 누르면 <code>&lt;html data-brand="…"&gt;</code>만 바뀌고 페이지 전체 색이 따라 바뀝니다.</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="site-header__logo" href="#">My Guide</a>
+      <nav class="site-header__nav" aria-label="주 메뉴">
+        <ul>
+          <li><a href="#color" aria-current="page">색상</a></li>
+          <li><a href="#type">글자</a></li>
+          <li><a href="#space">여백</a></li>
+          <li><a href="#button">버튼</a></li>
+          <li><a href="#input">입력창</a></li>
+        </ul>
+      </nav>
+      <div class="site-header__actions">
+        <a class="btn btn--ghost btn--md btn--hide-mobile" href="#">로그인</a>
+        <a class="btn btn--solid btn--md" href="#">상담 신청</a>
+        <button class="site-header__menu-btn" type="button" aria-label="전체 메뉴 열기">
+          <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 히어로 예시 -->
+    <section class="container sc-hero">
+      <div class="section-heading" style="max-width: 860px; margin-bottom: 0;">
+        <p class="section-heading__eyebrow">Design Guide · 2026</p>
+        <h1>세 사이트에서 배운 기준. <span>KRDS의 체계, 토스의 사용성, Stripe의 표현을 하나로 정리했습니다.</span></h1>
+        <div class="btn-group btn-group--stack-mobile">
+          <a class="btn btn--solid" href="#color">가이드 살펴보기 <span class="btn__arrow" aria-hidden="true"></span></a>
+          <a class="btn btn--outline" href="#button">컴포넌트 보기</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 1. 색상 -->
+    <section class="section section--subdued" id="color">
+      <div class="container">
+        <h2 class="sc-title">1. 색상</h2>
+        <p class="sc-desc">각 칸의 숫자는 흰 배경과의 명도 대비입니다. 500단계는 3:1 이상, 600단계 이상은 4.5:1 이상이 되도록 만들었습니다. 화면에서는 아래 "의미 이름"만 씁니다.</p>
+
+        <div class="sc-block">
+          <p class="sc-label">원재료 색상표 (1층)</p>
+          <div id="palettes"></div>
+        </div>
+
+        <div class="sc-block">
+          <p class="sc-label">의미 이름 (2층)</p>
+          <div class="sc-tokens" id="semantic"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. 글자 -->
+    <section class="section" id="type">
+      <div class="container">
+        <h2 class="sc-title">2. 글자</h2>
+        <p class="sc-desc">글꼴 Pretendard, 본문 16px · 줄간격 1.6. 1024px 이상에서 제목이 커집니다. 창 폭을 줄여 확인해 보세요.</p>
+        <div id="type-scale"></div>
+      </div>
+    </section>
+
+    <!-- 3. 여백·모서리·그림자 -->
+    <section class="section section--subdued" id="space">
+      <div class="container">
+        <h2 class="sc-title">3. 여백 · 모서리 · 그림자</h2>
+        <p class="sc-desc">여백은 4px 단위이고 이름은 숫자 × 4px입니다 (--space-4 = 16px).</p>
+        <div class="sc-block" id="space-scale"></div>
+        <div class="sc-block">
+          <p class="sc-label">모서리</p>
+          <div class="sc-boxes" id="radius-scale"></div>
+        </div>
+        <div class="sc-block">
+          <p class="sc-label">그림자 (남색 계열, 2겹)</p>
+          <div class="sc-boxes" id="shadow-scale"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. 버튼 -->
+    <section class="section" id="button">
+      <div class="container">
+        <h2 class="sc-title">4. 버튼</h2>
+        <p class="sc-desc">채운 버튼(solid)은 한 화면에 하나만 씁니다. Tab 키로 이동해 포커스 표시도 확인해 보세요.</p>
+        <div class="sc-block">
+          <p class="sc-label">종류</p>
+          <div class="sc-row">
+            <button class="btn btn--solid" type="button">신청하기 <span class="btn__arrow" aria-hidden="true"></span></button>
+            <button class="btn btn--soft" type="button">자료 받기</button>
+            <button class="btn btn--outline" type="button">자세히 보기</button>
+            <button class="btn btn--ghost" type="button">취소</button>
+          </div>
+        </div>
+        <div class="sc-block">
+          <p class="sc-label">크기: sm 32 · md 40 · 기본 48 · xl 56</p>
+          <div class="sc-row">
+            <button class="btn btn--solid btn--sm" type="button">작은 버튼</button>
+            <button class="btn btn--solid btn--md" type="button">중간 버튼</button>
+            <button class="btn btn--solid" type="button">기본 버튼</button>
+            <button class="btn btn--solid btn--xl" type="button">큰 버튼</button>
+          </div>
+        </div>
+        <div class="sc-block">
+          <p class="sc-label">상태</p>
+          <div class="sc-row">
+            <button class="btn btn--solid" type="button" disabled>비활성</button>
+            <button class="btn btn--outline" type="button" disabled>비활성</button>
+            <button class="btn btn--solid" type="button" aria-busy="true">저장하기</button>
+            <span class="text-caption">← 로딩 중에도 너비가 그대로입니다</span>
+          </div>
+        </div>
+        <div class="sc-block">
+          <p class="sc-label">어두운 배경 위</p>
+          <div class="section--inverse" style="padding: var(--space-8); border-radius: var(--radius-lg);">
+            <div class="sc-row">
+              <button class="btn btn--inverse" type="button">무료 상담 신청 <span class="btn__arrow" aria-hidden="true"></span></button>
+              <span style="color: var(--color-grey-300);">어두운 띠 섹션에서 쓰는 흰 버튼</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. 입력창 -->
+    <section class="section section--subdued" id="input">
+      <div class="container">
+        <h2 class="sc-title">5. 입력창</h2>
+        <p class="sc-desc">모든 입력창에 레이블을 붙입니다. 플레이스홀더는 예시일 뿐 레이블을 대신하지 않습니다. 테두리는 흰 배경 대비 3:1 이상입니다.</p>
+        <form class="sc-form" onsubmit="return false">
+          <div class="field">
+            <label class="field__label" for="f-name">이름 <span class="field__required" aria-hidden="true">*</span></label>
+            <input class="field__input" id="f-name" autocomplete="name" placeholder="홍길동" required aria-describedby="f-name-help">
+            <p class="field__help" id="f-name-help">실명을 입력해 주세요.</p>
+          </div>
+          <div class="field">
+            <label class="field__label" for="f-phone">휴대폰 번호</label>
+            <div class="field__row">
+              <input class="field__input" id="f-phone" type="tel" autocomplete="tel" inputmode="numeric" value="010-1234">
+              <button class="btn btn--outline" type="button">인증</button>
+            </div>
+          </div>
+          <div class="field">
+            <label class="field__label" for="f-email">이메일</label>
+            <input class="field__input" id="f-email" type="email" value="hong@" aria-invalid="true" aria-describedby="f-email-err">
+            <p class="field__error" id="f-email-err">이메일 형식이 올바르지 않습니다. 예: name@example.com</p>
+          </div>
+          <div class="field">
+            <label class="field__label" for="f-course">관심 과정</label>
+            <select class="field__input" id="f-course">
+              <option>선택해 주세요</option><option>웹 기초</option><option>창업 실무</option>
+            </select>
+          </div>
+          <div class="field">
+            <label class="field__label" for="f-disabled">회원 번호 (변경 불가)</label>
+            <input class="field__input" id="f-disabled" value="A-20261224" disabled>
+          </div>
+          <div class="field">
+            <label class="field__label" for="f-msg">문의 내용</label>
+            <textarea class="field__input" id="f-msg" placeholder="궁금한 점을 적어 주세요"></textarea>
+          </div>
+          <div class="field">
+            <span class="field__label">동의</span>
+            <label class="check"><input type="checkbox" checked> 개인정보 수집에 동의합니다 (필수)</label>
+            <label class="check"><input type="checkbox"> 소식 받기 (선택)</label>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- 6. 카드 -->
+    <section class="section" id="card">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-heading__eyebrow">6. 카드 · 섹션 제목</p>
+          <h2 class="section-heading__title">기본 카드는 테두리만. <span>떠 있어야 하는 카드에만 그림자를 씁니다.</span></h2>
+        </div>
+        <div class="card-grid card-grid--3">
+          <article class="card">
+            <div class="card__media" role="img" aria-label="예시 이미지 자리"></div>
+            <div class="card__body">
+              <span class="badge">기본</span>
+              <h3 class="card__title">테두리 카드</h3>
+              <p class="card__text">흰 배경, 테두리 1px, 모서리 12px. 세 사이트 모두 기본 카드에 그림자를 쓰지 않습니다.</p>
+            </div>
+          </article>
+          <a class="card card--interactive" href="#card">
+            <div class="card__body">
+              <span class="card__eyebrow">눌러서 이동</span>
+              <h3 class="card__title">마우스를 올려 보세요</h3>
+              <p class="card__text">카드 전체가 링크일 때만 그림자와 살짝 떠오르는 움직임을 줍니다.</p>
+              <div class="card__footer"><span class="btn btn--ghost btn--sm" style="padding-left:0">자세히 보기 <span class="btn__arrow" aria-hidden="true"></span></span></div>
+            </div>
+          </a>
+          <article class="card card--filled">
+            <div class="card__body">
+              <span class="badge badge--success">채움</span>
+              <h3 class="card__title">채움 카드</h3>
+              <p class="card__text">연한 회색 배경으로 구분합니다. 흰 섹션 안에서 정보를 묶을 때 씁니다.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 마지막 CTA 예시 -->
+    <section class="section section--inverse">
+      <div class="container">
+        <div class="section-heading section-heading--center" style="margin-bottom: 0;">
+          <h2 class="section-heading__title">지금 바로 시작해 보세요. <span style="color: var(--color-grey-400);">마지막 행동 유도 섹션의 예시입니다.</span></h2>
+          <div class="btn-group">
+            <a class="btn btn--inverse btn--xl" href="#">무료 상담 신청 <span class="btn__arrow" aria-hidden="true"></span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__top">
+        <div class="site-footer__brand">
+          <a class="site-header__logo" href="#">My Guide</a>
+          <dl class="site-footer__contact">
+            <div><dt>대표전화</dt><dd>02-000-0000 (평일 09:00~18:00)</dd></div>
+            <div><dt>이메일</dt><dd>hello@example.com</dd></div>
+          </dl>
+        </div>
+        <div class="site-footer__links">
+          <div class="site-footer__group"><h3>가이드</h3><ul><li><a href="#color">색상</a></li><li><a href="#type">글자</a></li><li><a href="#space">여백</a></li></ul></div>
+          <div class="site-footer__group"><h3>컴포넌트</h3><ul><li><a href="#button">버튼</a></li><li><a href="#input">입력창</a></li><li><a href="#card">카드</a></li></ul></div>
+          <div class="site-footer__group"><h3>참고</h3><ul><li><a href="#">KRDS</a></li><li><a href="#">토스</a></li><li><a href="#">Stripe</a></li></ul></div>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        <ul class="site-footer__policy">
+          <li><a class="is-privacy" href="#">개인정보 처리방침</a></li>
+          <li><a href="#">이용약관</a></li>
+        </ul>
+        <p>© 2026 My Guide</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // ---------- 대비 계산 ----------
+    const lum = (rgb) => rgb.map((v) => v / 255).map((v) => (v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4)))
+      .reduce((s, v, i) => s + v * [0.2126, 0.7152, 0.0722][i], 0);
+    const toRgb = (c) => { const m = c.match(/\d+(\.\d+)?/g); return m ? m.slice(0, 3).map(Number) : [0, 0, 0]; };
+    const ratio = (a, b) => { const [h, l] = [lum(toRgb(a)), lum(toRgb(b))].sort((x, y) => y - x); return (h + 0.05) / (l + 0.05); };
+    const resolve = (name) => { const el = document.createElement('i'); el.style.color = `var(${name})`; document.body.append(el); const c = getComputedStyle(el).color; el.remove(); return c; };
+    const raw = (name) => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+
+    // ---------- 색상표 ----------
+    const steps = [50, 100, 200, 300, 400, 500, 600, 700, 800, 900];
+    const palettes = ['grey', 'blue', 'red', 'green', 'orange', 'purple'];
+    function drawPalettes() {
+      document.getElementById('palettes').innerHTML = palettes.map((p) => `
+        <div class="sc-palette"><span class="sc-palette__name">${p}</span>${steps.map((s) => {
+          const c = resolve(`--color-${p}-${s}`); const r = ratio(c, 'rgb(255,255,255)');
+          const fg = r >= 4.5 ? '#fff' : '#141b26';
+          return `<div class="sc-swatch" style="background:${c};color:${fg}"><b>${s}</b><span>${raw(`--color-${p}-${s}`)}<br>${r.toFixed(2)}</span></div>`;
+        }).join('')}</div>`).join('');
+    }
+
+    // ---------- 의미 이름 ----------
+    const semantic = [
+      ['--text-solid', '제목'], ['--text-soft', '본문'], ['--text-subdued', '보조 설명'], ['--text-quiet', '플레이스홀더'],
+      ['--text-brand', '강조·링크'], ['--action-solid', '주 버튼'], ['--action-soft', '연한 버튼'], ['--bg-subdued', '연한 배경'],
+      ['--bg-inverse', '어두운 띠'], ['--border-subtle', '카드 테두리'], ['--border-strong', '입력창 테두리'], ['--focus-color', '포커스'],
+      ['--danger-text', '오류 글자'], ['--success-text', '성공 글자'], ['--warning-text', '주의 글자'], ['--info-text', '안내 글자'],
+    ];
+    function drawSemantic() {
+      document.getElementById('semantic').innerHTML = semantic.map(([n, label]) => {
+        const c = resolve(n); const r = ratio(c, 'rgb(255,255,255)');
+        return `<div class="sc-token"><span class="sc-token__chip" style="background:${c}"></span><div><code>${n}</code><br><span class="text-caption">${label} · 대비 ${r.toFixed(2)}</span></div></div>`;
+      }).join('');
+    }
+
+    // ---------- 글자 ----------
+    const type = [
+      ['text-display', 'display', '--font-size-display', '큰 선언 문구'], ['h1', 'h1', '--font-size-h1', '페이지 제목'],
+      ['h2', 'h2', '--font-size-h2', '섹션 제목'], ['h3', 'h3', '--font-size-h3', '소제목'], ['h4', 'h4', '--font-size-h4', '카드 제목'],
+      ['text-body-lg', 'body-lg', '--font-size-body-lg', '요약, 섹션 설명 문장입니다.'], ['p', 'body', '--font-size-body', '기본 본문입니다. 한글은 단어 단위로 줄을 바꾸고 줄간격을 1.6으로 넉넉하게 둡니다.'],
+      ['text-body-sm', 'body-sm', '--font-size-body-sm', '부가 설명, 카드 설명'], ['text-caption', 'caption', '--font-size-caption', '최소 크기. 꼭 읽지 않아도 되는 정보만'],
+    ];
+    function drawType() {
+      document.getElementById('type-scale').innerHTML = type.map(([tag, name, v, text]) => {
+        const el = ['h1', 'h2', 'h3', 'h4', 'p'].includes(tag) ? `<${tag}>${text}</${tag}>` : `<p class="${tag}">${text}</p>`;
+        return `<div class="sc-type"><div class="sc-type__meta">${name}<br>${raw(v)}</div>${el}</div>`;
+      }).join('');
+    }
+
+    // ---------- 여백·모서리·그림자 ----------
+    function drawSpace() {
+      const sp = [1, 2, 3, 4, 5, 6, 8, 10, 12, 16, 20, 24, 30, 40];
+      document.getElementById('space-scale').innerHTML = '<p class="sc-label">여백 단계</p>' + sp.map((n) =>
+        `<div class="sc-space"><span style="width:90px">--space-${n}</span><span style="width:48px">${raw(`--space-${n}`)}</span><span class="sc-space__bar" style="width:var(--space-${n})"></span></div>`).join('');
+      document.getElementById('radius-scale').innerHTML = ['xs', 'sm', 'md', 'lg', 'xl', '2xl', 'full'].map((r) =>
+        `<div class="sc-box" style="border-radius:var(--radius-${r})">--radius-${r}<br>${raw(`--radius-${r}`)}</div>`).join('');
+      document.getElementById('shadow-scale').innerHTML = ['sm', 'md', 'lg', 'xl', 'product'].map((s) =>
+        `<div class="sc-box" style="border:0;border-radius:var(--radius-lg);box-shadow:var(--shadow-${s})">--shadow-${s}</div>`).join('');
+    }
+
+    function drawAll() { drawPalettes(); drawSemantic(); drawType(); drawSpace(); }
+    drawAll();
+
+    // ---------- 브랜드 바꾸기 ----------
+    document.querySelectorAll('[data-set-brand]').forEach((b) => b.addEventListener('click', () => {
+      const v = b.dataset.setBrand;
+      if (v) document.documentElement.dataset.brand = v; else delete document.documentElement.dataset.brand;
+      drawSemantic();
+    }));
+  </script>
+</body>
+</html>

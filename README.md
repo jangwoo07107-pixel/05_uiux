@@ -11,7 +11,7 @@
 | 3 | 스킬 준비 (`extract-design-system`) | ✅ 완료 |
 | 4 | 참고 사이트 고르기 (KRDS, 토스, Stripe) | ✅ 완료 |
 | 5 | 사이트별 디자인 추출 (KRDS, 토스, Stripe) | ✅ 완료 |
-| 6 | 하나의 가이드로 합치기 | ⏳ 예정 |
+| 6 | 하나의 가이드로 합치기 (`guide\`, `showcase\`) | ✅ 완료 |
 | 7 | 쇼케이스 페이지와 실제 프로젝트 적용 | ⏳ 예정 |
 
 ## 폴더
@@ -25,6 +25,8 @@
 | `docs/` | 문서 |
 
 ## 문서
+- **[디자인 가이드 사용법](guide/README.md)** ← 프로젝트에 적용할 때 먼저 읽기
+- 쇼케이스: `showcase/index.html` (Live Server로 열기)
 - [진행 기록](docs/progress.md)
 - [새 컴퓨터 셋팅](docs/setup-guide.md)
 - [디자인 추출 절차](docs/method.md)
