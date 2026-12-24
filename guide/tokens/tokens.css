@@ -96,6 +96,42 @@
   --color-purple-800: #3d258c;
   --color-purple-900: #2b1b63;
 
+  /* 청록 (브랜드 후보: 차분함, 의료·컨설팅) */
+  --color-teal-50:  #effcfb;
+  --color-teal-100: #d3f5f2;
+  --color-teal-200: #a8ebe5;
+  --color-teal-300: #6fd8d0;
+  --color-teal-400: #2fbdb4;
+  --color-teal-500: #14988f;
+  --color-teal-600: #0f7a73;
+  --color-teal-700: #10625d;
+  --color-teal-800: #114f4b;
+  --color-teal-900: #0b3835;
+
+  /* 로즈 (브랜드 후보: 감성, 뷰티·라이프스타일) */
+  --color-rose-50:  #fff1f4;
+  --color-rose-100: #ffe2e8;
+  --color-rose-200: #ffc6d3;
+  --color-rose-300: #fd98b0;
+  --color-rose-400: #f8648a;
+  --color-rose-500: #e63b6a;
+  --color-rose-600: #c32656;
+  --color-rose-700: #a11e48;
+  --color-rose-800: #821c3f;
+  --color-rose-900: #5c142d;
+
+  /* 따뜻한 회색 (주황·로즈처럼 따뜻한 브랜드와 짝) */
+  --color-stone-50:  #fafaf8;
+  --color-stone-100: #f4f3f0;
+  --color-stone-200: #e7e5e0;
+  --color-stone-300: #d4d0c9;
+  --color-stone-400: #aba59c;
+  --color-stone-500: #837c72;
+  --color-stone-600: #645e55;
+  --color-stone-700: #4b463f;
+  --color-stone-800: #322e29;
+  --color-stone-900: #1c1a17;
+
   /* 반투명 회색 (토스 greyOpacity, Stripe 50A 방식): 어떤 배경 위에서도 자연스럽게 */
   --color-grey-alpha-50:  rgba(20, 40, 80, 0.03);
   --color-grey-alpha-100: rgba(20, 40, 80, 0.06);
@@ -105,9 +141,11 @@
 
 
 /* --------------------------------------------------------------------------
-   브랜드 (B안: 바꿀 수 있는 구조)
-   기본은 파랑. 프로젝트에서 바꾸려면 자기 CSS에서 --brand-* 를 덮어쓴다.
-   주의: <html> 요소(:root)에서 바꿔야 2층 의미 이름까지 함께 바뀐다.
+   브랜드 세트 (B안: 바꿀 수 있는 구조)  ·  설명: guide/foundations/color-combinations.md
+   세트 = 브랜드 색(--brand-*) + 강조색(--accent-*) + 회색 온도(--neutral-*)
+   기본은 파랑 세트. 바꾸는 법:
+     ① 미리 만든 세트:  <html data-brand="teal">  (섹션 하나에만 붙여도 됨)
+     ② 새 색:           내 CSS의 :root 에서 --brand-* / --accent-* / --neutral-* 를 덮어쓰기
    -------------------------------------------------------------------------- */
 :root {
   --brand-50:  var(--color-blue-50);
@@ -120,46 +158,100 @@
   --brand-700: var(--color-blue-700);
   --brand-800: var(--color-blue-800);
   --brand-900: var(--color-blue-900);
+
+  /* 강조색: 화면의 5~10%만 (배지, 하이라이트, 작은 포인트) */
+  --accent-50:  var(--color-orange-50);
+  --accent-100: var(--color-orange-100);
+  --accent-500: var(--color-orange-500);
+  --accent-600: var(--color-orange-600);
+
+  /* 회색 온도: 차가운 브랜드 = 푸른 회색, 따뜻한 브랜드 = 따뜻한 회색 */
+  --neutral-50:  var(--color-grey-50);
+  --neutral-100: var(--color-grey-100);
+  --neutral-200: var(--color-grey-200);
+  --neutral-300: var(--color-grey-300);
+  --neutral-400: var(--color-grey-400);
+  --neutral-500: var(--color-grey-500);
+  --neutral-600: var(--color-grey-600);
+  --neutral-700: var(--color-grey-700);
+  --neutral-800: var(--color-grey-800);
+  --neutral-900: var(--color-grey-900);
 }
 
-/* 미리 만든 브랜드 예시: <html data-brand="green"> 처럼 쓴다 */
-:root[data-brand="green"] {
-  --brand-50:  var(--color-green-50);
-  --brand-100: var(--color-green-100);
-  --brand-200: var(--color-green-200);
-  --brand-300: var(--color-green-300);
-  --brand-400: var(--color-green-400);
-  --brand-500: var(--color-green-500);
-  --brand-600: var(--color-green-600);
-  --brand-700: var(--color-green-700);
-  --brand-800: var(--color-green-800);
-  --brand-900: var(--color-green-900);
+/* 따뜻한 회색으로 바꾸는 묶음 (주황·로즈 세트에서 사용) */
+[data-brand="orange"], [data-brand="rose"], [data-neutral="warm"] {
+  --neutral-50:  var(--color-stone-50);
+  --neutral-100: var(--color-stone-100);
+  --neutral-200: var(--color-stone-200);
+  --neutral-300: var(--color-stone-300);
+  --neutral-400: var(--color-stone-400);
+  --neutral-500: var(--color-stone-500);
+  --neutral-600: var(--color-stone-600);
+  --neutral-700: var(--color-stone-700);
+  --neutral-800: var(--color-stone-800);
+  --neutral-900: var(--color-stone-900);
 }
-:root[data-brand="purple"] {
-  --brand-50:  var(--color-purple-50);
-  --brand-100: var(--color-purple-100);
-  --brand-200: var(--color-purple-200);
-  --brand-300: var(--color-purple-300);
-  --brand-400: var(--color-purple-400);
-  --brand-500: var(--color-purple-500);
-  --brand-600: var(--color-purple-600);
-  --brand-700: var(--color-purple-700);
-  --brand-800: var(--color-purple-800);
+
+/* 세트 2. 초록 (성장): 창업, 친환경, 건강 · 강조 주황 */
+[data-brand="green"] {
+  --brand-50: var(--color-green-50); --brand-100: var(--color-green-100); --brand-200: var(--color-green-200);
+  --brand-300: var(--color-green-300); --brand-400: var(--color-green-400); --brand-500: var(--color-green-500);
+  --brand-600: var(--color-green-600); --brand-700: var(--color-green-700); --brand-800: var(--color-green-800);
+  --brand-900: var(--color-green-900);
+  --accent-50: var(--color-orange-50); --accent-100: var(--color-orange-100);
+  --accent-500: var(--color-orange-500); --accent-600: var(--color-orange-600);
+}
+/* 세트 3. 보라 (혁신): IT, SaaS, B2B 기술 · 강조 로즈 */
+[data-brand="purple"] {
+  --brand-50: var(--color-purple-50); --brand-100: var(--color-purple-100); --brand-200: var(--color-purple-200);
+  --brand-300: var(--color-purple-300); --brand-400: var(--color-purple-400); --brand-500: var(--color-purple-500);
+  --brand-600: var(--color-purple-600); --brand-700: var(--color-purple-700); --brand-800: var(--color-purple-800);
   --brand-900: var(--color-purple-900);
+  --accent-50: var(--color-rose-50); --accent-100: var(--color-rose-100);
+  --accent-500: var(--color-rose-500); --accent-600: var(--color-rose-600);
+}
+/* 세트 4. 주황 (활기): 어린이 교육, 생활, 커뮤니티 · 강조 청록 · 따뜻한 회색 */
+[data-brand="orange"] {
+  --brand-50: var(--color-orange-50); --brand-100: var(--color-orange-100); --brand-200: var(--color-orange-200);
+  --brand-300: var(--color-orange-300); --brand-400: var(--color-orange-400); --brand-500: var(--color-orange-500);
+  --brand-600: var(--color-orange-600); --brand-700: var(--color-orange-700); --brand-800: var(--color-orange-800);
+  --brand-900: var(--color-orange-900);
+  --accent-50: var(--color-teal-50); --accent-100: var(--color-teal-100);
+  --accent-500: var(--color-teal-500); --accent-600: var(--color-teal-600);
+}
+/* 세트 5. 청록 (차분함): 컨설팅, 의료·상담, 전문 서비스 · 강조 로즈 */
+[data-brand="teal"] {
+  --brand-50: var(--color-teal-50); --brand-100: var(--color-teal-100); --brand-200: var(--color-teal-200);
+  --brand-300: var(--color-teal-300); --brand-400: var(--color-teal-400); --brand-500: var(--color-teal-500);
+  --brand-600: var(--color-teal-600); --brand-700: var(--color-teal-700); --brand-800: var(--color-teal-800);
+  --brand-900: var(--color-teal-900);
+  --accent-50: var(--color-rose-50); --accent-100: var(--color-rose-100);
+  --accent-500: var(--color-rose-500); --accent-600: var(--color-rose-600);
+}
+/* 세트 6. 로즈 (감성): 뷰티, 패션, 라이프스타일 · 강조 보라 · 따뜻한 회색 */
+[data-brand="rose"] {
+  --brand-50: var(--color-rose-50); --brand-100: var(--color-rose-100); --brand-200: var(--color-rose-200);
+  --brand-300: var(--color-rose-300); --brand-400: var(--color-rose-400); --brand-500: var(--color-rose-500);
+  --brand-600: var(--color-rose-600); --brand-700: var(--color-rose-700); --brand-800: var(--color-rose-800);
+  --brand-900: var(--color-rose-900);
+  --accent-50: var(--color-purple-50); --accent-100: var(--color-purple-100);
+  --accent-500: var(--color-purple-500); --accent-600: var(--color-purple-600);
 }
 
 
 /* --------------------------------------------------------------------------
    2층. 의미 이름 (semantic)
    이름 규칙: 역할(text, bg, border, action) + 강도(solid > soft > subdued > quiet)
+   선택자에 [data-brand], [data-neutral]을 함께 둔 이유: 세트를 붙인 요소에서
+   의미 이름을 다시 계산해야 그 안의 색이 바뀐다 (섹션 하나에만 세트 적용 가능)
    -------------------------------------------------------------------------- */
-:root {
+:root, [data-brand], [data-neutral] {
   /* 글자 */
-  --text-solid:    var(--color-grey-900);  /* 제목, 진한 글자        17.3:1 */
-  --text-soft:     var(--color-grey-700);  /* 본문                    8.5:1 */
-  --text-subdued:  var(--color-grey-600);  /* 보조 설명, 도움말       5.7:1 */
-  --text-quiet:    var(--color-grey-500);  /* 플레이스홀더, 큰 글자만 3.7:1 */
-  --text-disabled: var(--color-grey-400);
+  --text-solid:    var(--neutral-900);  /* 제목, 진한 글자        17.3:1 */
+  --text-soft:     var(--neutral-700);  /* 본문                    8.5:1 */
+  --text-subdued:  var(--neutral-600);  /* 보조 설명, 도움말       5.7:1 */
+  --text-quiet:    var(--neutral-500);  /* 플레이스홀더, 큰 글자만 3.7:1 */
+  --text-disabled: var(--neutral-400);
   --text-on-solid: var(--color-white);     /* 진한 배경 위 글자 */
   --text-brand:    var(--brand-600);       /* 강조 글자, 링크 */
   --text-link:     var(--brand-600);
@@ -167,16 +259,16 @@
 
   /* 배경 */
   --bg-base:       var(--color-white);     /* 기본 배경 */
-  --bg-subdued:    var(--color-grey-50);   /* 연한 섹션 배경, 푸터 */
-  --bg-muted:      var(--color-grey-100);  /* 비활성 입력창, 코드 */
-  --bg-inverse:    var(--color-grey-900);  /* 어두운 띠 섹션 */
+  --bg-subdued:    var(--neutral-50);   /* 연한 섹션 배경, 푸터 */
+  --bg-muted:      var(--neutral-100);  /* 비활성 입력창, 코드 */
+  --bg-inverse:    var(--neutral-900);  /* 어두운 띠 섹션 */
   --bg-brand-soft: var(--brand-50);        /* 연한 강조 배경 */
   --bg-dim:        var(--color-dim);
 
   /* 테두리 */
-  --border-subtle:  var(--color-grey-200); /* 카드, 구분선 */
-  --border-default: var(--color-grey-300); /* 표 */
-  --border-strong:  var(--color-grey-500); /* 입력창 (흰 배경 대비 3:1 이상) */
+  --border-subtle:  var(--neutral-200); /* 카드, 구분선 */
+  --border-default: var(--neutral-300); /* 표 */
+  --border-strong:  var(--neutral-500); /* 입력창 (흰 배경 대비 3:1 이상) */
   --border-brand:   var(--brand-600);
 
   /* 행동 (버튼 등): 상태 변화는 한 단계씩 진하게 */
@@ -187,13 +279,23 @@
   --action-soft-hover:    var(--brand-100);
   --action-soft-active:   var(--brand-200);
   --action-outline:       var(--brand-300);
-  --action-ghost-hover:   var(--color-grey-alpha-100);
-  --action-ghost-active:  var(--color-grey-alpha-200);
-  --action-disabled-bg:   var(--color-grey-200);  /* 비활성은 투명도 대신 고정 회색 (KRDS) */
-  --action-disabled-text: var(--color-grey-500);
+  --action-ghost-hover:   var(--neutral-alpha-100);
+  --action-ghost-active:  var(--neutral-alpha-200);
+  --action-disabled-bg:   var(--neutral-200);  /* 비활성은 투명도 대신 고정 회색 (KRDS) */
+  --action-disabled-text: var(--neutral-500);
 
   /* 포커스 (키보드 사용자용 표시) */
   --focus-color: var(--brand-500);
+
+  /* 어두운 배경(--bg-inverse) 위 글자 */
+  --text-on-inverse:         var(--neutral-300);  /* 본문 */
+  --text-on-inverse-subdued: var(--neutral-400);  /* 보조 */
+  --border-strong-hover:     var(--neutral-600);  /* 입력창 마우스 올림 */
+
+  /* 강조색 (화면의 5~10%만: 배지, 하이라이트, 숫자 강조) */
+  --text-accent:    var(--accent-600);   /* 흰 배경 4.5:1 이상 */
+  --bg-accent-soft: var(--accent-50);
+  --accent-solid:   var(--accent-600);   /* 흰 글자를 올릴 수 있는 강조 배경 */
 
   /* 상태색: 아이콘 500 / 글자 600 / 배경 50 / 테두리 200 (KRDS 4색 세트) */
   --danger-icon: var(--color-red-500);    --danger-text: var(--color-red-600);

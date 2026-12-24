@@ -27,6 +27,9 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
+/* 세트를 섹션에만 붙였을 때도 글자색이 그 세트 회색을 따르도록 */
+[data-brand], [data-neutral] { color: var(--text-soft); }
+
 h1, h2, h3, h4, h5, h6, .text-display {
   margin: 0;
   color: var(--text-solid);
@@ -75,7 +78,8 @@ strong, b { font-weight: var(--font-weight-semibold); color: var(--text-solid); 
 .section { padding-block: calc(var(--gap-section) / 2); }
 .section--lg { padding-block: calc(var(--gap-section-lg) / 2); }
 .section--subdued { background: var(--bg-subdued); }
-.section--inverse { background: var(--bg-inverse); color: var(--color-grey-300); }
+.section--brand { background: var(--bg-brand-soft); }   /* 연한 브랜드 면 (배경 패턴 C) */
+.section--inverse { background: var(--bg-inverse); color: var(--text-on-inverse); }
 .section--inverse :is(h1, h2, h3, h4) { color: var(--text-on-solid); }
 
 .text-measure { max-width: var(--text-max); }   /* 긴 글 폭 제한 */

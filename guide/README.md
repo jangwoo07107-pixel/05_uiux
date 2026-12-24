@@ -20,7 +20,7 @@ KRDS(공공), 토스(국내 서비스), Stripe(해외 B2B)를 분석해서 만�
 | `tokens\tokens.css` | 디자인 토큰 (CSS 변수). **가이드의 핵심** |
 | `tokens\base.css` | HTML 요소 기본 모양, 글꼴, 레이아웃 도우미 |
 | `components\components.css` | 버튼, 입력창, 카드, 섹션 제목, 헤더, 푸터 |
-| `foundations\*.md` | 색상, 글자, **무료 웹폰트**, 여백·레이아웃, 모서리·그림자 설명과 이유 |
+| `foundations\*.md` | 색상, **컬러 조합**, 글자, **무료 웹폰트**, 여백·레이아웃, 모서리·그림자 설명과 이유 |
 | `components\*.md` | 컴포넌트별 사용 규칙과 HTML 예시 |
 | `patterns\` | 섹션·업종별 구성 (다음 단계) |
 
@@ -47,7 +47,10 @@ KRDS(공공), 토스(국내 서비스), Stripe(해외 B2B)를 분석해서 만�
 의미 이름을 써야 브랜드 색을 바꾸거나 다크 모드를 만들 때 한 곳만 고치면 됩니다.
 
 ### 3. 브랜드 색 바꾸기 (B안)
-방법 A. 미리 만든 색 쓰기: `<html lang="ko" data-brand="green">` (green, purple 준비됨)
+방법 A. 미리 만든 세트 쓰기: `<html lang="ko" data-brand="teal">`
+- 준비된 세트 6가지: blue(기본, 신뢰) · green(성장) · purple(혁신) · orange(활기) · teal(차분함) · rose(감성)
+- 세트마다 강조색과 회색 온도가 함께 정해져 있습니다. 고르는 법: `foundations\color-combinations.md`, 견본: `showcase\colors.html`
+- 섹션 하나에만 붙여도 됩니다: `<section data-brand="purple">`
 
 방법 B. 새 색 만들기: 내 프로젝트 CSS에서 `--brand-50` ~ `--brand-900`을 덮어쓰기
 ```css
@@ -59,7 +62,7 @@ KRDS(공공), 토스(국내 서비스), Stripe(해외 B2B)를 분석해서 만�
 ```cmd
 node tools\check-contrast.js css\my-project.css
 ```
-주의: `--brand-*`는 `:root`(html 요소)에서 바꿔야 합니다. 아래쪽 요소에서 바꾸면 버튼 색 등이 따라 바뀌지 않습니다.
+주의: 방법 B로 `--brand-*`를 직접 덮어쓸 때는 `:root`에서 바꿉니다. 특정 요소 안에서만 바꾸려면 그 요소에 `data-brand` 속성을 붙여야 의미 이름(버튼 색 등)이 다시 계산됩니다.
 
 ### 4. 글꼴 바꾸기
 기본은 Pretendard입니다. 제목만 바꾸려면 `--font-heading`, 전체를 바꾸려면 `--font-sans`를 덮어씁니다. 무료 글꼴 13종과 추천 조합은 `foundations\fonts.md`, 견본은 `showcase\fonts.html`에 있습니다.

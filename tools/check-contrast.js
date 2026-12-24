@@ -42,5 +42,15 @@ for (const [name, steps] of Object.entries(palettes)) {
   });
   console.log(`${name.padEnd(8)} ${cells.join('  ')}`);
 }
-console.log(fail ? `\n✗ 기준 미달 ${fail}개. 해당 색을 더 진하게 조정하세요.` : '\n✓ 모든 색상표가 기준을 통과했습니다.');
+// 어두운 배경(900) 위 글자 조합도 확인: 300(본문) 4.5:1, 400(보조) 4.5:1, 브랜드 300(머리글) 4.5:1
+console.log('\n어두운 배경(900) 위 글자');
+for (const [name, steps] of Object.entries(palettes)) {
+  if (!steps['900'] || !steps['300']) continue;
+  const r3 = contrast(steps['300'], steps['900']);
+  const r4 = steps['400'] ? contrast(steps['400'], steps['900']) : 0;
+  const bad = r3 < 4.5;
+  if (bad) fail++;
+  console.log(`${name.padEnd(8)} 300 on 900: ${r3.toFixed(2)}${bad ? ' ✗' : ' ✓'}   400 on 900: ${r4.toFixed(2)}${r4 >= 4.5 ? ' ✓' : ' (큰 글자만)'}`);
+}
+console.log(fail ? `\n✗ 기준 미달 ${fail}개. 해당 색을 조정하세요.` : '\n✓ 모든 색상표가 기준을 통과했습니다.');
 process.exit(fail ? 1 : 0);

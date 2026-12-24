@@ -20,7 +20,7 @@
 
 ## 다음 할 일
 1. ~~무료 웹폰트 정리~~ (완료, `guide\foundations\fonts.md`)
-2. 컬러 조합 → `guide\foundations\color-combinations.md` + `tokens.css` 브랜드 세트 추가 (대비 검사 통과 필수)
+2. ~~컬러 조합~~ (완료, `guide\foundations\color-combinations.md`, 견본 `showcase\colors.html`)
 3. 업종별 분석: 교육 → 창업 → B2B, 업종마다 홈페이지(메뉴·섹션) + 랜딩(섹션) 각 3~5곳
 4. 상시: 숏츠·SNS 요령 기록·검증 (`references\trends\tips.md`)
 5. 7단계: 01_ybedu-landing에 가이드 적용 (교육 분석 뒤)
@@ -43,6 +43,20 @@
 - 섹션 관찰 기록은 `references\sections\업종\`, 확정 기준은 `guide\patterns\`
 
 ## 변경 기록
+### 2026-12-24 (컬러 조합)
+- `guide\foundations\color-combinations.md` 작성: 색 역할 3가지(중립 60 / 브랜드 30 / 강조 5~10), 회색 온도 맞추기, 브랜드 세트 6가지(업종·분위기·강조색 짝), 배경 조합 패턴 4가지, 쓰는 법, 하지 말 것
+- `tokens.css`
+  - 색상표 추가: teal, rose, stone(따뜻한 회색) → 모두 대비 기준 통과
+  - 브랜드 세트 구조: `--brand-*` + `--accent-*` + `--neutral-*`. 세트 6가지(blue 기본, green, purple, orange, teal, rose), orange·rose는 따뜻한 회색
+  - 의미 이름이 `--color-grey-*` 대신 `--neutral-*`를 가리키도록 변경
+  - 의미 이름 선택자를 `:root, [data-brand], [data-neutral]`로 바꿔 **섹션 하나에만 세트 적용 가능**하게 함
+  - 의미 이름 추가: `--text-on-inverse(-subdued)`, `--border-strong-hover`, `--text-accent`, `--bg-accent-soft`, `--accent-solid`
+- `base.css`: `.section--brand`(연한 브랜드 면), `[data-brand]` 글자색 / `components.css`: `.badge--accent`, `.text-accent`, 어두운 섹션 안 제목 색
+- 가이드 코드에서 원재료 회색을 직접 쓰던 4곳을 의미 이름으로 교체 (규칙 1번 위반 정리)
+- `tools\check-contrast.js`: 어두운 배경(900) 위 300 글자 대비 검사 추가
+- `showcase\colors.html` 새로 만듦 (세트 6가지 미니 페이지 + 배경 패턴), `showcase\index.html` 브랜드 버튼 6개로 확장
+- Playwright로 세트별 계산된 색 확인 (주 버튼, 강조, 회색, 어두운 띠), 견본 3개 페이지 모두 가로 넘침·오류 없음
+
 ### 2026-12-24 (무료 웹폰트)
 - `guide\foundations\fonts.md` 작성: 13종 (본문 고딕 7, 제목용 3, 명조 3) + 영문 Inter, 추천 조합 6개, 쓰는 법, CDN 주소, 확인 출처
   - 라이선스: 각 글꼴의 공식 라이선스 파일 원문(GitHub, google/fonts)과 G마켓 공식 페이지로 확인. 모두 SIL OFL 1.1 (상업적 사용 가능)

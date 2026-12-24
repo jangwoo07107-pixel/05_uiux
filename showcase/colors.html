@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>컬러 조합 견본</title>
+  <link rel="stylesheet" href="../guide/tokens/tokens.css">
+  <link rel="stylesheet" href="../guide/tokens/base.css">
+  <link rel="stylesheet" href="../guide/components/components.css">
+  <style>
+    /* 견본 페이지 전용 */
+    .cs-grid { display: grid; gap: var(--space-8); grid-template-columns: 1fr; }
+    @media (min-width: 1024px) { .cs-grid { grid-template-columns: repeat(2, 1fr); } }
+    .cs-set { border: 1px solid var(--border-subtle); border-radius: var(--radius-xl); overflow: hidden; background: var(--bg-base); }
+    .cs-set__info { padding: var(--space-5) var(--space-6); border-bottom: 1px solid var(--border-subtle); display: flex; flex-wrap: wrap; gap: var(--space-3); align-items: center; justify-content: space-between; }
+    .cs-set__name { font-size: var(--font-size-h4); }
+    .cs-chips { display: flex; gap: 4px; }
+    .cs-chip { width: 28px; height: 28px; border-radius: var(--radius-sm); border: 1px solid var(--border-subtle); }
+    .cs-nav { display: flex; align-items: center; justify-content: space-between; padding: var(--space-3) var(--space-6); border-bottom: 1px solid var(--border-subtle); }
+    .cs-logo { font-weight: 700; color: var(--text-solid); }
+    .cs-hero { padding: var(--space-8) var(--space-6); }
+    .cs-hero h3 { font-size: 26px; line-height: 1.3; }
+    .cs-hero h3 span { color: var(--text-subdued); }
+    .cs-stats { display: flex; gap: var(--space-8); padding: 0 var(--space-6) var(--space-8); }
+    .cs-stat b { display: block; font-size: 24px; color: var(--text-accent); }
+    .cs-stat span { font-size: var(--font-size-body-sm); color: var(--text-subdued); }
+    .cs-band { padding: var(--space-6); display: grid; gap: var(--space-4); grid-template-columns: 1fr 1fr; }
+    .cs-dark { padding: var(--space-6); display: flex; flex-wrap: wrap; gap: var(--space-4); align-items: center; justify-content: space-between; }
+    .cs-dark p { color: var(--text-on-solid); font-weight: 700; font-size: 18px; }
+    .cs-patterns { display: grid; gap: var(--space-6); grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+    .cs-pattern { border: 1px solid var(--border-subtle); border-radius: var(--radius-lg); overflow: hidden; }
+    .cs-pattern__bars div { height: 34px; display: flex; align-items: center; padding: 0 12px; font-size: 12px; }
+    .cs-pattern__label { padding: var(--space-4); font-size: var(--font-size-body-sm); }
+    .cs-pattern__label b { display: block; color: var(--text-solid); }
+  </style>
+</head>
+<body>
+  <main class="container section">
+    <div class="section-heading">
+      <p class="section-heading__eyebrow">guide/foundations/color-combinations.md</p>
+      <h1 class="section-heading__title">브랜드 세트 6가지. <span>각 견본은 <code>data-brand</code> 한 줄만 다르고 나머지 코드는 똑같습니다.</span></h1>
+    </div>
+
+    <div class="cs-grid" id="sets"></div>
+
+    <div class="section-heading" style="margin-top: var(--space-20);">
+      <p class="section-heading__eyebrow">배경 조합 패턴</p>
+      <h2 class="section-heading__title">섹션 배경을 섞는 네 가지 방법. <span>한 페이지에 한 패턴을 씁니다.</span></h2>
+    </div>
+    <div class="cs-patterns" id="patterns"></div>
+  </main>
+
+  <template id="tpl">
+    <article class="cs-set">
+      <div class="cs-set__info">
+        <div><h2 class="cs-set__name"></h2><p class="text-caption cs-set__desc"></p></div>
+        <div class="cs-chips">
+          <span class="cs-chip" style="background: var(--brand-50)"></span>
+          <span class="cs-chip" style="background: var(--brand-500)"></span>
+          <span class="cs-chip" style="background: var(--brand-600)"></span>
+          <span class="cs-chip" style="background: var(--accent-600)"></span>
+          <span class="cs-chip" style="background: var(--neutral-100)"></span>
+          <span class="cs-chip" style="background: var(--neutral-900)"></span>
+        </div>
+      </div>
+      <div class="cs-nav"><span class="cs-logo">Brand</span><span class="btn btn--solid btn--sm">상담 신청</span></div>
+      <div class="cs-hero">
+        <p class="section-heading__eyebrow" style="margin-bottom: 8px">2027 봄학기 모집</p>
+        <h3>배움이 일이 되는 순간. <span>8주 만에 포트폴리오를 완성합니다.</span></h3>
+        <div class="btn-group" style="margin-top: 20px">
+          <span class="btn btn--solid">무료 상담 신청 <span class="btn__arrow" aria-hidden="true"></span></span>
+          <span class="btn btn--outline">커리큘럼 보기</span>
+        </div>
+      </div>
+      <div class="cs-stats">
+        <div class="cs-stat"><b>1,280명</b><span>누적 수강생</span></div>
+        <div class="cs-stat"><b>4.8점</b><span>만족도</span></div>
+        <div class="cs-stat"><span class="badge badge--accent">마감 임박</span></div>
+      </div>
+      <div class="cs-band section--brand">
+        <div class="card"><div class="card__body"><span class="badge">온라인</span><h4 class="card__title">웹 기초</h4><p class="card__text">HTML·CSS 8주</p></div></div>
+        <div class="card"><div class="card__body"><span class="badge badge--success">수료 92%</span><h4 class="card__title">창업 실무</h4><p class="card__text">사업계획서 6주</p></div></div>
+      </div>
+      <div class="cs-dark section--inverse">
+        <p>지금 신청하면 교재 무료</p>
+        <span class="btn btn--inverse btn--md">신청하기</span>
+      </div>
+    </article>
+  </template>
+
+  <script>
+    const sets = [
+      ['', '파랑 (기본) · 신뢰', '교육, 금융, 공공, B2B · 강조 주황'],
+      ['green', '초록 · 성장', '창업, 헬스케어, 친환경 · 강조 주황'],
+      ['purple', '보라 · 혁신', 'IT, SaaS, 디자인 · 강조 로즈'],
+      ['orange', '주황 · 활기', '어린이 교육, 생활, 음식 · 강조 청록 · 따뜻한 회색'],
+      ['teal', '청록 · 차분함', '컨설팅, 의료·상담, 복지 · 강조 로즈'],
+      ['rose', '로즈 · 감성', '뷰티, 패션, 라이프스타일 · 강조 보라 · 따뜻한 회색'],
+    ];
+    const tpl = document.getElementById('tpl');
+    const box = document.getElementById('sets');
+    for (const [brand, name, desc] of sets) {
+      const node = tpl.content.firstElementChild.cloneNode(true);
+      node.dataset.brand = brand || 'blue';
+      node.querySelector('.cs-set__name').textContent = `${name}  (data-brand="${brand || 'blue'}")`;
+      node.querySelector('.cs-set__desc').textContent = desc;
+      box.append(node);
+    }
+
+    const patterns = [
+      ['A. 흰색 + 연회색 번갈아', '홈페이지 메인, 기업 소개', ['base', 'subdued', 'base', 'subdued', 'base']],
+      ['B. 흰색 + 어두운 띠 하나', '랜딩, 제품 소개', ['base', 'base', 'inverse', 'base', 'subdued']],
+      ['C. 연한 브랜드 면', '교육, 생활 서비스', ['base', 'brand', 'base', 'brand', 'base']],
+      ['D. 어두운 히어로', '행사, 프리미엄, 기술', ['inverse', 'base', 'subdued', 'base', 'inverse']],
+    ];
+    const bg = { base: 'var(--bg-base)', subdued: 'var(--bg-subdued)', brand: 'var(--bg-brand-soft)', inverse: 'var(--bg-inverse)' };
+    const label = { base: '흰색', subdued: '연회색', brand: '연한 브랜드', inverse: '어두운 띠' };
+    document.getElementById('patterns').innerHTML = patterns.map(([n, d, bars]) => `
+      <div class="cs-pattern">
+        <div class="cs-pattern__bars">${bars.map((b) => `<div style="background:${bg[b]};color:${b === 'inverse' ? 'var(--text-on-inverse)' : 'var(--text-subdued)'}">${label[b]}</div>`).join('')}</div>
+        <div class="cs-pattern__label"><b>${n}</b>${d}</div>
+      </div>`).join('');
+  </script>
+</body>
+</html>

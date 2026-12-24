@@ -27,7 +27,8 @@ UIUX 시스템이 잘 갖춰진 웹사이트를 분석해 디자인 시스템(�
 - 결정: 브랜드 색은 바꿀 수 있는 구조(B안, `--brand-*`), 다크 모드는 나중(B안).
 - 가이드 범위 확장 결정: 업종별 홈페이지(메뉴·섹션)·랜딩(섹션) 구성, 컬러 조합, 무료 웹폰트 추가. 숏츠·SNS 요령은 `references\trends\`에서 검증 후 반영.
 - 무료 웹폰트 완료 (`guide\foundations\fonts.md`, 견본 `showcase\fonts.html`). 제목 글꼴은 `--font-heading`으로 바꾼다.
-- 다음: 컬러 조합(`guide\foundations\color-combinations.md`) → 업종 분석(교육 → 창업 → B2B) → 01~04 프로젝트 적용(7단계).
+- 컬러 조합 완료 (`guide\foundations\color-combinations.md`, 견본 `showcase\colors.html`). 브랜드 세트 6가지 = `data-brand` (blue, green, purple, orange, teal, rose). 세트 = 브랜드 + 강조 + 회색 온도.
+- 다음: 업종 분석(교육 → 창업 → B2B, 업종마다 홈페이지 + 랜딩) → 01~04 프로젝트 적용(7단계).
 
 ## 참고 자료 규칙
 - 웹폰트는 라이선스(상업적 이용 가능 여부)와 출처 링크를 반드시 적는다.

@@ -62,8 +62,8 @@
 .btn--ghost:active { --btn-bg: var(--action-ghost-active); }
 
 /* 어두운 배경 위 */
-.btn--inverse { --btn-bg: var(--color-white); --btn-color: var(--color-grey-900); }
-.btn--inverse:hover { --btn-bg: var(--color-grey-100); }
+.btn--inverse { --btn-bg: var(--bg-base); --btn-color: var(--text-solid); }
+.btn--inverse:hover { --btn-bg: var(--bg-muted); }
 
 /* 크기 */
 .btn--sm { --btn-height: var(--control-sm); --btn-padding-x: var(--space-3); --btn-radius: var(--radius-sm); --btn-font-size: var(--font-size-body-sm); }
@@ -137,7 +137,7 @@
   transition: border-color var(--duration-fast) var(--ease), box-shadow var(--duration-fast) var(--ease);
 }
 .field__input::placeholder { color: var(--text-quiet); }
-.field__input:hover { border-color: var(--color-grey-600); }
+.field__input:hover { border-color: var(--border-strong-hover); }
 .field__input:focus {
   outline: none;
   border-color: var(--border-brand);
@@ -226,6 +226,10 @@ select.field__input {
 .badge--neutral { background: var(--bg-muted); color: var(--text-soft); }
 .badge--success { background: var(--success-bg); color: var(--success-text); }
 .badge--danger  { background: var(--danger-bg);  color: var(--danger-text); }
+.badge--accent  { background: var(--bg-accent-soft); color: var(--text-accent); }   /* 강조색: "인기", "마감 임박" 등 */
+
+/* 강조 글자 (숫자 실적, 핵심 단어 한두 개) */
+.text-accent { color: var(--text-accent); }
 
 
 /* ==========================================================================
@@ -245,6 +249,10 @@ select.field__input {
 .section-heading__title { font-size: var(--font-size-h2); }
 .section-heading__title > span { color: var(--text-subdued); }   /* 대비 5.7:1 */
 .section-heading__desc { font-size: var(--font-size-body-lg); color: var(--text-subdued); }
+/* 어두운 띠 섹션 안 */
+.section--inverse .section-heading__title > span,
+.section--inverse .section-heading__desc { color: var(--text-on-inverse-subdued); }
+.section--inverse .section-heading__eyebrow { color: var(--brand-300); }
 .section-heading .btn-group { margin-top: var(--space-2); }
 .section-heading--center .btn-group { justify-content: center; }
 
