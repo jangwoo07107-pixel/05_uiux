@@ -49,6 +49,13 @@
 - 섹션 관찰 기록은 `references\sections\업종\`, 확정 기준은 `guide\patterns\`
 
 ## 변경 기록
+### 2026-12-24 (관리자 분석 2: IBM Carbon)
+- `references\admin\02_carbon\` 작성: meta, tokens.json, foundations, components, layout, notes
+  - 출처: Carbon 문서 15개(데이터 표, UI shell 상단 바·왼쪽 패널, 간격, 글자 세트, 버튼, 알림, 빈 화면, 양식, 로그인, 필터, 입력창, 상태 표시, 모달, 대시보드) + 공식 CSS `@carbon/styles` 1.122.0, 기본값은 `@carbon/react` 원본 코드(표 기본 lg)로 확인
+  - 핵심: 업무용 글자 14px(홍보용 16px와 분리), 크기 6단계(24·32·40·48·64·80) 공유, 표 줄 5단계(기본 48), 버튼 기본 48·입력창 40, 모서리 0, 주 버튼 브랜드 파랑, 상단 바 48·사이드 메뉴 256(접으면 48), 화면 폭 672·1056·1312·1584(CSS 확인)
+  - notes.md에 Polaris와 비교표 + 관리자 가이드 잠정 방향 (본문 14px, 주 버튼 브랜드 색, 모서리 8px 공유, 회색 바탕 + 흰 카드, 레이블 위)
+- 겪은 문제: Git Bash가 `/components/...` 인자를 Windows 경로로 바꿈 → `MSYS_NO_PATHCONV=1`로 해결. 문서 페이지가 열리며 한 번 더 이동해 내용 읽기 실패 → 대기 후 재시도로 해결
+
 ### 2026-12-24 (가이드 쓰임 정리, 관리자 분석 1: Polaris)
 - 결정 반영: 01~04는 연습용, 가이드는 새 프로젝트용 → 업종 분석은 미리 하지 않음. 교육 분석은 **방법 예시**로 표시 (`guide\patterns\README.md`에 업종 공통 원칙 10가지 정리), 계획 문서 수정, 메모리 기록
 - `references\admin\01_polaris\` 작성: meta, tokens.json, foundations, components, layout, notes

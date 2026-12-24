@@ -1,6 +1,6 @@
 # 관리자(Admin) 가이드 (진행 중)
 
-> 상태 (2026-12-24): 참고 시스템 분석 1/3 완료 (Polaris → `references\admin\01_polaris\`). 다음은 IBM Carbon.
+> 상태 (2026-12-24): 참고 시스템 분석 2/3 완료 (Polaris, Carbon → `references\admin\`). 다음은 Ant Design. 잠정 비교표: `references\admin\02_carbon\notes.md`
 
 ## 무엇이 다른가
 | 구분 | 홈페이지·랜딩 | 관리자 화면 |
