@@ -72,6 +72,15 @@
 
 ## 변경 기록
 
+### 2026-12-24 (아이콘)
+
+- `guide\foundations\icons.md`, `.icon`·`.icon-tile` 추가. B2B 랜딩의 섹션 제목, 탭, 카드에 적용
+
+### 2026-12-24 (B2B 히어로 교체, 모션 용어 반영)
+
+- B2B 히어로를 교육과 겹치지 않는 3안으로: `hero--bento`, `hero--paths`, `hero--expand`. 업종끼리 겹치지 않게 하기로 결정
+- `references\trends\motion-terms.md`(사용자 정리)에서 골라 `motion.css`·`motion.js`에 추가: 탭 밑줄 이동, 막대 늘어나기, 스크롤 확장, 카드 떠오름(`data-cards="lift"`)
+
 ### 2026-12-24 (B2B · SaaS · 전문 서비스 업종 v1.0)
 
 - 관찰 5곳: 채널톡, 모두싸인, 클로브, 세이프유, 아이코어 (`references\sections\b2b-saas\`)

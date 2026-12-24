@@ -2,6 +2,7 @@
    움직임 (motion.js)  ·  <script src="guide/components/motion.js" defer></script>
      data-reveal / data-reveal="stagger"  화면에 들어올 때 등장
      data-countup                         숫자가 올라감 (HTML에는 최종 값을 적는다)
+     .tabs                                선택 밑줄이 옮겨 감
      data-progress                        헤더에 붙이면 진행 선
      .page-nav                            보고 있는 구역의 링크에 aria-current
      data-show-after="선택자"             그 요소가 화면에서 벗어난 뒤에 나타남
@@ -45,6 +46,22 @@
   }), { rootMargin: '0px 0px -10% 0px' });
   document.querySelectorAll('[data-reveal="stagger"]').forEach((g) => [...g.children].forEach((c, i) => c.style.setProperty('--i', Math.min(i, 5))));
   document.querySelectorAll('[data-reveal], [data-countup]').forEach((el) => seen.observe(el));
+
+  /* 탭 밑줄: 선택된 탭 아래로 옮긴다 */
+  document.querySelectorAll('.tabs').forEach((list) => {
+    const ink = list.appendChild(Object.assign(document.createElement('span'), { className: 'tabs__ink' }));
+    ink.setAttribute('aria-hidden', 'true');
+    const move = () => {
+      const t = list.querySelector('[aria-selected="true"]');
+      if (!t) return;
+      ink.style.width = t.offsetWidth + 'px';
+      ink.style.transform = 'translateX(' + t.offsetLeft + 'px)';
+    };
+    new MutationObserver(move).observe(list, { subtree: true, attributeFilter: ['aria-selected'] });
+    window.addEventListener('resize', move);
+    if (document.fonts) document.fonts.ready.then(move);
+    move();
+  });
 
   /* 진행 선 · 현재 위치 · 늦게 나타나는 띠 (스크롤할 때 한 번에) */
   const header = document.querySelector('[data-progress]');

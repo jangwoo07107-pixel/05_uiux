@@ -48,6 +48,25 @@
 | 호버 떠오름 (Hover lift) | 올리면 카드가 뜸 | `card--interactive` |
 | 마키 (Marquee) / 패럴랙스 / 스크롤 스냅 / 마이크로 인터랙션 / 로딩 스켈레톤 | 흐르는 띠 / 속도 차 / 칸에 맞춰 멈춤 / 작은 반응 / 자리표시 | — |
 
+## 골라 쓰는 모션 (UI 요소별)
+전체 용어는 `..\..\references\trends\motion-terms.md` (사용자가 정리한 사전). 아래는 접근성·범용성·구현을 따져 **가이드에 넣은 것**입니다. 용어 정의의 출처 링크는 사전 끝에 있습니다.
+
+| 요소 | 모션 (검색어) | 가이드에서 | 상태 |
+|---|---|---|---|
+| 버튼 | Press Feedback | `.btn` | 있음 |
+| CTA 화살표 | Arrow Slide | `btn__arrow` | 있음 |
+| 카드 | 시차 등장 (Stagger) | `data-reveal="stagger"` | 있음 |
+| 카드 | Card Hover Lift | `data-cards="lift"` | **추가** |
+| 탭 | Sliding Tab Indicator + Fade Through | `.tabs` (자동) | **추가** |
+| 비교 막대 | Bar Grow | `.bars` | **추가** |
+| 제품 화면 | Scroll expand (`view()` timeline) | `hero--expand` | **추가** (지원 브라우저만) |
+| 아코디언 | Expand / Collapse | `.accordion` | 있음 |
+| 숫자 | Count-up | `data-countup` | 있음 |
+
+**쓰지 않기로 한 것(기본값)**: Scrolljacking, 커스텀 커서, Glitch·Distortion, 멈춤 버튼 없는 Marquee. 필요한 프로젝트가 생기면 다시 봅니다.
+
+**카드 떠오름 주의**: 떠오르면 눌리는 것처럼 보입니다. 안에 버튼·링크가 없는 카드가 많은 화면에서는 빼는 편이 낫습니다.
+
 ## 지킬 것
 - 움직임은 **뜻이 있을 때만**: 순서, 관계, 상태, 위치
 - 시간: 작은 반응 120ms, 전환 240ms, 등장도 500ms 이내 (`--duration-fast`, `--duration`)

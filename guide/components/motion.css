@@ -36,4 +36,30 @@
 .motion-on .accordion__item::details-content { block-size: 0; overflow: clip; transition: block-size var(--duration) var(--ease), content-visibility var(--duration) allow-discrete; }
 .motion-on .accordion__item[open]::details-content { block-size: auto; }
 
+/* 탭 밑줄 이동 (Sliding Tab Indicator) + 내용 교차 (Fade Through) */
+.tabs { position: relative; }
+.tabs__ink { display: none; position: absolute; left: 0; bottom: 0; height: 2px; background: var(--action-solid); }
+.motion-on .tabs__ink { display: block; transition: transform var(--duration) var(--ease), width var(--duration) var(--ease); }
+.motion-on .tabs__ink ~ .tabs__tab[aria-selected="true"], .motion-on .tabs:has(.tabs__ink) .tabs__tab[aria-selected="true"] { border-bottom-color: transparent; }
+.motion-on .tab-panel:not([hidden]) { animation: motion-fade 240ms var(--ease) both; }
+@keyframes motion-fade { from { opacity: 0; } }
+
+/* 막대 늘어나기 (Bar Grow) */
+.motion-on .bars i { animation: motion-bar 600ms var(--ease) 300ms both; }
+@keyframes motion-bar { from { transform: scaleX(0); } }
+
+/* 스크롤 확장 (Scroll expand): 스크롤 연동을 지원하는 브라우저만 */
+@supports (animation-timeline: view()) {
+  .motion-on .hero--expand .hero__media { animation: motion-expand linear both; animation-timeline: view(); animation-range: entry 0% cover 45%; }
+}
+@keyframes motion-expand { from { transform: scale(0.82); } }
+
+/* 카드: 올리면 떠오름 (Card Hover Lift). <main data-cards="lift">
+   등장(transform)과 겹치지 않게 translate를 쓴다. 터치 화면에서는 등장만 */
+@media (hover: hover) {
+  .motion-on [data-cards="lift"] .card { transition: translate var(--duration) var(--ease), box-shadow var(--duration) var(--ease), border-color var(--duration) var(--ease); }
+  .motion-on [data-cards="lift"] [data-reveal="stagger"].is-in > .card { transition: opacity 400ms var(--ease) calc(var(--i, 0) * 80ms), transform 400ms var(--ease) calc(var(--i, 0) * 80ms), translate var(--duration) var(--ease), box-shadow var(--duration) var(--ease), border-color var(--duration) var(--ease); }
+  .motion-on [data-cards="lift"] .card:hover, .motion-on [data-cards="lift"] .card:focus-within { translate: 0 -6px; box-shadow: var(--shadow-lg); border-color: var(--border-brand); }
+}
+
 @media print { [data-reveal], [data-reveal] > * { opacity: 1 !important; transform: none !important; } }

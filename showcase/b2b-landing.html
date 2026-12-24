@@ -15,8 +15,6 @@
   <script src="../guide/components/motion.js" defer></script>
   <script src="../guide/components/mobile-menu.js" defer></script>
   <style>
-    /* 제품 화면 그림은 배경으로 쓰면 글자가 겹친다. 풀스크린에서는 색 배경만 (실제 프로젝트는 현장 사진) */
-    .hero--full .hero__media { display: none; }
     /* 예시 전용: 모바일 메뉴 고르기 */
     .mmenu-picker { display: flex; flex-basis: 100%; align-items: center; gap: var(--space-2); }
     .mmenu-picker .field__input { width: auto; }
@@ -64,12 +62,12 @@
     <a class="tabbar__cta" href="#apply"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>무료 체험</a>
   </nav>
 
-  <main id="main">
+  <main id="main" data-cards="lift">
     <div class="container" role="group" aria-label="히어로 스타일 비교 (예시 전용)" style="display: flex; flex-wrap: wrap; gap: var(--space-2); align-items: center; padding-block: var(--space-3);">
       <span class="text-subdued">히어로 스타일</span>
-      <button class="btn btn--sm btn--soft" type="button" data-hero="" aria-pressed="true">좌우 분할</button>
-      <button class="btn btn--sm btn--ghost" type="button" data-hero="hero--center" aria-pressed="false">가운데 정렬</button>
-      <button class="btn btn--sm btn--ghost" type="button" data-hero="hero--full" aria-pressed="false">풀스크린</button>
+      <button class="btn btn--sm btn--soft" type="button" data-hero="hero--bento" aria-pressed="true">벤토 그리드</button>
+      <button class="btn btn--sm btn--ghost" type="button" data-hero="hero--paths" aria-pressed="false">대상 선택</button>
+      <button class="btn btn--sm btn--ghost" type="button" data-hero="hero--expand" aria-pressed="false">스크롤 확장</button>
       <label class="mmenu-picker"><span class="text-subdued">모바일 메뉴</span>
         <select class="field__input" data-mmenu-select>
           <option value="slide">슬라이드</option><option value="full">풀스크린</option><option value="dropdown">드롭다운</option><option value="accordion">아코디언</option><option value="drill">드릴 메뉴</option><option value="tabbar">하단 탭바</option><option value="combined">복합형</option>
@@ -77,18 +75,30 @@
       </label>
     </div>
 
-    <section class="hero" id="top" aria-labelledby="h-hero">
+    <section class="hero hero--bento" id="top" aria-labelledby="h-hero">
       <div class="container hero__inner">
         <div class="hero__copy" data-enter>
           <p class="section-heading__eyebrow">20~100명 회사의 경비 처리</p>
           <h1 class="hero__title" id="h-hero">월말마다 모으던<br>영수증, 올린 날<br>바로 정리</h1>
           <p class="hero__desc">직원이 사진을 올리면 접수, 결재, 마감 자료까지 한 곳에서 이어집니다.</p>
           <div class="btn-group btn-group--stack-mobile">
-            <a class="btn btn--solid btn--xl" href="#apply">14일 무료로 써 보기</a>
+            <a class="btn btn--solid btn--xl" href="#apply">14일 무료로 써 보기 <span class="btn__arrow" aria-hidden="true"></span></a>
             <a class="btn btn--soft btn--xl" href="#apply">도입 문의</a>
           </div>
         </div>
         <figure class="hero__media"><img src="b2b-app.svg" alt="영수함 화면 예시: 이번 달 경비 접수 현황 표"></figure>
+        <div class="hero__extra">
+          <h2 class="card__title">월 마감에 걸리는 시간 (예시)</h2>
+          <ul class="bars">
+            <li>도입 전 · 3일<i style="--w: 100%"></i></li>
+            <li>도입 후 · 반나절<i style="--w: 17%"></i></li>
+          </ul>
+          <p class="card__text">가상 수치입니다. 직원 45명 회사 기준의 표기 예.</p>
+        </div>
+        <div class="hero__paths">
+          <article class="card"><div class="card__body"><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6"/></svg></span><p class="card__eyebrow">회계·총무 담당자</p><h2 class="card__title">마감 자료를 빨리 모으고 싶어요</h2><p class="card__text">누락·중복 표시, 회계 프로그램용 파일</p><a class="btn btn--solid btn--md btn--block" href="#apply">14일 무료로 써 보기 <span class="btn__arrow" aria-hidden="true"></span></a></div></article>
+          <article class="card"><div class="card__body"><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16M7 17v-6M12 17V6M17 17v-9"/></svg></span><p class="card__eyebrow">대표·팀장</p><h2 class="card__title">결재와 비용을 한눈에 보고 싶어요</h2><p class="card__text">결재 대기, 부서별 경비 현황</p><a class="btn btn--outline btn--md btn--block" href="#apply">도입 문의 <span class="btn__arrow" aria-hidden="true"></span></a></div></article>
+        </div>
         <aside class="summary" aria-label="서비스 한눈에 보기">
           <dl class="summary__list">
             <dt>대상</dt><dd>20~100명 회사</dd>
@@ -120,21 +130,21 @@
 
     <section class="section section--subdued" aria-labelledby="h-problem">
       <div class="container">
-        <div class="section-heading" data-reveal><h2 class="section-heading__title" id="h-problem">월말에 이런 일이 있나요?</h2></div>
+        <div class="section-heading" data-reveal><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l9 16H3zM12 10v5M12 17.5v.5"/></svg></span><h2 class="section-heading__title" id="h-problem">월말에 이런 일이 있나요?</h2></div>
         <div class="card-grid card-grid--3" data-reveal="stagger">
-          <article class="card card--filled"><div class="card__body"><h3 class="card__title">“영수증 봉투를 뒤져요”</h3><p class="card__text">한 달 치를 모아 내니 빠진 것을 찾기 어렵습니다.</p></div></article>
-          <article class="card card--filled"><div class="card__body"><h3 class="card__title">“결재가 어디서 멈췄는지 몰라요”</h3><p class="card__text">메신저로 하나씩 물어봅니다.</p></div></article>
-          <article class="card card--filled"><div class="card__body"><h3 class="card__title">“엑셀에 다시 입력해요”</h3><p class="card__text">같은 내용을 두 번, 세 번 옮겨 적습니다.</p></div></article>
+          <article class="card card--filled"><div class="card__body"><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14zM16 16l4 4"/></svg></span><h3 class="card__title">“영수증 봉투를 뒤져요”</h3><p class="card__text">한 달 치를 모아 내니 빠진 것을 찾기 어렵습니다.</p></div></article>
+          <article class="card card--filled"><div class="card__body"><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg></span><h3 class="card__title">“결재가 어디서 멈췄는지 몰라요”</h3><p class="card__text">메신저로 하나씩 물어봅니다.</p></div></article>
+          <article class="card card--filled"><div class="card__body"><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11V9a3 3 0 0 1 3-3h11M15 3l3 3-3 3M20 13v2a3 3 0 0 1-3 3H6M9 21l-3-3 3-3"/></svg></span><h3 class="card__title">“엑셀에 다시 입력해요”</h3><p class="card__text">같은 내용을 두 번, 세 번 옮겨 적습니다.</p></div></article>
         </div>
       </div>
     </section>
     <section class="section" id="features" aria-labelledby="h-features">
       <div class="container container--narrow">
-        <div class="section-heading" data-reveal><h2 class="section-heading__title" id="h-features">접수부터 마감까지 한 흐름</h2></div>
+        <div class="section-heading" data-reveal><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h6v5H4zM14 13h6v5h-6zM10 8.5h7V13"/></svg></span><h2 class="section-heading__title" id="h-features">접수부터 마감까지 한 흐름</h2></div>
         <div class="tabs" role="tablist" aria-label="주요 기능">
-          <button class="tabs__tab" type="button" role="tab" id="t1" aria-controls="p-t1" aria-selected="true">영수증 접수</button>
-          <button class="tabs__tab" type="button" role="tab" id="t2" aria-controls="p-t2" aria-selected="false">결재</button>
-          <button class="tabs__tab" type="button" role="tab" id="t3" aria-controls="p-t3" aria-selected="false">월 마감</button>
+          <button class="tabs__tab" type="button" role="tab" id="t1" aria-controls="p-t1" aria-selected="true"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6"/></svg>영수증 접수</button>
+          <button class="tabs__tab" type="button" role="tab" id="t2" aria-controls="p-t2" aria-selected="false"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM8 12l3 3 5-6"/></svg>결재</button>
+          <button class="tabs__tab" type="button" role="tab" id="t3" aria-controls="p-t3" aria-selected="false"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"/></svg>월 마감</button>
         </div>
         <div class="tab-panel" id="p-t1" role="tabpanel" aria-labelledby="t1"><h3 class="card__title">영수증 접수</h3><p class="card__text">사진을 올리면 날짜·금액·상호를 읽어 칸을 채웁니다. 틀린 곳은 올린 사람이 고칩니다.</p></div>
         <div class="tab-panel" id="p-t2" role="tabpanel" aria-labelledby="t2" hidden><h3 class="card__title">결재</h3><p class="card__text">금액과 부서에 따라 결재선이 정해지고, 대기 중인 건을 한 화면에서 처리합니다.</p></div>
@@ -143,7 +153,7 @@
     </section>
     <section class="section section--subdued" id="cases" aria-labelledby="h-cases">
       <div class="container">
-        <div class="section-heading" data-reveal><h2 class="section-heading__title" id="h-cases">이렇게 달라졌습니다 (화면 구성용 예시)</h2></div>
+        <div class="section-heading" data-reveal><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16M7 17v-6M12 17V6M17 17v-9"/></svg></span><h2 class="section-heading__title" id="h-cases">이렇게 달라졌습니다 (화면 구성용 예시)</h2></div>
         <ul class="stats">
           <li><span class="stats__value" data-countup>3일</span><span class="stats__label">→ 반나절, 월 마감 (예시)</span></li>
           <li><span class="stats__value" data-countup>92%</span><span class="stats__label">당일 접수 비율 (예시)</span></li>
@@ -153,7 +163,7 @@
     </section>
     <section class="section" aria-labelledby="h-compare">
       <div class="container">
-        <div class="section-heading" data-reveal><h2 class="section-heading__title" id="h-compare">지금 방식과 무엇이 다른가요</h2></div>
+        <div class="section-heading" data-reveal><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4L4 8l4 4M4 8h13M16 12l4 4-4 4M20 16H7"/></svg></span><h2 class="section-heading__title" id="h-compare">지금 방식과 무엇이 다른가요</h2></div>
         <div class="table-scroll" tabindex="0" role="region" aria-label="방식 비교 표">
           <table class="table">
             <thead><tr><th scope="col">구분</th><th scope="col">종이·엑셀</th><th scope="col">영수함</th></tr></thead>
@@ -168,7 +178,7 @@
     </section>
     <section class="section section--subdued" id="process" aria-labelledby="h-process">
       <div class="container">
-        <div class="section-heading" data-reveal><h2 class="section-heading__title" id="h-process">도입은 4단계</h2></div>
+        <div class="section-heading" data-reveal><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19h5v-5h5V9h6"/></svg></span><h2 class="section-heading__title" id="h-process">도입은 4단계</h2></div>
         <ol class="steps" data-reveal="stagger">
           <li><h3 class="card__title">체험 신청</h3><p class="card__text">당일 계정 발급</p></li>
           <li><h3 class="card__title">기본 설정</h3><p class="card__text">부서, 과목, 결재선 (1시간 안팎)</p></li>
@@ -179,29 +189,29 @@
     </section>
     <section class="section" id="pricing" aria-labelledby="h-pricing">
       <div class="container">
-        <div class="section-heading" data-reveal><h2 class="section-heading__title" id="h-pricing">요금</h2></div>
+        <div class="section-heading" data-reveal><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4zM8 10l1.5 4L12 10l2.500 4L16 10M7 12h10"/></svg></span><h2 class="section-heading__title" id="h-pricing">요금</h2></div>
         <div class="card-grid card-grid--3" data-reveal="stagger">
-          <article class="card"><div class="card__body"><h3 class="card__title">기본</h3><p class="price">3,000원 <small>/ 1명·월</small></p><p class="card__text">30명 이하</p><ul class="checklist"><li>영수증 접수</li><li>1단계 결재</li><li>파일 내려받기</li></ul><a class="btn btn--outline btn--md btn--block" href="#apply">무료 체험</a></div></article>
-          <article class="card plan--featured"><div class="card__body"><span class="badge badge--neutral">많이 고르는 요금제</span><h3 class="card__title">업무</h3><p class="price">5,000원 <small>/ 1명·월</small></p><p class="card__text">31~100명</p><ul class="checklist"><li>기본의 모든 기능</li><li>여러 단계 결재</li><li>누락·중복 표시</li></ul><a class="btn btn--solid btn--md btn--block" href="#apply">무료 체험</a></div></article>
-          <article class="card"><div class="card__body"><h3 class="card__title">맞춤</h3><p class="price">문의</p><p class="card__text">100명 초과, 연동 필요</p><ul class="checklist"><li>업무의 모든 기능</li><li>회계 프로그램 연동 상담</li><li>도입 교육</li></ul><a class="btn btn--outline btn--md btn--block" href="#apply">도입 문의</a></div></article>
+          <article class="card"><div class="card__body"><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 20c1-4 4-5 8-5s7 1 8 5"/></svg></span><h3 class="card__title">기본</h3><p class="price">3,000원 <small>/ 1명·월</small></p><p class="card__text">30명 이하</p><ul class="checklist"><li>영수증 접수</li><li>1단계 결재</li><li>파일 내려받기</li></ul><a class="btn btn--outline btn--md btn--block" href="#apply">무료 체험</a></div></article>
+          <article class="card plan--featured"><div class="card__body"><span class="badge badge--neutral">많이 고르는 요금제</span><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11a3.500 3.500 0 1 0 0-7 3.500 3.500 0 0 0 0 7zM3 20c.500-3.500 3-5 6-5s5.500 1.500 6 5M16 5a3 3 0 0 1 0 6M18 15c2 .500 3 2 3 5"/></svg></span><h3 class="card__title">업무</h3><p class="price">5,000원 <small>/ 1명·월</small></p><p class="card__text">31~100명</p><ul class="checklist"><li>기본의 모든 기능</li><li>여러 단계 결재</li><li>누락·중복 표시</li></ul><a class="btn btn--solid btn--md btn--block" href="#apply">무료 체험</a></div></article>
+          <article class="card"><div class="card__body"><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4h10v17M15 9h4v12M3 21h18M8 8h4M8 12h4M8 16h4"/></svg></span><h3 class="card__title">맞춤</h3><p class="price">문의</p><p class="card__text">100명 초과, 연동 필요</p><ul class="checklist"><li>업무의 모든 기능</li><li>회계 프로그램 연동 상담</li><li>도입 교육</li></ul><a class="btn btn--outline btn--md btn--block" href="#apply">도입 문의</a></div></article>
         </div>
         <p class="source-note">부가세 별도. 월 단위로 결제하며 언제든 해지할 수 있습니다. 가상 요금입니다.</p>
       </div>
     </section>
     <section class="section section--subdued" id="security" aria-labelledby="h-security">
       <div class="container">
-        <div class="section-heading" data-reveal><h2 class="section-heading__title" id="h-security">자료는 이렇게 다룹니다</h2></div>
+        <div class="section-heading" data-reveal><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.500 8-8 9-4.500-1-8-4-8-9V6zM8.500 12l2.500 2.500 4.500-5"/></svg></span><h2 class="section-heading__title" id="h-security">자료는 이렇게 다룹니다</h2></div>
         <div class="card-grid card-grid--3" data-reveal="stagger">
-          <article class="card"><div class="card__body"><h3 class="card__title">전송과 저장</h3><p class="card__text">주고받는 구간과 저장된 파일을 암호화합니다.</p></div></article>
-          <article class="card"><div class="card__body"><h3 class="card__title">접근 권한</h3><p class="card__text">역할별로 볼 수 있는 범위를 나누고 접속 기록을 남깁니다.</p></div></article>
-          <article class="card"><div class="card__body"><h3 class="card__title">보관과 삭제</h3><p class="card__text">보관 기간을 정하고, 해지하면 30일 뒤 삭제합니다.</p></div></article>
+          <article class="card"><div class="card__body"><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 11h12v9H6zM8.500 11V8a3.500 3.500 0 0 1 7 0v3"/></svg></span><h3 class="card__title">전송과 저장</h3><p class="card__text">주고받는 구간과 저장된 파일을 암호화합니다.</p></div></article>
+          <article class="card"><div class="card__body"><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 20c1-4 4-5 8-5s7 1 8 5"/></svg></span><h3 class="card__title">접근 권한</h3><p class="card__text">역할별로 볼 수 있는 범위를 나누고 접속 기록을 남깁니다.</p></div></article>
+          <article class="card"><div class="card__body"><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14M9 7V4h6v3M7 7l1 13h8l1-13"/></svg></span><h3 class="card__title">보관과 삭제</h3><p class="card__text">보관 기간을 정하고, 해지하면 30일 뒤 삭제합니다.</p></div></article>
         </div>
         <p class="source-note">인증 마크는 실제로 받은 것만 올립니다.</p>
       </div>
     </section>
     <section class="section" id="faq" aria-labelledby="h-faq">
       <div class="container container--narrow">
-        <div class="section-heading" data-reveal><h2 class="section-heading__title" id="h-faq">자주 묻는 질문</h2></div>
+        <div class="section-heading" data-reveal><span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM9.500 9.500a2.500 2.500 0 1 1 3.500 2.300c-.800.400-1 1-1 1.700M12 17v.5"/></svg></span><h2 class="section-heading__title" id="h-faq">자주 묻는 질문</h2></div>
         <div class="accordion">
           <details class="accordion__item" name="faq"><summary>설치해야 하나요?</summary><div class="accordion__body">아니요. 웹 브라우저와 휴대전화에서 씁니다.</div></details>
           <details class="accordion__item" name="faq"><summary>엑셀로 쓰던 자료를 옮길 수 있나요?</summary><div class="accordion__body">정해진 양식의 파일로 사용자와 과목을 한 번에 올립니다. 지난 경비 내역은 옮기지 않아도 시작할 수 있습니다.</div></details>
@@ -214,7 +224,7 @@
     <section class="section section--subdued" id="apply" aria-labelledby="h-apply">
       <div class="container contact">
         <div class="section-heading" style="margin-bottom: 0;">
-          <p class="section-heading__eyebrow">14일 무료 체험 · 도입 문의</p>
+          <span class="icon-tile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4zM4 7l8 6 8-6"/></svg></span><p class="section-heading__eyebrow">14일 무료 체험 · 도입 문의</p>
           <h2 class="section-heading__title" id="h-apply">우리 회사에 맞는지 확인하세요</h2>
           <p class="section-heading__desc">남겨 주시면 영업일 1일 안에 연락드립니다.</p>
           <p>전화 상담 <a href="tel:000-0000-0000">000-0000-0000</a> (평일 10:00~18:00, 가상 번호)</p>
@@ -270,7 +280,7 @@
   </aside>
 
   <script>
-    // 예시 화면: 히어로 3가지 비교. 주소 뒤에 ?hero=center 또는 ?hero=full 로도 연다.
+    // 예시 화면: 히어로 3가지 비교. 주소 뒤에 ?hero=paths 또는 ?hero=expand 로도 연다.
     (() => {
       const hero = document.getElementById('top');
       const buttons = [...document.querySelectorAll('[data-hero]')];
