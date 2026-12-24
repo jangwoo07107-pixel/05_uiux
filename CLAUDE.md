@@ -22,4 +22,5 @@ UIUX 시스템이 잘 갖춰진 웹사이트를 분석해 디자인 시스템(�
 
 ## 현재 상태
 - 1~4단계 완료. 참고 사이트 확정: 01 KRDS, 02 토스, 03 Stripe (`docs\site-list.md`).
-- 5단계 진행 중: 01 KRDS 첫 화면 분석 완료. 다음은 02 토스.
+- 5단계 진행 중: 01 KRDS 세부 분석 완료 (10개 페이지, foundations.md·layout.md 포함). 다음은 02 토스 (같은 깊이로).
+- 사이트 분석 결과 파일: meta.md, tokens.json, foundations.md, components.md, layout.md, notes.md, raw-extract.json

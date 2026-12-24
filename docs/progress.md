@@ -1,7 +1,7 @@
 # 진행 기록
 
 ## 현재 단계
-4단계(사이트 확정)를 마치고 5단계(사이트별 분석)를 진행 중입니다. 3곳 중 KRDS 첫 화면 분석을 마쳤습니다.
+4단계(사이트 확정)를 마치고 5단계(사이트별 분석)를 진행 중입니다. 3곳 중 KRDS 세부 분석(10개 페이지)을 마쳤습니다.
 
 ## 지금까지 정한 것
 - `references`(관찰 기록)와 `guide`(내 기준)를 나눈다.
@@ -19,12 +19,18 @@
 | 추출 스크립트 | `.claude\skills\extract-design-system\scripts\extract.js` |
 
 ## 다음 할 일
-1. KRDS 결과를 F12로 직접 확인해 보기 (버튼 상태는 Force state로)
-2. (선택) KRDS 추가 페이지 분석: 디자인 스타일 > 색상·타이포그래피, 컴포넌트 > 버튼·텍스트 입력 필드
-3. 02 토스 분석
-4. 03 Stripe 분석
+1. 02 토스 세부 분석 (계획은 아래 변경 기록 참고, 사용자 확인 후 진행)
+2. 03 Stripe 세부 분석
+3. KRDS 결과를 F12로 직접 확인해 보기 (버튼 상태는 Force state로)
 
 ## 변경 기록
+### 2026-12-24 (KRDS 세부 분석)
+- KRDS 9개 페이지 추가 분석: 색상, 타이포그래피, 형태, 레이아웃, 엘리베이션, 버튼, 텍스트 입력 필드, 헤더, 푸터
+- `references\01_krds\`에 새 파일 추가: `foundations.md`(값과 이유), `layout.md`(격자·영역별 구성). components.md, tokens.json, notes.md, meta.md 보강
+- `_template`에 `foundations.md`, `layout.md` 양식 추가
+- 추출 스크립트 개선: 여러 번 실행하면 결과를 이어 붙임, 캡처 이름을 주소 마지막 부분으로, 컴포넌트 견본을 본문 우선·중복 제거로 수집
+- SKILL.md에 "2-1. 세부 분석" 순서 추가, method.md에 3-1 추가
+- 토스 디자인 시스템 문서 위치 확인: https://tossmini-docs.toss.im/tds-mobile/ (Colors, Typography, Button, TextField, Top 등)
 ### 2026-12-24 (KRDS 분석)
 - 참고 사이트 3곳 확정: 01 KRDS → 02 토스 → 03 Stripe
 - `references\01_krds\` 작성: tokens.json, components.md, notes.md, meta.md, raw-extract.json

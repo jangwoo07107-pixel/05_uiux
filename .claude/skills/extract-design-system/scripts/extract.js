@@ -21,8 +21,10 @@ const VIEWPORTS = [
 
 function pageName(url) {
   const u = new URL(url);
-  const p = u.pathname.replace(/^\/|\/$/g, '');
-  return p ? p.replace(/[^a-zA-Z0-9]+/g, '-').slice(0, 40) : 'home';
+  // 주소의 마지막 부분을 이름으로 사용 (예: /html/site/style/style_02.html → style_02)
+  const last = u.pathname.split('/').filter(Boolean).pop() || '';
+  const p = last.replace(/\.(html?|php|aspx?)$/i, '').replace(/^index$/i, '');
+  return p ? p.replace(/[^a-zA-Z0-9_]+/g, '-').slice(0, 40) : 'home';
 }
 
 // 브라우저 안에서 실행되는 함수: 보이는 요소의 계산된 스타일을 모은다
@@ -66,25 +68,40 @@ function collectInPage() {
   }
 
   // 주요 컴포넌트 견본: 종류별 앞의 몇 개만
-  const sample = (selector, limit = 6) =>
-    [...document.querySelectorAll(selector)]
-      .filter((el) => el.getBoundingClientRect().width > 0)
-      .slice(0, limit)
-      .map((el) => {
-        const s = getComputedStyle(el);
-        const r = el.getBoundingClientRect();
-        return {
-          text: (el.innerText || el.value || el.placeholder || '').trim().slice(0, 30),
-          height: Math.round(r.height) + 'px',
-          padding: s.padding,
-          background: toHex(s.backgroundColor),
-          color: toHex(s.color),
-          border: s.border,
-          radius: s.borderRadius,
-          font: `${s.fontSize} / ${s.fontWeight}`,
-          shadow: s.boxShadow === 'none' ? undefined : s.boxShadow,
-        };
-      });
+  // 컴포넌트 견본: 본문(header·nav·footer 밖) 요소를 먼저, 모양이 같은 것은 하나만 남긴다
+  const inChrome = (el) => !!el.closest('header, nav, footer, [role="banner"], [role="navigation"], [role="contentinfo"]');
+  const sample = (selector, limit = 6) => {
+    const els = [...document.querySelectorAll(selector)].filter((el) => {
+      const r = el.getBoundingClientRect();
+      return r.width > 1 && r.height > 1;
+    });
+    const ordered = [...els.filter((el) => !inChrome(el)), ...els.filter(inChrome)];
+    const seen = new Set();
+    const out = [];
+    for (const el of ordered) {
+      const s = getComputedStyle(el);
+      const r = el.getBoundingClientRect();
+      const item = {
+        text: (el.innerText || el.value || el.placeholder || el.getAttribute('aria-label') || '').trim().slice(0, 30),
+        class: (typeof el.className === 'string' ? el.className : '').trim().slice(0, 60) || undefined,
+        where: inChrome(el) ? 'header/nav/footer' : 'body',
+        height: Math.round(r.height) + 'px',
+        padding: s.padding,
+        background: toHex(s.backgroundColor),
+        color: toHex(s.color),
+        border: s.borderTopStyle === 'none' ? undefined : `${s.borderTopWidth} ${toHex(s.borderTopColor)}`,
+        radius: s.borderRadius,
+        font: `${s.fontSize} / ${s.fontWeight}`,
+        shadow: s.boxShadow === 'none' ? undefined : s.boxShadow,
+      };
+      const key = [item.height, item.padding, item.background, item.color, item.border, item.radius, item.font].join('|');
+      if (seen.has(key)) continue;
+      seen.add(key);
+      out.push(item);
+      if (out.length >= limit) break;
+    }
+    return out;
+  };
 
   const top = (obj, n = 15) =>
     Object.entries(obj || {}).sort((a, b) => b[1] - a[1]).slice(0, n).map(([value, uses]) => ({ value, uses }));
@@ -95,8 +112,8 @@ function collectInPage() {
     title: document.title,
     frequency: result,
     components: {
-      buttons: sample('button, [role="button"], a[class*="btn" i], a[class*="button" i]'),
-      inputs: sample('input:not([type="hidden"]), textarea, select'),
+      buttons: sample('button, [role="button"], a[class*="btn" i], a[class*="button" i]', 15),
+      inputs: sample('input:not([type="hidden"]), textarea, select', 10),
       headings: ['h1', 'h2', 'h3'].map((h) => ({ tag: h, items: sample(h, 3) })),
       links: sample('a', 5),
       header: sample('header, nav', 2),
@@ -232,6 +249,16 @@ async function main() {
 
   await browser.close();
   const outFile = path.join(outDir, 'raw-extract.json');
+  // 기존 결과가 있으면 이어 붙인다 (같은 주소는 새 결과로 교체)
+  if (fs.existsSync(outFile)) {
+    try {
+      const prev = JSON.parse(fs.readFileSync(outFile, 'utf8'));
+      const newUrls = new Set(output.pages.map((p) => p.url));
+      output.pages = [...(prev.pages || []).filter((p) => !newUrls.has(p.url)), ...output.pages];
+    } catch (e) {
+      console.log('기존 raw-extract.json을 읽지 못해 새로 만듭니다');
+    }
+  }
   fs.writeFileSync(outFile, JSON.stringify(output, null, 2), 'utf8');
   console.log(`\n완료: ${outFile}`);
 }
