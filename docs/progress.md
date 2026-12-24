@@ -21,11 +21,16 @@
 ## 다음 할 일
 1. ~~무료 웹폰트 정리~~ (완료, `guide\foundations\fonts.md`)
 2. ~~컬러 조합~~ (완료, `guide\foundations\color-combinations.md`, 견본 `showcase\colors.html`)
-3. 업종별 분석: ~~교육~~ (v0.1 완료, 랜딩 2곳 추가 필요) → 창업 → B2B
-   - 이후: 관리자(Admin) 가이드 (`guide\admin\README.md` 계획: 공식 디자인 시스템 분석 기본, Figma 템플릿 보조)
-4. 상시: 숏츠·SNS 요령 기록·검증 (`references\trends\tips.md`)
-5. 7단계: 01_ybedu-landing에 가이드 적용 (교육 분석 뒤)
-6. 필요해지면: 모달, 탭, 아코디언(FAQ) 컴포넌트, 다크 모드
+3. ~~업종별 분석~~: 교육을 **예시(v0.1)** 로 남기고 멈춤. 새 프로젝트가 생기면 그 업종만 분석
+4. **관리자(Admin) 가이드** ← 진행 중 (Polaris → Carbon → Ant Design)
+5. 상시: 숏츠·SNS 요령 기록·검증 (`references\trends\tips.md`)
+6. 7단계: **새 프로젝트**에 가이드 적용
+7. 필요해지면: 모달, 탭, 아코디언(FAQ) 컴포넌트, 다크 모드, 업종 공통 섹션 정의(`guide\patterns\sections\`)
+
+## 지금까지 정한 것 (가이드의 쓰임, 2026-12-24)
+- 01~04 프로젝트는 **연습용**이며 완성하지 않는다. 이 디자인 가이드는 **앞으로 진행할 새 프로젝트**에 적용한다.
+- 그래서 업종별 분석은 미리 하지 않고, 새 프로젝트가 생기면 그 업종만 분석한다. 교육 분석은 지우지 않고 **방법을 보여 주는 예시**로 남긴다 (업종과 상관없는 원칙은 `guide\patterns\README.md`에 정리).
+- 관리자 가이드는 특정 프로젝트가 아닌 **공통 화면 묶음**(로그인, 대시보드, 목록, 상세, 양식, 설정, 오류)으로 만든다.
 
 ## 지금까지 정한 것 (가이드 범위 확장, 2026-12-24)
 - 가이드에 추가: 업종별 **홈페이지** 메뉴·섹션 구성, 업종별 **랜딩페이지** 섹션 구성, **컬러 조합**, **무료 웹폰트**
@@ -44,6 +49,14 @@
 - 섹션 관찰 기록은 `references\sections\업종\`, 확정 기준은 `guide\patterns\`
 
 ## 변경 기록
+### 2026-12-24 (가이드 쓰임 정리, 관리자 분석 1: Polaris)
+- 결정 반영: 01~04는 연습용, 가이드는 새 프로젝트용 → 업종 분석은 미리 하지 않음. 교육 분석은 **방법 예시**로 표시 (`guide\patterns\README.md`에 업종 공통 원칙 10가지 정리), 계획 문서 수정, 메모리 기록
+- `references\admin\01_polaris\` 작성: meta, tokens.json, foundations, components, layout, notes
+  - 출처: Shopify 앱 디자인 지침 7개, 화면 템플릿 4종(홈·목록·상세·설정), 조합 부품, 컴포넌트 문서 + 공식 토큰 패키지 `@shopify/polaris-tokens` 9.4.2와 `@shopify/polaris` 13.9.5 CSS(unpkg)에서 실제 값
+  - 핵심: 본문 13px/20, 버튼 28px(모바일 32), 4px 격자, 회색 바탕 + 흰 카드, 주 버튼 검정, 색은 상태에만, 입력창 테두리 #8a8a8a(3.45), 버튼 8px·카드 12px(490px 미만은 0)
+  - 문서 견본은 다른 주소의 프레임이라 직접 측정이 안 돼서 공식 CSS로 확인
+- `.gitignore`에 `references/admin/*/screenshots/` 추가 (Shopify 저작물 캡처)
+
 ### 2026-12-24 (교육 업종 분석 v0.1, 관리자 가이드 자리)
 - 관리자 가이드 자리: `guide\admin\README.md`(차이점, 구조, 계획), `references\admin\README.md`. 결정: 공식 디자인 시스템(Polaris → Carbon → Ant Design) 분석이 기본, Figma 무료 템플릿은 화면 예시 보조 (업종 분석 뒤 진행)
 - 도구 `tools\section-scan.js` 새로 만듦: 메뉴 구조, 섹션 순서(위치·배경·제목·버튼·카드·입력칸), 색·글꼴, 푸터 필수 정보, 전체·첫 화면·섹션별 캡처

@@ -33,7 +33,7 @@ KRDS(공공), 토스(국내 서비스), Stripe(해외 B2B)를 분석해서 만�
 <link rel="stylesheet" href="guide/components/components.css">
 <link rel="stylesheet" href="css/my-project.css">  <!-- 내 프로젝트 CSS는 맨 마지막 -->
 ```
-다른 프로젝트 폴더(01~04)에서 쓸 때는 `guide` 폴더를 복사하거나 상대 경로(`../05_uiux/guide/...`)로 연결합니다.
+새 프로젝트에서 쓸 때는 `guide` 폴더를 그 프로젝트로 복사하는 것을 권합니다 (프로젝트마다 독립적으로 관리). 같은 컴퓨터에서 시험할 때는 상대 경로(`../05_uiux/guide/...`)로 연결해도 됩니다.
 글꼴(Pretendard)은 인터넷으로 불러오므로 인터넷 연결이 필요합니다.
 
 ### 2. 값은 의미 이름으로 쓰기

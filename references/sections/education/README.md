@@ -1,6 +1,8 @@
-# 교육 업종 관찰 기록
+# 교육 업종 관찰 기록 (업종 분석 예시)
 
 > 수집일: 2026-12-24 · 도구: `tools\section-scan.js` · 정리 결과: `guide\patterns\industries\education-homepage.md`, `education-landing.md`
+> 업종 분석을 **어떻게 하는지 보여 주는 예시**로 남겨 둔 기록입니다. 새 업종을 분석할 때 이 폴더의 형식을 그대로 따라 하면 됩니다.
+> 01 프로젝트 관련 메모는 연습 프로젝트 기준입니다 (2026-12-24: 01~04는 연습용, 가이드는 앞으로의 새 프로젝트용으로 정리).
 
 | 번호 | 사이트 | 종류 | 특징 | 기록 |
 |---|---|---|---|---|
@@ -22,6 +24,5 @@ cd /d D:\MyStudio\01_Projects\05_uiux
 node tools\section-scan.js references\sections\education 01_eduwill https://www.eduwill.net
 ```
 
-## 더 볼 것
-- 학점은행제·자격증 **과정 하나짜리 랜딩** 2곳 → `education-landing.md` v1.0
-- `01_ybedu-landing` 프로젝트의 경쟁사 분석과 대조
+## 실제 교육 프로젝트가 생기면 더 볼 것
+- 그 프로젝트와 비슷한 **과정 하나짜리 랜딩** 2곳 → `education-landing.md` v1.0
