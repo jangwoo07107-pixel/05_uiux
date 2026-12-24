@@ -49,6 +49,13 @@
 - 섹션 관찰 기록은 `references\sections\업종\`, 확정 기준은 `guide\patterns\`
 
 ## 변경 기록
+### 2026-12-24 (관리자 분석 3: Ant Design, 세 시스템 비교)
+- `references\admin\03_antd\` 작성: meta, tokens.json, foundations, components, layout, notes
+  - 출처: 디자인 원칙 문서 17개를 마크다운 원본(`문서주소.md`)으로 받아 읽음 + `antd` 6.7.4 원본 코드(seed·계산식·색·컴포넌트 토큰, Layout·Sider·message·notification·Form 기본값)
+  - 핵심: 씨앗 값 계산(기본 높이 32 → 24/40/64), 글자 14/22(글자+8), 모서리 6/8/4, 간격 8의 배수, 상단 바 64·사이드 메뉴 200/80, message 위 가운데 3초, notification 오른쪽 위 4.5초, 양식 기본 레이블 왼쪽, 데이터 형식·예외 페이지 5종
+  - 접근성 계산: 주 파랑 흰 글자 4.10, 입력창 테두리 1.41, 흐린 글자 3.36 → 그대로 쓰지 않음
+- notes.md에 **세 관리자 시스템 비교와 결정 제안** (본문 14px, 기본 높이 36px, 표 3단계 36/44/52, 주 버튼 브랜드 색, 연회색 바탕 + 흰 카드, 레이블 위, 상단 바 56 흰색, 사이드 메뉴 240/64, 화면 템플릿 7종)
+
 ### 2026-12-24 (관리자 분석 2: IBM Carbon)
 - `references\admin\02_carbon\` 작성: meta, tokens.json, foundations, components, layout, notes
   - 출처: Carbon 문서 15개(데이터 표, UI shell 상단 바·왼쪽 패널, 간격, 글자 세트, 버튼, 알림, 빈 화면, 양식, 로그인, 필터, 입력창, 상태 표시, 모달, 대시보드) + 공식 CSS `@carbon/styles` 1.122.0, 기본값은 `@carbon/react` 원본 코드(표 기본 lg)로 확인
