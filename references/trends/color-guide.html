@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>컬러 가이드</title>
+<style>
+:root { --text: #1b1d21; --muted: #555b66; --line: #dfe2e7; --bg: #fff; --soft: #f5f6f8; --brand: #1d4ed8; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { margin: 0; font: 16px/1.7 Pretendard, "Malgun Gothic", sans-serif; color: var(--text); background: var(--bg); word-break: keep-all; overflow-wrap: anywhere; }
+.wrap { max-width: 960px; margin: 0 auto; padding: 24px 16px 80px; }
+a { color: var(--brand); }
+.top { display: flex; flex-wrap: wrap; gap: 16px; }
+.top [aria-current] { font-weight: 700; color: var(--text); }
+h1 { font-size: 28px; line-height: 1.35; }
+h2 { margin-top: 48px; font-size: 22px; scroll-margin-top: 76px; }
+h3 { font-size: 18px; }
+nav.toc { display: flex; flex-wrap: wrap; gap: 8px; }
+nav.toc a { padding: 6px 12px; border: 1px solid var(--line); border-radius: 999px; font-size: 14px; text-decoration: none; }
+.search { position: sticky; top: 0; padding: 12px 0; background: var(--bg); }
+.search input { width: 100%; height: 44px; padding: 0 14px; border: 1px solid #767d89; border-radius: 8px; font: inherit; }
+.search p { margin: 4px 0 0; font-size: 14px; color: var(--muted); min-height: 1.7em; }
+.table { overflow-x: auto; margin: 16px 0; }
+table { width: 100%; min-width: 520px; border-collapse: collapse; font-size: 15px; }
+th, td { padding: 10px 12px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { background: var(--soft); }
+code { padding: 1px 5px; border-radius: 4px; background: var(--soft); font-size: 0.92em; }
+blockquote { margin: 16px 0; padding: 4px 16px; border-left: 4px solid var(--brand); background: var(--soft); }
+.chip { display: inline-flex; align-items: center; gap: 6px; min-height: 32px; padding: 2px 8px; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); color: inherit; font: 14px monospace; white-space: nowrap; cursor: pointer; }
+.chip i { width: 20px; height: 20px; border: 1px solid #0003; border-radius: 4px; }
+[hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top"><a href="color-guide.html" aria-current="page">컬러 가이드</a><a href="motion-terms.html">모션 용어 사전</a><a href="motion-demos.html">모션 예제</a></header>
+<main>
+<h1 id="s1">웹·앱 개발 컬러 가이드</h1>
+<p><strong>업종으로 브랜드의 인상을 정하고, 화면의 목적으로 색의 역할을 정하세요.</strong> 같은 동물병원 웹사이트에서도 소개 화면은 편안한 분위기를, 응급 안내 화면은 연락처와 행동 지침을 우선합니다.</p>
+<p>아래 HEX 값은 Figma나 CSS에 적용해 볼 수 있는 시작 팔레트입니다. 주요 버튼, 본문, 오류, 경고, 성공의 역할을 화면마다 일관되게 유지하세요.</p>
+<nav class="toc" aria-label="목차"><a href="#s2">1. 업종별 추천 팔레트</a><a href="#s3">2. 화면 목적별 컬러 사용법</a><a href="#s4">3. 색상 토큰 예시</a><a href="#s5">4. 접근성 검수 기준</a></nav>
+<div class="search"><input id="q" type="search" placeholder="표 안에서 찾기" aria-label="표 안에서 찾기"><p id="info" role="status"></p></div>
+<h2 id="s2">1. 업종별 추천 팔레트</h2>
+<p>주색은 대표 버튼과 선택 상태에, 보조색은 배지·아이콘·그래픽에, 배경색은 페이지와 섹션 바탕에 사용하는 예시입니다. 연한 보조색 위에 글자를 올릴 때는 실제 조합의 대비를 확인하세요.</p>
+<div class="table" tabindex="0" role="region" aria-label="표 1"><table><thead><tr><th scope="col">업종·서비스</th><th scope="col">주색</th><th scope="col">보조색</th><th scope="col">배경색</th><th scope="col">적용 예시</th></tr></thead><tbody><tr><td>병원·약국·헬스케어</td><td><button type="button" class="chip" data-hex="#075985" title="눌러서 복사"><i style="background:#075985"></i>#075985</button> 딥 블루</td><td><button type="button" class="chip" data-hex="#99F6E4" title="눌러서 복사"><i style="background:#99F6E4"></i>#99F6E4</button> 연한 민트</td><td><button type="button" class="chip" data-hex="#F0F9FF" title="눌러서 복사"><i style="background:#F0F9FF"></i>#F0F9FF</button></td><td>진료 예약은 딥 블루, 진료과 안내에는 민트</td></tr><tr><td>동물병원·반려동물</td><td><button type="button" class="chip" data-hex="#00616F" title="눌러서 복사"><i style="background:#00616F"></i>#00616F</button> 딥 틸</td><td><button type="button" class="chip" data-hex="#F3D6B5" title="눌러서 복사"><i style="background:#F3D6B5"></i>#F3D6B5</button> 샌드</td><td><button type="button" class="chip" data-hex="#FAF7F2" title="눌러서 복사"><i style="background:#FAF7F2"></i>#FAF7F2</button></td><td>예약·전화 상담은 딥 틸, 예방관리 카드에는 샌드</td></tr><tr><td>은행·보험·핀테크</td><td><button type="button" class="chip" data-hex="#1E3A8A" title="눌러서 복사"><i style="background:#1E3A8A"></i>#1E3A8A</button> 네이비 블루</td><td><button type="button" class="chip" data-hex="#BFDBFE" title="눌러서 복사"><i style="background:#BFDBFE"></i>#BFDBFE</button> 연한 블루</td><td><button type="button" class="chip" data-hex="#F8FAFC" title="눌러서 복사"><i style="background:#F8FAFC"></i>#F8FAFC</button></td><td>송금·가입은 네이비, 계좌 요약에는 연한 블루</td></tr><tr><td>공공기관·복지 서비스</td><td><button type="button" class="chip" data-hex="#164E63" title="눌러서 복사"><i style="background:#164E63"></i>#164E63</button> 딥 시안</td><td><button type="button" class="chip" data-hex="#BAE6FD" title="눌러서 복사"><i style="background:#BAE6FD"></i>#BAE6FD</button> 하늘색</td><td><button type="button" class="chip" data-hex="#F8FAFC" title="눌러서 복사"><i style="background:#F8FAFC"></i>#F8FAFC</button></td><td>신청 버튼을 강조하고 자격·서류는 차분한 배경에 배치</td></tr><tr><td>교육·학원·온라인 강의</td><td><button type="button" class="chip" data-hex="#4338CA" title="눌러서 복사"><i style="background:#4338CA"></i>#4338CA</button> 인디고</td><td><button type="button" class="chip" data-hex="#C7D2FE" title="눌러서 복사"><i style="background:#C7D2FE"></i>#C7D2FE</button> 연한 인디고</td><td><button type="button" class="chip" data-hex="#F5F7FF" title="눌러서 복사"><i style="background:#F5F7FF"></i>#F5F7FF</button></td><td>수강 신청·학습 시작은 인디고, 과정 분류에는 연한 인디고</td></tr><tr><td>쇼핑몰·이커머스</td><td><button type="button" class="chip" data-hex="#9A3412" title="눌러서 복사"><i style="background:#9A3412"></i>#9A3412</button> 번트 오렌지</td><td><button type="button" class="chip" data-hex="#FED7AA" title="눌러서 복사"><i style="background:#FED7AA"></i>#FED7AA</button> 피치</td><td><button type="button" class="chip" data-hex="#FFFBF5" title="눌러서 복사"><i style="background:#FFFBF5"></i>#FFFBF5</button></td><td>구매 버튼은 짙게, 쿠폰 배지는 연하게</td></tr><tr><td>음식점·카페·배달</td><td><button type="button" class="chip" data-hex="#9F1239" title="눌러서 복사"><i style="background:#9F1239"></i>#9F1239</button> 딥 로즈</td><td><button type="button" class="chip" data-hex="#FDBA74" title="눌러서 복사"><i style="background:#FDBA74"></i>#FDBA74</button> 살구색</td><td><button type="button" class="chip" data-hex="#FFF7ED" title="눌러서 복사"><i style="background:#FFF7ED"></i>#FFF7ED</button></td><td>주문·예약은 딥 로즈, 추천 메뉴 라벨에는 살구색</td></tr><tr><td>뷰티·패션·프리미엄</td><td><button type="button" class="chip" data-hex="#4A2545" title="눌러서 복사"><i style="background:#4A2545"></i>#4A2545</button> 딥 플럼</td><td><button type="button" class="chip" data-hex="#C8A97E" title="눌러서 복사"><i style="background:#C8A97E"></i>#C8A97E</button> 샴페인 골드</td><td><button type="button" class="chip" data-hex="#FAF7F4" title="눌러서 복사"><i style="background:#FAF7F4"></i>#FAF7F4</button></td><td>예약·구매는 딥 플럼, 골드는 구분선과 장식에 소량 사용</td></tr><tr><td>여행·숙박·레저</td><td><button type="button" class="chip" data-hex="#0F766E" title="눌러서 복사"><i style="background:#0F766E"></i>#0F766E</button> 딥 틸</td><td><button type="button" class="chip" data-hex="#A7F3D0" title="눌러서 복사"><i style="background:#A7F3D0"></i>#A7F3D0</button> 밝은 민트</td><td><button type="button" class="chip" data-hex="#F4FAF8" title="눌러서 복사"><i style="background:#F4FAF8"></i>#F4FAF8</button></td><td>날짜 검색·예약은 딥 틸, 편의시설 아이콘과 배지에는 민트</td></tr><tr><td>기업 홈페이지·B2B SaaS</td><td><button type="button" class="chip" data-hex="#1D4ED8" title="눌러서 복사"><i style="background:#1D4ED8"></i>#1D4ED8</button> 코발트 블루</td><td><button type="button" class="chip" data-hex="#DBEAFE" title="눌러서 복사"><i style="background:#DBEAFE"></i>#DBEAFE</button> 연한 블루</td><td><button type="button" class="chip" data-hex="#F8FAFC" title="눌러서 복사"><i style="background:#F8FAFC"></i>#F8FAFC</button></td><td>도입 문의·무료 체험은 코발트, 기능 소개에는 연한 블루</td></tr><tr><td>관리자·데이터 대시보드</td><td><button type="button" class="chip" data-hex="#1D4ED8" title="눌러서 복사"><i style="background:#1D4ED8"></i>#1D4ED8</button> 코발트 블루</td><td><button type="button" class="chip" data-hex="#CBD5E1" title="눌러서 복사"><i style="background:#CBD5E1"></i>#CBD5E1</button> 블루 그레이</td><td><button type="button" class="chip" data-hex="#F1F5F9" title="눌러서 복사"><i style="background:#F1F5F9"></i>#F1F5F9</button></td><td>선택 탭·필터에 주색을 쓰고 차트 색은 데이터 의미에 따라 배정</td></tr><tr><td>전시·콘텐츠·포트폴리오</td><td><button type="button" class="chip" data-hex="#18181B" title="눌러서 복사"><i style="background:#18181B"></i>#18181B</button> 차콜</td><td><button type="button" class="chip" data-hex="#FACC15" title="눌러서 복사"><i style="background:#FACC15"></i>#FACC15</button> 옐로</td><td><button type="button" class="chip" data-hex="#FAFAFA" title="눌러서 복사"><i style="background:#FAFAFA"></i>#FAFAFA</button></td><td>작품 이미지를 중심에 두고 옐로는 작은 강조에 사용</td></tr></tbody></table></div>
+<p>같은 업종 안에서도 사용자와 서비스 성격에 따라 달라집니다. 어린이 교육 앱은 과목 카드에 선명한 색을 나눠 쓰고, 성인 직무교육 사이트는 본문과 커리큘럼을 중립색으로 정리한 뒤 수강 신청에 색을 집중할 수 있습니다.</p>
+<h2 id="s3">2. 화면 목적별 컬러 사용법</h2>
+<div class="table" tabindex="0" role="region" aria-label="표 2"><table><thead><tr><th scope="col">화면 목적</th><th scope="col">색을 집중할 곳</th><th scope="col">적용 예시</th></tr></thead><tbody><tr><td>소개·브랜딩</td><td>대표 비주얼, 제목 주변, 주요 행동 버튼</td><td>문의 버튼에 주색을 유지하고 사례 이미지를 중심에 배치</td></tr><tr><td>예약·신청·구매</td><td>현재 화면의 주요 행동</td><td>예약 확정은 채움 버튼, 이전 단계는 테두리 버튼</td></tr><tr><td>읽기·학습</td><td>제목, 링크, 현재 읽는 위치</td><td>본문은 밝은 배경에 짙은 글자, 링크에는 밑줄을 함께 사용</td></tr><tr><td>검색·탐색</td><td>활성 탭, 선택 필터, 현재 위치</td><td>색과 함께 체크 아이콘이나 하단선으로 선택 여부 표시</td></tr><tr><td>입력·결제</td><td>입력 포커스, 오류 위치, 최종 확인 버튼</td><td>오류 입력란 아래에 ‘휴대전화 번호를 확인해 주세요’ 표시</td></tr><tr><td>응급·중요 공지</td><td>상태 제목, 필요한 행동, 연락 수단</td><td>‘오늘 바로 내원이 필요합니다’라는 제목과 전화 버튼을 가까이 배치</td></tr><tr><td>데이터·리포트</td><td>핵심 지표, 비교 대상, 기준선</td><td>이번 달은 선명한 실선, 지난달은 회색 점선으로 표시하고 각각에 라벨 사용</td></tr><tr><td>다크 모드</td><td>화면·카드·팝업의 단계, 읽기 대비</td><td>배경과 카드의 명도를 구분하고 버튼·링크 대비를 다시 확인</td></tr></tbody></table></div>
+<p>버튼이 여러 개라면 해당 단계에서 가장 중요한 행동에 가장 강한 색을 배정하세요. 쇼핑몰에서는 상품 목록의 ‘상품 보기’, 상세 화면의 ‘구매하기’, 주문 화면의 ‘결제하기’가 각각 주요 행동이 될 수 있습니다.</p>
+<h2 id="s4">3. 색상 토큰 예시</h2>
+<p>Figma와 CSS에서 색을 역할별로 이름 붙이면 색상 교체와 다크 모드 적용이 쉬워집니다. 아래는 동물병원 사이트 예시입니다.</p>
+<div class="table" tabindex="0" role="region" aria-label="표 3"><table><thead><tr><th scope="col">역할</th><th scope="col">토큰</th><th scope="col">HEX</th><th scope="col">사용처</th></tr></thead><tbody><tr><td>페이지 배경</td><td><code>color-bg</code></td><td><button type="button" class="chip" data-hex="#FAF7F2" title="눌러서 복사"><i style="background:#FAF7F2"></i>#FAF7F2</button></td><td>전체 화면, 섹션 바탕</td></tr><tr><td>카드·팝업 배경</td><td><code>color-surface</code></td><td><button type="button" class="chip" data-hex="#FFFFFF" title="눌러서 복사"><i style="background:#FFFFFF"></i>#FFFFFF</button></td><td>진료과 카드, 예약 팝업</td></tr><tr><td>본문</td><td><code>color-text</code></td><td><button type="button" class="chip" data-hex="#172B2D" title="눌러서 복사"><i style="background:#172B2D"></i>#172B2D</button></td><td>제목, 본문, 입력 내용</td></tr><tr><td>보조 글자</td><td><code>color-text-muted</code></td><td><button type="button" class="chip" data-hex="#526365" title="눌러서 복사"><i style="background:#526365"></i>#526365</button></td><td>진료시간 설명, 날짜, 보조 안내</td></tr><tr><td>주요 행동</td><td><code>color-primary</code></td><td><button type="button" class="chip" data-hex="#00616F" title="눌러서 복사"><i style="background:#00616F"></i>#00616F</button></td><td>진료 예약, 전화 상담</td></tr><tr><td>주색 위 글자</td><td><code>color-on-primary</code></td><td><button type="button" class="chip" data-hex="#FFFFFF" title="눌러서 복사"><i style="background:#FFFFFF"></i>#FFFFFF</button></td><td>예약 버튼의 글자와 아이콘</td></tr><tr><td>성공</td><td><code>color-success</code></td><td><button type="button" class="chip" data-hex="#166534" title="눌러서 복사"><i style="background:#166534"></i>#166534</button></td><td>‘예약이 완료됐습니다’</td></tr><tr><td>경고</td><td><code>color-warning</code></td><td><button type="button" class="chip" data-hex="#92400E" title="눌러서 복사"><i style="background:#92400E"></i>#92400E</button></td><td>‘예약 가능 시간이 얼마 남지 않았습니다’</td></tr><tr><td>오류</td><td><code>color-danger</code></td><td><button type="button" class="chip" data-hex="#B91C1C" title="눌러서 복사"><i style="background:#B91C1C"></i>#B91C1C</button></td><td>‘예약에 실패했습니다’</td></tr><tr><td>정보</td><td><code>color-info</code></td><td><button type="button" class="chip" data-hex="#1E40AF" title="눌러서 복사"><i style="background:#1E40AF"></i>#1E40AF</button></td><td>‘주차 위치를 확인해 주세요’</td></tr></tbody></table></div>
+<p>버튼의 기본 상태와 마우스를 올린 상태(hover), 누른 상태(pressed), 키보드 포커스(focus), 비활성 상태(disabled)를 함께 정의하세요. 앱에서는 누른 상태와 비활성 상태를, 웹에서는 키보드 포커스가 보이는지도 확인하세요.</p>
+<h2 id="s5">4. 접근성 검수 기준</h2>
+<ul><li>WCAG 2.2 AA의 텍스트 대비 기준은 일반 글자 <strong>4.5:1 이상</strong>, 큰 글자 <strong>3:1 이상</strong>입니다. 큰 글자는 일반 굵기 약 24 CSS px 이상 또는 굵은 글자 약 18.7 CSS px 이상입니다. <a href="https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html" rel="noopener">W3C 텍스트 대비 기준</a></li><li>UI 구성요소와 그래픽을 식별하는 데 필요한 시각 정보는 인접 색상과 <strong>3:1 이상</strong>의 대비를 확보하세요. 테두리가 있어야 입력칸을 알아볼 수 있다면 테두리도 검수 대상입니다. <a href="https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html" rel="noopener">W3C 비텍스트 대비 기준</a></li><li>상태를 표시할 때는 색에 글자·아이콘·패턴을 함께 사용하세요. 오류에는 아이콘과 오류 문구를, 차트에는 선 종류나 직접 라벨을 함께 쓰세요. <a href="https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html" rel="noopener">W3C 색 사용 기준</a></li></ul>
+<p>첫 시안에서는 <strong>배경·카드·본문·주요 버튼</strong> 네 가지부터 적용해 보세요. 모바일 화면에서 본문이 잘 읽히고 주요 버튼이 바로 보이면 보조색과 상태색을 추가하세요.</p>
+</main>
+</div>
+<script>
+const q = document.getElementById('q'), info = document.getElementById('info'), rows = [...document.querySelectorAll('tbody tr')];
+q.addEventListener('input', () => {
+  const w = q.value.trim().toLowerCase(); let n = 0;
+  rows.forEach((r) => { r.hidden = !!w && !r.textContent.toLowerCase().includes(w); if (!r.hidden) n++; });
+  document.querySelectorAll('.table').forEach((t) => { t.hidden = !t.querySelector('tbody tr:not([hidden])'); });
+  info.textContent = w ? '표에서 ' + n + '개를 찾았습니다' : '';
+});
+document.querySelectorAll('.chip').forEach((b) => b.addEventListener('click', () => {
+  if (!navigator.clipboard) return;
+  navigator.clipboard.writeText(b.dataset.hex).then(() => { info.textContent = b.dataset.hex + ' 복사했습니다'; });
+}));
+</script>
+</body>
+</html>

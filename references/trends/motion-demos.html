@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>모션 예제 모음</title>
+<style>
+:root { --text: #1b1d21; --muted: #555b66; --line: #dfe2e7; --soft: #f5f6f8; --brand: #1d4ed8; --pale: #dbeafe; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 15px/1.6 Pretendard, "Malgun Gothic", sans-serif; color: var(--text); word-break: keep-all; overflow-wrap: anywhere; }
+.wrap { max-width: 1100px; margin: 0 auto; padding: 24px 16px 80px; }
+a { color: var(--brand); }
+header.top { display: flex; flex-wrap: wrap; gap: 16px; }
+h1 { font-size: 28px; margin: 16px 0 8px; }
+h2 { font-size: 21px; margin: 40px 0 12px; }
+h3 { font-size: 16px; margin: 0; }
+button, input { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
+.search { position: sticky; top: 0; z-index: 5; padding: 12px 0; background: #fff; }
+.search input { width: 100%; height: 44px; padding: 0 14px; border: 1px solid #767d89; border-radius: 8px; }
+.search p { margin: 4px 0 0; min-height: 1.6em; font-size: 14px; color: var(--muted); }
+.grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); }
+.card { display: flex; flex-direction: column; gap: 8px; padding: 14px; border: 1px solid var(--line); border-radius: 12px; }
+.card small { color: var(--muted); }
+.card p { margin: 0; flex: 1; font-size: 14px; }
+.stage { position: relative; height: 150px; display: flex; align-items: center; justify-content: center; gap: 8px; overflow: hidden; border-radius: 8px; background: var(--soft); }
+.actions { display: flex; gap: 8px; }
+.actions button { flex: 1; min-height: 36px; border: 1px solid #767d89; border-radius: 8px; background: #fff; }
+.actions button:first-child { background: var(--brand); border-color: var(--brand); color: #fff; }
+/* 예제 부품 */
+.box { width: 64px; height: 64px; border-radius: 12px; background: var(--brand); color: #fff; display: grid; place-items: center; font-weight: 700; }
+.dot { width: 18px; height: 18px; border-radius: 50%; background: var(--brand); }
+.bar { width: 160px; height: 14px; border-radius: 7px; background: var(--brand); }
+.panel { position: absolute; background: #fff; border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 8px 24px #0002; padding: 8px 12px; font-size: 13px; }
+.row { width: 150px; height: 20px; border-radius: 6px; background: var(--brand); margin: 4px 0; }
+.col { display: flex; flex-direction: column; align-items: center; }
+.big { font-size: 24px; font-weight: 800; }
+.pill { padding: 8px 18px; border: 0; border-radius: 8px; background: var(--brand); color: #fff; position: relative; overflow: hidden; }
+.ham { width: 48px; height: 48px; border: 0; background: none; position: relative; }
+.ham i { position: absolute; left: 10px; width: 28px; height: 3px; border-radius: 2px; background: var(--text); transition: transform .2s ease-in-out, opacity .2s, top .2s ease-in-out; }
+.ham i:nth-child(1) { top: 15px; } .ham i:nth-child(2) { top: 23px; } .ham i:nth-child(3) { top: 31px; }
+.on .ham i:nth-child(1) { top: 23px; transform: rotate(45deg); } .on .ham i:nth-child(2) { opacity: 0; } .on .ham i:nth-child(3) { top: 23px; transform: rotate(-45deg); }
+.on .ham.spin { transform: rotate(180deg); } .ham.spin { transition: transform .3s; }
+.on .ham.arrow i:nth-child(1) { top: 18px; transform: translateX(-6px) rotate(-45deg) scaleX(.6); } .on .ham.arrow i:nth-child(2) { opacity: 1; } .on .ham.arrow i:nth-child(3) { top: 28px; transform: translateX(-6px) rotate(45deg) scaleX(.6); }
+.on .ham.minus i:nth-child(1), .on .ham.minus i:nth-child(3) { top: 23px; transform: none; } .on .ham.minus i:nth-child(2) { opacity: 1; }
+.acc { width: 180px; align-self: flex-start; margin-top: 16px; }
+.acc .h { display: flex; justify-content: space-between; padding: 8px 10px; background: #fff; border: 1px solid var(--line); border-radius: 8px; }
+.acc .h span { transition: transform .24s; } .on .acc .h span { transform: rotate(180deg); }
+.acc .b { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .24s ease-out; } .on .acc .b { grid-template-rows: 1fr; }
+.acc .b div { overflow: hidden; font-size: 13px; } .acc .b p { padding: 8px 10px; }
+.tabs { position: relative; display: flex; } .tabs span { width: 70px; text-align: center; padding: 6px 0; }
+.tabs i { position: absolute; left: 0; bottom: 0; width: 70px; height: 3px; background: var(--brand); transition: transform .25s ease-out; } .on .tabs i { transform: translateX(140px); }
+.switch { width: 56px; height: 32px; padding: 3px; border-radius: 16px; background: #767d89; transition: background .2s; } .switch i { display: block; width: 26px; height: 26px; border-radius: 50%; background: #fff; transition: transform .2s ease-out; }
+.on .switch { background: var(--brand); } .on .switch i { transform: translateX(24px); }
+.drawer { position: absolute; inset: 0 0 0 auto; width: 110px; padding: 12px; background: #fff; transform: translateX(100%); transition: transform .24s ease-out; z-index: 2; font-size: 13px; }
+.sheet { position: absolute; inset: auto 12px 0; height: 90px; padding: 12px; background: #fff; border-radius: 16px 16px 0 0; transform: translateY(100%); transition: transform .32s cubic-bezier(.2,.9,.3,1.2); z-index: 2; font-size: 13px; }
+.dim { position: absolute; inset: 0; background: #0007; opacity: 0; transition: opacity .24s; }
+.on .drawer, .on .sheet { transform: none; } .on .dim { opacity: 1; }
+.float { position: relative; width: 170px; } .float input { width: 100%; height: 48px; padding: 14px 10px 0; border: 1px solid #767d89; border-radius: 8px; } .float label { position: absolute; left: 11px; top: 12px; color: var(--muted); transition: transform .18s; transform-origin: left; pointer-events: none; }
+.float input:focus + label, .float input:not(:placeholder-shown) + label { transform: translateY(-9px) scale(.75); }
+.link { position: relative; font-weight: 700; } .link::after { content: ""; position: absolute; left: 0; right: 0; bottom: -3px; height: 2px; background: var(--brand); transform: scaleX(0); transform-origin: left; transition: transform .2s; } .on .link::after { transform: scaleX(1); }
+.lift { transition: transform .2s, box-shadow .2s; box-shadow: 0 2px 6px #0002; } .on .lift { transform: translateY(-8px); box-shadow: 0 16px 28px #0003; }
+.pic { width: 130px; height: 96px; border-radius: 10px; overflow: hidden; } .pic i { display: block; width: 100%; height: 100%; background: linear-gradient(135deg, #1d4ed8 0 40%, #f59e0b 40% 60%, #0f766e 60%); transition: transform .4s, filter .4s; }
+.on .pic.zoom i { transform: scale(1.25); } .pic.gray i { filter: grayscale(1); } .on .pic.gray i { filter: none; } .pic.blur i { filter: blur(8px); } .on .pic.blur i { filter: none; }
+.glass { position: absolute; inset: 30px 40px; display: grid; place-items: center; border-radius: 12px; background: #ffffff55; transition: backdrop-filter .4s; backdrop-filter: blur(0); font-weight: 700; } .on .glass { backdrop-filter: blur(10px); }
+.stripes { position: absolute; inset: 0; background: repeating-linear-gradient(45deg, #1d4ed8 0 16px, #dbeafe 16px 32px); }
+.scroll { position: absolute; inset: 0; overflow: auto; padding: 8px 16px; scroll-behavior: auto; }
+.scroll .item { height: 56px; margin-bottom: 10px; border-radius: 8px; background: var(--brand); color: #fff; display: grid; place-items: center; flex: none; }
+.reveal .item { opacity: 0; transform: translateY(24px); transition: opacity .4s, transform .4s ease-out; } .reveal .item.in { opacity: 1; transform: none; }
+.snap { scroll-snap-type: y mandatory; padding: 0; } .snap .item { height: 150px; margin: 0; border-radius: 0; scroll-snap-align: start; } .snap .item:nth-child(even) { background: #0f766e; }
+.stack .item { position: sticky; top: 8px; height: 100px; border: 2px solid #fff; } .stack .item:nth-child(2) { top: 20px; background: #0f766e; } .stack .item:nth-child(3) { top: 32px; background: #9a3412; }
+.pin h4 { position: sticky; top: -8px; margin: 0; padding: 8px; background: #fff; }
+.progress { position: absolute; left: 0; top: 0; height: 5px; width: 100%; background: #f59e0b; transform: scaleX(0); transform-origin: left; z-index: 2; }
+.hrow { display: flex; gap: 10px; align-items: center; scroll-snap-type: x mandatory; } .hrow .item { width: 150px; height: 90px; margin: 0; scroll-snap-align: start; }
+[hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top"><a href="color-guide.html">컬러 가이드</a><a href="motion-terms.html">모션 용어 사전</a><a href="motion-demos.html" aria-current="page"><strong>모션 예제</strong></a></header>
+<main>
+<h1>모션 예제 모음</h1>
+<p><strong>재생</strong>을 눌러 움직임을 보고, <strong>요청 복사</strong>를 눌러 붙여 넣으세요. <code>[대상]</code>만 바꾸면 됩니다. 모든 예제는 눌렀을 때만 움직입니다.</p>
+<div class="search"><input id="q" type="search" placeholder="이름·설명·번호로 찾기 (예: 카드, fade, M-05)" aria-label="예제 찾기"><p id="info" role="status"></p></div>
+<div id="list"></div>
+</main>
+</div>
+<script>
+const box = '<div class="box">A</div>';
+const rows = '<div class="col"><div class="row"></div><div class="row"></div><div class="row"></div><div class="row"></div></div>';
+const dots = '<div class="dot"></div><div class="dot"></div><div class="dot"></div>';
+const items = (n) => Array.from({ length: n }, (_, i) => `<div class="item">${i + 1}</div>`).join('');
+const words = (t) => [...t].map((c) => `<span style="display:inline-block;white-space:pre">${c}</span>`).join('');
+/* A: 키프레임 재생 [이름, 설명, 명세, 키프레임, 옵션, 무대, 대상] */
+const A = (name, ko, spec, kf, o = {}, html = box, sel) => ({ name, ko, spec, kf, o, html, sel });
+/* T: 누를 때마다 상태 전환 */
+const T = (name, ko, spec, html) => ({ name, ko, spec, html, toggle: true });
+/* F: 직접 만든 동작 */
+const F = (name, ko, spec, html, run, label) => ({ name, ko, spec, html, run, label });
+const loop = { iterations: Infinity, easing: 'ease-in-out' };
+
+const G = [
+['나타남·사라짐', [
+  A('Fade In', '투명도를 올려 나타남', 'opacity 0→1, 400ms ease-out', [{ opacity: 0 }, { opacity: 1 }]),
+  A('Fade Out', '투명해지며 사라짐', 'opacity 1→0, 300ms ease-in', [{ opacity: 1 }, { opacity: 0 }], { easing: 'ease-in' }),
+  A('Slide Up + Fade In', '아래에서 올라오며 등장', 'translateY 24px→0, opacity 0→1, 400ms ease-out', [{ opacity: 0, transform: 'translateY(24px)' }, { opacity: 1, transform: 'none' }]),
+  A('Slide In Left', '왼쪽에서 들어옴', 'translateX -120px→0, opacity 0→1, 400ms ease-out', [{ opacity: 0, transform: 'translateX(-120px)' }, { opacity: 1, transform: 'none' }]),
+  A('Scale Up / Pop In', '작게 시작해 톡 나타남', 'scale .6→1.08→1, opacity 0→1, 400ms', [{ opacity: 0, transform: 'scale(.6)' }, { opacity: 1, transform: 'scale(1.08)', offset: .7 }, { transform: 'scale(1)' }]),
+  A('Blur In', '흐림에서 선명하게', 'filter blur 12px→0, opacity 0→1, 500ms', [{ filter: 'blur(12px)', opacity: 0 }, { filter: 'blur(0)', opacity: 1 }], { duration: 500 }),
+  A('Wipe / Clip Reveal', '경계가 지나가며 드러남', 'clip-path inset 오른쪽 100%→0, 600ms ease-in-out', [{ clipPath: 'inset(0 100% 0 0)' }, { clipPath: 'inset(0 0 0 0)' }], { duration: 600, easing: 'ease-in-out' }, '<div class="bar" style="height:60px"></div>', '.bar'),
+  A('Circular Reveal (Iris)', '원이 커지며 드러남', 'clip-path circle 0%→75%, 600ms', [{ clipPath: 'circle(0% at 50% 50%)' }, { clipPath: 'circle(75% at 50% 50%)' }], { duration: 600 }, '<div class="ci" style="position:absolute;inset:0;background:#1d4ed8"></div>', '.ci'),
+  A('Curtain Reveal', '가리개가 걷힘', '덮개 translateY 0→-100%, 700ms ease-in-out', [{ transform: 'none' }, { transform: 'translateY(-101%)' }], { duration: 700, easing: 'ease-in-out', fill: 'forwards' }, '<strong class="big">OPEN</strong><div class="cover" style="position:absolute;inset:0;background:#1b1d21"></div>', '.cover'),
+]],
+['모양·위치 바꾸기', [
+  A('Rotate', '각도를 바꿈', 'rotate 0→180deg, 400ms ease-in-out', [{ transform: 'none' }, { transform: 'rotate(180deg)' }], { easing: 'ease-in-out' }),
+  A('Flip', '뒤집어 뒷면으로', 'perspective 600px, rotateY 0→360deg, 700ms', [{ transform: 'perspective(600px) rotateY(0)' }, { transform: 'perspective(600px) rotateY(360deg)' }], { duration: 700 }),
+  A('Tilt', '원근감 있게 기울임', 'rotateX 18deg, rotateY -18deg까지 갔다 복귀, 800ms', [{ transform: 'none' }, { transform: 'perspective(400px) rotateX(18deg) rotateY(-18deg)' }, { transform: 'none' }], { duration: 800 }),
+  A('Skew', '비스듬하게 변형', 'skewX -18deg→0, translateX -40px→0, 500ms ease-out', [{ transform: 'translateX(-40px) skewX(-18deg)', opacity: 0 }, { transform: 'none', opacity: 1 }], { duration: 500 }, '<strong class="big">TITLE</strong>', '.big'),
+  A('Shape Morph', '형태가 이어지며 변함', 'border-radius 12px→50%, 500ms ease-in-out', [{ borderRadius: '12px' }, { borderRadius: '50%' }, { borderRadius: '12px' }], { duration: 1000 }),
+  A('Blob Morph', '덩어리 모양이 천천히 변함', 'border-radius 4값 반복, 4s ease-in-out 무한', [{ borderRadius: '30% 70% 70% 30% / 30% 30% 70% 70%' }, { borderRadius: '70% 30% 30% 70% / 60% 40% 60% 40%' }, { borderRadius: '30% 70% 70% 30% / 30% 30% 70% 70%' }], { ...loop, duration: 4000 }, '<div class="box" style="width:100px;height:100px"></div>'),
+  A('Color Transition', '색이 바뀜', 'background-color 파랑→청록, 500ms', [{ background: '#1d4ed8' }, { background: '#0f766e' }], { duration: 500, fill: 'forwards' }),
+  A('Gradient Animation', '그라데이션이 흐름', 'background-position 0→100%, 3s 왕복 무한', [{ backgroundPosition: '0% 50%' }, { backgroundPosition: '100% 50%' }], { ...loop, duration: 3000, direction: 'alternate' }, '<div class="g" style="position:absolute;inset:0;background:linear-gradient(90deg,#1d4ed8,#7c3aed,#0f766e,#1d4ed8);background-size:300% 100%"></div>', '.g'),
+  A('Stroke Draw', '선이 그려짐 (체크·로고)', 'stroke-dashoffset 100→0, 600ms ease-out', [{ strokeDashoffset: 100 }, { strokeDashoffset: 0 }], { duration: 600 }, '<svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="#1d4ed8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="체크"><path pathLength="100" stroke-dasharray="100" d="M4 12l5 5L20 6"/></svg>', 'path'),
+  A('Motion Path', '곡선 경로를 따라 이동', 'offset-path 곡선, offset-distance 0→100%, 1.2s', [{ offsetDistance: '0%' }, { offsetDistance: '100%' }], { duration: 1200, easing: 'ease-in-out', fill: 'forwards' }, '<div class="dot" style="position:absolute;left:0;top:0;offset-path:path(\'M20 120 Q110 -10 220 110\')"></div>', '.dot'),
+  A('Shine Sweep', '빛 띠가 한 번 스침', '흰 띠 translateX -150%→250%, 700ms', [{ transform: 'translateX(-150%) skewX(-20deg)' }, { transform: 'translateX(350%) skewX(-20deg)' }], { duration: 700, easing: 'ease-in-out' }, '<span class="pill" style="padding:14px 34px">지금 신청<i style="position:absolute;top:0;bottom:0;left:0;width:30%;background:#fff7;transform:translateX(-150%)"></i></span>', 'i'),
+  A('Ken Burns', '사진이 천천히 확대·이동', 'scale 1→1.25 + translate, 6s 왕복', [{ transform: 'none' }, { transform: 'scale(1.25) translate(-6%,-4%)' }], { ...loop, duration: 6000, direction: 'alternate' }, '<div class="kb" style="position:absolute;inset:0;background:linear-gradient(135deg,#1d4ed8 0 40%,#f59e0b 40% 55%,#0f766e 55%)"></div>', '.kb'),
+  A('Glitch', '어긋나며 디지털 오류처럼', '좌우 4px 어긋남 + 색 그림자, 400ms steps(1)', [{ transform: 'none', textShadow: 'none' }, { transform: 'translateX(-4px)', textShadow: '4px 0 #e11d48,-4px 0 #0891b2' }, { transform: 'translateX(4px)', textShadow: '-4px 0 #e11d48,4px 0 #0891b2' }, { transform: 'none', textShadow: 'none' }], { duration: 400, easing: 'steps(4)' }, '<strong class="big">ERROR</strong>', '.big'),
+]],
+['속도감 (이징)', [
+  ...[['Linear', '일정한 속도', 'linear'], ['Ease In', '천천히 시작 (퇴장)', 'ease-in'], ['Ease Out', '천천히 끝남 (등장)', 'ease-out'], ['Ease In-Out', '양 끝이 천천히', 'ease-in-out'], ['Overshoot', '목표를 살짝 넘었다 안착', 'cubic-bezier(.34,1.56,.64,1)'], ['Steps', '단계별로 끊김', 'steps(5)']].map(([n, k, e]) => A(n, k, `translateX -80px→80px, 800ms ${e}`, [{ transform: 'translateX(-80px)' }, { transform: 'translateX(80px)' }], { duration: 800, easing: e, fill: 'forwards' })),
+  A('Bounce', '바닥에서 통통 튐', 'translateY -60→0, 튐 2회, 900ms', [{ transform: 'translateY(-60px)' }, { transform: 'translateY(30px)', offset: .35 }, { transform: 'translateY(0)', offset: .55 }, { transform: 'translateY(30px)', offset: .72 }, { transform: 'translateY(16px)', offset: .86 }, { transform: 'translateY(30px)' }], { duration: 900, easing: 'ease-in', fill: 'forwards' }),
+  A('Elastic', '고무처럼 출렁임', 'scaleX·Y 1.3/.75에서 점점 줄어 1, 700ms', [{ transform: 'scale(1,1)' }, { transform: 'scale(1.3,.75)', offset: .3 }, { transform: 'scale(.8,1.2)', offset: .5 }, { transform: 'scale(1.1,.92)', offset: .7 }, { transform: 'scale(1,1)' }], { duration: 700 }),
+]],
+['주목 끌기·반복', [
+  A('Pulse', '크기가 주기적으로 변함', 'scale 1→1.12→1, 1.2s 무한', [{ transform: 'scale(1)' }, { transform: 'scale(1.12)' }, { transform: 'scale(1)' }], { ...loop, duration: 1200 }),
+  A('Heartbeat', '두 번 뛰는 박동', 'scale 1.2를 두 번, 1.3s 무한', [{ transform: 'scale(1)' }, { transform: 'scale(1.2)', offset: .14 }, { transform: 'scale(1)', offset: .28 }, { transform: 'scale(1.2)', offset: .42 }, { transform: 'scale(1)', offset: .7 }, { transform: 'scale(1)' }], { ...loop, duration: 1300 }),
+  A('Shake', '좌우로 흔들기 (입력 오류)', 'translateX ±8px 3회, 400ms', [0, -8, 8, -8, 8, -4, 0].map((x) => ({ transform: `translateX(${x}px)` }))),
+  A('Wiggle', '작게 까딱거림', 'rotate ±8deg, 500ms', [0, -8, 8, -6, 6, 0].map((r) => ({ transform: `rotate(${r}deg)` })), { duration: 500 }),
+  A('Swing / Bell Shake', '위를 축으로 진자 흔들림', 'transform-origin 위, rotate ±25deg 감쇠, 900ms', [0, 25, -18, 12, -6, 0].map((r) => ({ transform: `rotate(${r}deg)`, transformOrigin: '50% 0' })), { duration: 900 }, '<span style="font-size:56px" role="img" aria-label="종">🔔</span>', 'span'),
+  A('Float / Bob', '둥실 떠다님', 'translateY 0→-14px→0, 2.4s 무한', [{ transform: 'translateY(0)' }, { transform: 'translateY(-14px)' }, { transform: 'translateY(0)' }], { ...loop, duration: 2400 }),
+  A('Ripple Pulse', '퍼지는 원 (알림 표시)', 'box-shadow 0→20px 투명, 1.4s 무한', [{ boxShadow: '0 0 0 0 #1d4ed888' }, { boxShadow: '0 0 0 20px #1d4ed800' }], { iterations: Infinity, duration: 1400 }, '<div class="dot" style="width:32px;height:32px"></div>', '.dot'),
+  A('Orbit', '중심 둘레를 공전', 'rotate 360deg + translateX 46px, 2s linear 무한', [{ transform: 'rotate(0) translateX(46px)' }, { transform: 'rotate(360deg) translateX(46px)' }], { iterations: Infinity, duration: 2000, easing: 'linear' }, '<div class="dot"></div>', '.dot'),
+  A('Marquee / Ticker', '끊임없이 흐르는 띠', 'translateX 0→-50% (내용 2벌), 6s linear 무한', [{ transform: 'translateX(0)' }, { transform: 'translateX(-50%)' }], { iterations: Infinity, duration: 6000, easing: 'linear' }, '<div style="width:100%;overflow:hidden"><div class="m" style="display:flex;width:max-content;font-weight:800">' + '<span style="padding-right:24px">BRAND · PARTNER · CLIENT · LOGO ·</span>'.repeat(2) + '</div></div>', '.m'),
+]],
+['여러 요소의 순서', [
+  A('Stagger', '하나씩 시차를 두고 등장', '항목마다 80ms 지연, translateY 16px + Fade, 300ms', [{ opacity: 0, transform: 'translateY(16px)' }, { opacity: 1, transform: 'none' }], { duration: 300, stagger: 80 }, rows, '.row'),
+  A('Cascade (옆에서)', '차례로 밀려 들어옴', '항목마다 70ms 지연, translateX -40px + Fade, 350ms', [{ opacity: 0, transform: 'translateX(-40px)' }, { opacity: 1, transform: 'none' }], { duration: 350, stagger: 70 }, rows, '.row'),
+  A('Bouncing Dots', '점이 차례로 뛰는 로더', '점마다 150ms 지연, translateY -16px, 900ms 무한', [{ transform: 'translateY(0)' }, { transform: 'translateY(-16px)', offset: .3 }, { transform: 'translateY(0)', offset: .6 }, { transform: 'translateY(0)' }], { ...loop, duration: 900, stagger: 150 }, dots, '.dot'),
+  A('Split Text Reveal', '글자 단위로 등장', '글자마다 50ms 지연, translateY 100%→0, 400ms', [{ opacity: 0, transform: 'translateY(100%)' }, { opacity: 1, transform: 'none' }], { duration: 400, stagger: 50 }, `<strong class="big">${words('새로운 시작을 함께')}</strong>`, 'span'),
+]],
+['로딩·진행', [
+  A('Spinner', '원이 도는 로딩', 'rotate 360deg, 800ms linear 무한', [{ transform: 'rotate(0)' }, { transform: 'rotate(360deg)' }], { iterations: Infinity, duration: 800, easing: 'linear' }, '<div class="s" style="width:48px;height:48px;border-radius:50%;border:5px solid #dbeafe;border-top-color:#1d4ed8"></div>', '.s'),
+  A('Skeleton Shimmer', '자리표시에 빛이 지나감', 'gradient background-position 이동, 1.4s 무한', [{ backgroundPosition: '200% 0' }, { backgroundPosition: '-200% 0' }], { iterations: Infinity, duration: 1400, easing: 'linear' }, '<div class="col" style="width:80%">' + '<div class="sk" style="width:100%;height:18px;margin:5px;border-radius:4px;background:linear-gradient(90deg,#dfe2e7 40%,#fff 50%,#dfe2e7 60%);background-size:200% 100%"></div>'.repeat(3) + '</div>', '.sk'),
+  A('Progress Fill', '진행량만큼 채움', 'scaleX 0→.75, 1s ease-out', [{ transform: 'scaleX(0)' }, { transform: 'scaleX(.75)' }], { duration: 1000, fill: 'forwards' }, '<div style="width:180px;background:#dfe2e7;border-radius:7px"><div class="bar" style="width:180px;transform-origin:left;transform:scaleX(0)"></div></div>', '.bar'),
+  A('Indeterminate Progress', '진행량을 모를 때', '막대 translateX -100%→300%, 1.2s 무한', [{ transform: 'translateX(-100%)' }, { transform: 'translateX(300%)' }], { iterations: Infinity, duration: 1200, easing: 'ease-in-out' }, '<div style="width:180px;overflow:hidden;background:#dfe2e7;border-radius:7px"><div class="bar" style="width:60px"></div></div>', '.bar'),
+  A('Bar Grow', '차트 막대가 자람', '막대마다 80ms 지연, scaleY 0→1, 500ms', [{ transform: 'scaleY(0)' }, { transform: 'scaleY(1)' }], { duration: 500, stagger: 80 }, [50, 90, 65, 110, 80].map((h) => `<div class="c" style="width:22px;height:${h}px;background:#1d4ed8;align-self:flex-end;margin-bottom:12px;transform-origin:bottom"></div>`).join(''), '.c'),
+  F('Count-up', '숫자가 올라감', '0→12,480, 1.2s ease-out, 고정폭 숫자', '<strong class="big n" style="font-variant-numeric:tabular-nums">0</strong>', (s, ctx) => ctx.tween(1200, (p) => { s.querySelector('.n').textContent = Math.round(12480 * (1 - (1 - p) ** 3)).toLocaleString(); })),
+  F('Typewriter', '타자 치듯 출력', '글자당 80ms', '<strong class="t" style="font-size:18px">안녕하세요, 반갑습니다.</strong>', (s, ctx) => { const t = '안녕하세요, 반갑습니다.'; ctx.tween(t.length * 80, (p) => { s.querySelector('.t').textContent = t.slice(0, Math.ceil(p * t.length)) + (p < 1 ? '|' : ''); }); }),
+]],
+['누름·선택 (UI 부품)', [
+  T('Hamburger → X', '햄버거 메뉴 아이콘이 닫기로', '위·아래 선 중앙 이동 + ±45deg, 가운데 선 opacity 0, 200ms ease-in-out', '<span class="ham"><i></i><i></i><i></i></span>'),
+  T('Hamburger Spin', '햄버거가 돌면서 X로', 'X 변형 + 아이콘 180deg 회전, 300ms', '<span class="ham spin"><i></i><i></i><i></i></span>'),
+  T('Hamburger Arrow', '햄버거가 뒤로 화살표로', '위·아래 선 짧게 ±45deg, 가운데 유지, 200ms', '<span class="ham arrow"><i></i><i></i><i></i></span>'),
+  T('Hamburger Minus', '햄버거가 한 줄로 합쳐짐', '위·아래 선이 가운데로 이동, 200ms', '<span class="ham minus"><i></i><i></i><i></i></span>'),
+  T('Accordion', '펼치고 접기 + 화살표 회전', '높이 0↔auto(grid-rows), 화살표 180deg, 240ms ease-out', '<div class="acc"><div class="h">자주 묻는 질문 <span>▾</span></div><div class="b"><div><p>답변 내용이 펼쳐집니다.</p></div></div></div>'),
+  T('Sliding Tab Indicator', '밑줄이 선택 탭으로 이동', '밑줄 translateX, 250ms ease-out', '<div class="tabs"><span>소개</span><span>과정</span><span>후기</span><i></i></div>'),
+  T('Toggle Switch', '스위치 켜기·끄기', '손잡이 translateX 24px + 배경색, 200ms', '<span class="switch"><i></i></span>'),
+  T('Drawer Slide In', '옆 메뉴 + 뒤 배경 어둡게', '패널 translateX 100%→0, 배경 Fade, 240ms ease-out', '<span>본문</span><div class="dim"></div><div class="drawer">메뉴<br>소개<br>과정</div>'),
+  T('Bottom Sheet', '아래에서 올라오는 창', 'translateY 100%→0, 320ms spring 느낌 + 배경 Fade', '<span>본문</span><div class="dim"></div><div class="sheet">옵션 선택</div>'),
+  T('Underline Draw', '밑줄이 그려짐 (링크 호버)', 'scaleX 0→1 왼쪽 기준, 200ms', '<span class="link">자세히 보기</span>'),
+  T('Card Hover Lift', '카드가 떠오름', 'translateY -8px + 그림자 확대, 200ms', '<div class="box lift" style="width:120px;height:80px">카드</div>'),
+  T('Image Zoom on Hover', '사진만 확대', '이미지 scale 1→1.25, 틀은 고정, 400ms', '<div class="pic zoom"><i></i></div>'),
+  T('Grayscale → Color', '흑백에서 컬러로', 'filter grayscale 1→0, 400ms', '<div class="pic gray"><i></i></div>'),
+  T('Blur-up', '흐린 이미지가 선명해짐', 'filter blur 8px→0, 400ms', '<div class="pic blur"><i></i></div>'),
+  T('Backdrop Blur', '뒤 배경 흐림 (유리 효과)', 'backdrop-filter blur 0→10px, 400ms', '<div class="stripes"></div><div class="glass">GLASS</div>'),
+  F('Floating Label', '라벨이 위로 작아짐', '포커스·입력 시 translateY -9px, scale .75, 180ms', '<div class="float"><input id="fl" placeholder=" "><label for="fl">이메일</label></div>', (s) => s.querySelector('input').focus(), '입력해 보기'),
+  F('Press Feedback + Ripple', '누른 자리에서 물결', 'scale .96, 원 scale 0→4 + fade, 500ms', '<span class="pill" style="padding:16px 40px">버튼</span>', (s, ctx) => { const b = s.querySelector('.pill'), r = document.createElement('i'); r.style.cssText = 'position:absolute;left:50%;top:50%;width:40px;height:40px;margin:-20px;border-radius:50%;background:#fff8'; b.append(r); b.animate([{ transform: 'scale(1)' }, { transform: 'scale(.96)' }, { transform: 'scale(1)' }], 200); r.animate([{ transform: 'scale(0)', opacity: 1 }, { transform: 'scale(4)', opacity: 0 }], 500).onfinish = () => r.remove(); }),
+  A('Heart Pop', '좋아요 톡 튀기', 'scale 1→1.5→.9→1, 400ms', [1, 1.5, .9, 1].map((v) => ({ transform: `scale(${v})` })), {}, '<span style="font-size:56px;color:#e11d48" role="img" aria-label="하트">♥</span>', 'span'),
+  F('Confetti / Particle Burst', '작은 조각이 한 번 퍼짐', '조각 24개, 사방 40~80px 이동 + fade, 800ms', '<strong>완료!</strong>', (s) => { for (let i = 0; i < 24; i++) { const d = document.createElement('i'), a = i / 24 * Math.PI * 2, r = 40 + (i % 4) * 14; d.style.cssText = `position:absolute;left:50%;top:50%;width:7px;height:7px;background:${['#1d4ed8', '#e11d48', '#f59e0b', '#0f766e'][i % 4]}`; s.append(d); d.animate([{ transform: 'none', opacity: 1 }, { transform: `translate(${Math.cos(a) * r}px,${Math.sin(a) * r}px) rotate(220deg)`, opacity: 0 }], { duration: 800, easing: 'ease-out' }).onfinish = () => d.remove(); } }),
+  A('Toast', '알림이 올라왔다 사라짐', 'Slide Up+Fade 250ms, 1.5s 유지, Exit 250ms', [{ opacity: 0, transform: 'translateY(30px)' }, { opacity: 1, transform: 'none', offset: .12 }, { opacity: 1, transform: 'none', offset: .88 }, { opacity: 0, transform: 'translateY(30px)' }], { duration: 2000 }, '<div class="panel" style="bottom:12px;opacity:0">✓ 저장했습니다</div>', '.panel'),
+  A('Dropdown', '메뉴가 아래로 펼쳐짐', 'Fade + translateY -8px→0, 180ms ease-out', [{ opacity: 0, transform: 'translateY(-8px)' }, { opacity: 1, transform: 'none' }], { duration: 180, fill: 'forwards' }, '<span class="pill" style="position:absolute;top:16px">메뉴 ▾</span><div class="panel" style="top:62px;opacity:0">내 정보<br>설정<br>로그아웃</div>', '.panel'),
+  A('Modal Fade + Scale', '팝업이 커지며 등장', '본체 scale .92→1 + fade, 220ms ease-out', [{ opacity: 0, transform: 'scale(.92)' }, { opacity: 1, transform: 'none' }], { duration: 220, fill: 'forwards' }, '<span>본문</span><div style="position:absolute;inset:0;background:#0006;display:grid;place-items:center"><div class="panel m" style="position:static;width:160px;text-align:center">정말 삭제할까요?</div></div>', '.m'),
+]],
+['화면 전환', [
+  A('Crossfade', '겹치며 교체', '이전 opacity 1→0, 다음 0→1 동시에, 500ms', [{ opacity: 0 }, { opacity: 1 }], { duration: 500, fill: 'forwards' }, '<div class="box" style="position:absolute">A</div><div class="box n" style="position:absolute;background:#0f766e;opacity:0">B</div>', '.n'),
+  A('Push', '새 화면이 밀며 진입', '두 화면 translateX 0→-100%, 400ms ease-in-out', [{ transform: 'translateX(0)' }, { transform: 'translateX(-100%)' }], { easing: 'ease-in-out', fill: 'forwards' }, '<div style="position:absolute;inset:0"><div class="w" style="position:absolute;inset:0"><div style="position:absolute;inset:0;background:#dbeafe;display:grid;place-items:center">화면 1</div><div style="position:absolute;inset:0;left:100%;background:#1d4ed8;color:#fff;display:grid;place-items:center">화면 2</div></div></div>', '.w'),
+  A('Move In (Cover)', '위를 덮으며 진입', '새 화면만 translateX 100%→0, 400ms', [{ transform: 'translateX(100%)' }, { transform: 'none' }], { fill: 'forwards' }, '<span>화면 1</span><div class="n" style="position:absolute;inset:0;background:#1d4ed8;color:#fff;display:grid;place-items:center;transform:translateX(100%)">화면 2</div>', '.n'),
+  A('Container Transform', '카드가 커지며 상세 화면으로', '작은 카드 → 전체 영역, 위치·크기·모서리, 450ms', [{ left: '20px', top: '45px', width: '70px', height: '60px', borderRadius: '12px' }, { left: '0px', top: '0px', width: '100%', height: '100%', borderRadius: '0px' }], { duration: 450, easing: 'cubic-bezier(.2,0,0,1)', fill: 'forwards' }, '<div class="n" style="position:absolute;left:20px;top:45px;width:70px;height:60px;border-radius:12px;background:#1d4ed8;color:#fff;display:grid;place-items:center">상세</div>', '.n'),
+  F('Layout Animation (FLIP)', '순서가 바뀌며 이동', '새 자리까지 translate, 350ms ease-in-out', '<div class="box">1</div><div class="box" style="background:#0f766e">2</div><div class="box" style="background:#9a3412">3</div>', (s) => { const els = [...s.children], before = new Map(els.map((e) => [e, e.offsetLeft])); s.append(els[0]); els.forEach((e) => e.animate([{ transform: `translateX(${before.get(e) - e.offsetLeft}px)` }, { transform: 'none' }], { duration: 350, easing: 'ease-in-out' })); }),
+]],
+['스크롤 (상자 안을 스크롤하세요)', [
+  F('Viewport Reveal', '화면에 들어올 때 등장', '보이면 translateY 24px + Fade, 400ms (IntersectionObserver)', `<div class="scroll reveal" tabindex="0" role="region" aria-label="스크롤 등장 예제">${items(8)}</div>`),
+  F('Parallax', '층이 다른 속도로 이동', '배경은 스크롤의 40% 속도', `<div class="scroll parallax" tabindex="0" role="region" aria-label="패럴랙스 예제" style="background:radial-gradient(circle,#1d4ed855 8px,transparent 9px) 0 0/60px 60px">${items(6)}</div>`),
+  F('Sticky Header / Pinning', '제목이 위에 고정', 'position: sticky; top: 0', `<div class="scroll pin" tabindex="0" role="region" aria-label="고정 제목 예제"><h4>고정 제목</h4>${items(6)}</div>`),
+  F('Scroll Snap', '한 장씩 맞춰 멈춤', 'scroll-snap-type: y mandatory', `<div class="scroll snap" tabindex="0" role="region" aria-label="스냅 예제">${items(4)}</div>`),
+  F('Stacking Cards', '카드가 겹쳐 쌓임', '카드마다 sticky top 12px씩 차이', `<div class="scroll stack" tabindex="0" role="region" aria-label="쌓이는 카드 예제">${items(3)}<div style="height:90px"></div></div>`),
+  F('Scroll Progress', '읽은 정도 표시', '상단 막대 scaleX = 스크롤 비율', `<div class="progress"></div><div class="scroll prog" tabindex="0" role="region" aria-label="진행 표시 예제">${items(8)}</div>`),
+  F('Horizontal Scroll + Snap', '옆으로 넘기기', 'overflow-x auto, scroll-snap-type: x mandatory', `<div class="scroll hrow" tabindex="0" role="region" aria-label="가로 스크롤 예제">${items(5)}</div>`),
+]],
+];
+
+let no = 0;
+const list = document.getElementById('list'), info = document.getElementById('info');
+for (const [title, demos] of G) {
+  const sec = document.createElement('section');
+  sec.innerHTML = `<h2>${title}</h2><div class="grid"></div>`;
+  list.append(sec);
+  for (const d of demos) {
+    const id = 'M-' + String(++no).padStart(2, '0'), scroll = d.html.includes('class="scroll');
+    const infinite = d.o && d.o.iterations === Infinity;
+    const card = document.createElement('article');
+    card.className = 'card';
+    card.innerHTML = `<h3><small>${id}</small> ${d.name}</h3><div class="stage">${d.html}</div><p>${d.ko}<br><small>${d.spec}</small></p><div class="actions"><button type="button">${d.label || (scroll ? '처음으로' : infinite ? '재생' : d.toggle ? '전환' : '재생')}</button><button type="button">요청 복사</button></div>`;
+    sec.lastElementChild.append(card);
+    const stage = card.querySelector('.stage'), [play, copy] = card.querySelectorAll('.actions button'), first = stage.innerHTML;
+    let running = [], frame = 0;
+    const ctx = { tween(ms, fn) { cancelAnimationFrame(frame); let t0; const step = (t) => { t0 ??= t; const p = Math.min(1, (t - t0) / ms); fn(p); if (p < 1) frame = requestAnimationFrame(step); }; frame = requestAnimationFrame(step); } };
+    play.addEventListener('click', () => {
+      if (scroll) stage.querySelector('.scroll').scrollTo(0, 0);
+      else if (d.toggle) play.setAttribute('aria-pressed', stage.classList.toggle('on'));
+      else if (d.run) d.run(stage, ctx);
+      else {
+        const stop = infinite && running.length;
+        running.forEach((a) => a.cancel()); running = [];
+        if (!stop) running = [...stage.querySelectorAll(d.sel || '.box')].map((el, i) => el.animate(d.kf, { duration: 400, easing: 'ease-out', fill: d.o.stagger ? 'backwards' : 'none', ...d.o, delay: i * (d.o.stagger || 0) }));
+        if (infinite) play.textContent = stop ? '재생' : '정지';
+      }
+    });
+    const text = `[대상]에 ${d.name} 모션(${id})을 적용해 주세요.\n- 동작: ${d.ko}\n- 값: ${d.spec}\n- transform·opacity 위주로 구현하고, prefers-reduced-motion이면 생략해 주세요.`;
+    copy.addEventListener('click', () => {
+      const done = () => { info.textContent = `${id} ${d.name} 요청 문장을 복사했습니다`; copy.textContent = '복사됨'; setTimeout(() => { copy.textContent = '요청 복사'; }, 1500); };
+      const fallback = () => { const t = document.createElement('textarea'); t.value = text; document.body.append(t); t.select(); document.execCommand('copy'); t.remove(); done(); };
+      navigator.clipboard ? navigator.clipboard.writeText(text).then(done, fallback) : fallback();
+    });
+    card.dataset.q = `${id} ${d.name} ${d.ko} ${title}`.toLowerCase();
+    /* 스크롤 예제 동작 */
+    const sc = stage.querySelector('.scroll');
+    if (!sc) continue;
+    if (sc.classList.contains('reveal')) { const io = new IntersectionObserver((es) => es.forEach((e) => e.target.classList.toggle('in', e.isIntersecting)), { root: sc, threshold: .4 }); sc.querySelectorAll('.item').forEach((x) => io.observe(x)); }
+    if (sc.classList.contains('parallax')) sc.addEventListener('scroll', () => { sc.style.backgroundPositionY = -sc.scrollTop * .4 + 'px'; });
+    if (sc.classList.contains('prog')) sc.addEventListener('scroll', () => { stage.querySelector('.progress').style.transform = `scaleX(${sc.scrollTop / (sc.scrollHeight - sc.clientHeight)})`; });
+  }
+}
+document.getElementById('q').addEventListener('input', (e) => {
+  const w = e.target.value.trim().toLowerCase(); let n = 0;
+  document.querySelectorAll('.card').forEach((c) => { c.hidden = !!w && !c.dataset.q.includes(w); if (!c.hidden) n++; });
+  document.querySelectorAll('#list section').forEach((s) => { s.hidden = !s.querySelector('.card:not([hidden])'); });
+  info.textContent = w ? n + '개를 찾았습니다' : '';
+});
+</script>
+</body>
+</html>
