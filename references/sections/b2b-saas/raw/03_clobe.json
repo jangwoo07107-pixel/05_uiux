@@ -1,0 +1,348 @@
+{
+  "390": {
+    "title": "클로브 | 재무·회계부터 금융과 협업까지",
+    "pageHeight": 8827,
+    "header": {
+      "height": 792,
+      "position": "relative",
+      "buttons": [
+        {
+          "text": "내 사업 연결하기 내 사업 연결하기",
+          "bg": "#622eec"
+        }
+      ],
+      "visibleLinks": [
+        "내 사업 연결하기 내 사업 연결하기"
+      ]
+    },
+    "menu": [],
+    "sections": [
+      {
+        "order": 1,
+        "top": 792,
+        "height": 3831,
+        "bg": "#060014",
+        "title": "매일 아침 8시, 회사의 자금 현황이 도착합니다.",
+        "titleSize": "28px",
+        "titleFont": "Pretendard Variable Variable",
+        "buttons": [
+          "자금일보 자금일보",
+          "통합 조회 통합 조회",
+          "실시간 손익·정산 실시간 손익·정산",
+          "세금계산서 발급 세금계산서 발급"
+        ],
+        "images": 4,
+        "cards": 5,
+        "inputs": 0
+      },
+      {
+        "order": 2,
+        "top": 4623,
+        "height": 648,
+        "bg": "#060014",
+        "title": "하나로 연결된 데이터는 재무·회계를 넘어, 금융과 협업으로 이어집니다.",
+        "titleSize": "12px",
+        "titleFont": "sans-serif",
+        "buttons": [],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 3,
+        "top": 5271,
+        "height": 990,
+        "bg": "#060014",
+        "title": "더 많은 사업자가 안심하고 연결할 수 있도록 클로브는 신뢰의 기반을 쌓아갑니다.",
+        "titleSize": "12px",
+        "titleFont": "sans-serif",
+        "buttons": [],
+        "images": 2,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 4,
+        "top": 6261,
+        "height": 1131,
+        "bg": "#060014",
+        "title": "자주 묻는 질문",
+        "titleSize": "34px",
+        "titleFont": "Pretendard Variable Variable",
+        "buttons": [],
+        "images": 5,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 5,
+        "top": 7392,
+        "height": 288,
+        "bg": "#060014",
+        "title": "내 사업 연결하기",
+        "titleSize": "18px",
+        "titleFont": "Pretendard Variable Variable",
+        "buttons": [
+          "내 사업 연결하기 내 사업 연결하기"
+        ],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      }
+    ],
+    "footer": {
+      "height": 1145,
+      "bg": "#000000",
+      "has": {
+        "사업자등록번호": true,
+        "대표자": true,
+        "주소": false,
+        "전화": true,
+        "개인정보처리방침": true,
+        "이용약관": true,
+        "통신판매업": false,
+        "원격평생교육원": false
+      },
+      "links": [
+        "클로브AI",
+        "클로브금융",
+        "클로브커넥트 (세무대리인)",
+        "세무사찾기",
+        "회사소개",
+        "브랜드 리소스",
+        "뉴스룸",
+        "블로그",
+        "채용",
+        "support@clobe.ai",
+        "이용약관",
+        "개인정보처리방침",
+        "공지사항",
+        "정보보호 관리체계 ISMS 인증"
+      ]
+    },
+    "colors": {
+      "text": [
+        "#666666 ×96",
+        "#ffffff ×47",
+        "#ffffff(0.75) ×18",
+        "#ffffff(0.65) ×17",
+        "#b3b3b3 ×6",
+        "#9e99aa ×5",
+        "#eeeaf5 ×5",
+        "#75dca5 ×2"
+      ],
+      "bg": [
+        "#000000 ×10",
+        "#ae95e8(0.24) ×6",
+        "#ffffff(0.1) ×4",
+        "#ffffff(0.2) ×3",
+        "#8654ef ×2",
+        "#622eec ×1",
+        "#ae95e8(0.14) ×1",
+        "#6228ee ×1"
+      ],
+      "button": [
+        "#ffffff(0.1) ×4",
+        "#000000 ×3",
+        "#ffffff(0.2) ×3",
+        "#622eec ×1"
+      ]
+    },
+    "fonts": {
+      "all": [
+        "pretendard ×108",
+        "Pretendard Variable Variable ×84",
+        "Poppins ×4",
+        "Inter ×3"
+      ],
+      "heading": "Pretendard Variable Variable",
+      "bodySize": [
+        "34px ×109",
+        "16px ×43",
+        "12px ×11",
+        "14px ×8"
+      ]
+    }
+  },
+  "1440": {
+    "title": "클로브 | 재무·회계부터 금융과 협업까지",
+    "pageHeight": 8725,
+    "header": {
+      "height": 793,
+      "position": "relative",
+      "buttons": [
+        {
+          "text": "내 사업 연결하기 내 사업 연결하기",
+          "bg": "#622eec"
+        }
+      ],
+      "visibleLinks": [
+        "내 사업 연결하기 내 사업 연결하기"
+      ]
+    },
+    "menu": [],
+    "sections": [
+      {
+        "order": 1,
+        "top": 865,
+        "height": 3654,
+        "bg": "#060014",
+        "title": "매일 아침 8시,",
+        "titleSize": "42px",
+        "titleFont": "Pretendard Variable Variable",
+        "buttons": [
+          "자금일보 자금일보",
+          "통합 조회 통합 조회",
+          "실시간 손익·정산 실시간 손익·정산",
+          "세금계산서 발급 세금계산서 발급"
+        ],
+        "images": 4,
+        "cards": 5,
+        "inputs": 0
+      },
+      {
+        "order": 2,
+        "top": 4519,
+        "height": 1409,
+        "bg": "#060014",
+        "title": "하나로 연결된 데이터는 재무·회계를 넘어, 금융과 협업으로 이어집니다.",
+        "titleSize": "12px",
+        "titleFont": "sans-serif",
+        "buttons": [],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 3,
+        "top": 5927,
+        "height": 965,
+        "bg": "#060014",
+        "title": "더 많은 사업자가 안심하고 연결할 수 있도록 클로브는 신뢰의 기반을 쌓아갑니다.",
+        "titleSize": "12px",
+        "titleFont": "sans-serif",
+        "buttons": [],
+        "images": 2,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 4,
+        "top": 6892,
+        "height": 338,
+        "bg": "#ffffff(0.05)",
+        "title": "",
+        "titleSize": "",
+        "titleFont": "",
+        "buttons": [],
+        "images": 84,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 5,
+        "top": 7230,
+        "height": 796,
+        "bg": "#060014",
+        "title": "자주 묻는 질문",
+        "titleSize": "48px",
+        "titleFont": "Pretendard Variable Variable",
+        "buttons": [],
+        "images": 5,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 6,
+        "top": 8026,
+        "height": 168,
+        "bg": "#060014",
+        "title": "내 사업 연결하기",
+        "titleSize": "18px",
+        "titleFont": "Pretendard Variable Variable",
+        "buttons": [
+          "내 사업 연결하기 내 사업 연결하기"
+        ],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      }
+    ],
+    "footer": {
+      "height": 530,
+      "bg": "#000000(0.2)",
+      "has": {
+        "사업자등록번호": true,
+        "대표자": true,
+        "주소": false,
+        "전화": true,
+        "개인정보처리방침": true,
+        "이용약관": true,
+        "통신판매업": false,
+        "원격평생교육원": false
+      },
+      "links": [
+        "클로브AI",
+        "클로브금융",
+        "클로브커넥트 (세무대리인)",
+        "세무사찾기",
+        "회사소개",
+        "브랜드 리소스",
+        "뉴스룸",
+        "블로그",
+        "채용",
+        "support@clobe.ai",
+        "이용약관",
+        "개인정보처리방침",
+        "공지사항",
+        "정보보호 관리체계 ISMS 인증"
+      ]
+    },
+    "colors": {
+      "text": [
+        "#666666 ×97",
+        "#ffffff ×48",
+        "#ffffff(0.75) ×27",
+        "#ffffff(0.65) ×17",
+        "#b3b3b3 ×6",
+        "#9e99aa ×5",
+        "#eeeaf5 ×5",
+        "#75dca5 ×2"
+      ],
+      "bg": [
+        "#000000 ×9",
+        "#ffffff(0.1) ×6",
+        "#ae95e8(0.24) ×6",
+        "#ffffff(0.2) ×3",
+        "#8654ef ×2",
+        "#000000(0.85) ×1",
+        "#622eec ×1",
+        "#ae95e8(0.14) ×1"
+      ],
+      "button": [
+        "#ffffff(0.1) ×6",
+        "#000000 ×3",
+        "#ffffff(0.2) ×3",
+        "#622eec ×1"
+      ]
+    },
+    "fonts": {
+      "all": [
+        "pretendard ×108",
+        "Pretendard Variable Variable ×94",
+        "Poppins ×4",
+        "Inter ×3"
+      ],
+      "heading": "Pretendard Variable Variable",
+      "bodySize": [
+        "48px ×109",
+        "16px ×48",
+        "12px ×11",
+        "14px ×10"
+      ]
+    }
+  },
+  "name": "03_clobe",
+  "url": "https://clobe.ai/",
+  "scannedAt": "2026-12-24T11:11:06.918Z"
+}

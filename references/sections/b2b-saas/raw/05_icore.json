@@ -1,0 +1,437 @@
+{
+  "390": {
+    "title": "머신비전 조명·제어·오토포커스 솔루션｜아이코어",
+    "pageHeight": 3890,
+    "header": {
+      "height": 56,
+      "position": "fixed",
+      "buttons": [],
+      "visibleLinks": [
+        "KO"
+      ]
+    },
+    "menu": [
+      {
+        "label": "제품",
+        "sub": [
+          "제품",
+          "Overview",
+          "스트로브 컨트롤러",
+          "조명",
+          "오토포커스 모듈",
+          "리피터&스플리터"
+        ]
+      },
+      {
+        "label": "자료실",
+        "sub": [
+          "자료실",
+          "다운로드",
+          "지식",
+          "미디어 자료"
+        ]
+      },
+      {
+        "label": "FAQ",
+        "sub": [
+          "FAQ"
+        ]
+      },
+      {
+        "label": "Blog",
+        "sub": [
+          "Blog",
+          "Culture",
+          "Events",
+          "Press"
+        ]
+      },
+      {
+        "label": "회사소개",
+        "sub": [
+          "회사소개",
+          "회사 개요",
+          "연혁",
+          "인증",
+          "위치"
+        ]
+      },
+      {
+        "label": "채용",
+        "sub": [
+          "채용",
+          "조직문화",
+          "인터뷰",
+          "채용 직무"
+        ]
+      },
+      {
+        "label": "홈페이지 정책",
+        "sub": [
+          "홈페이지 정책",
+          "이용약관",
+          "개인정보처리방침",
+          "이메일무단수집거부"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "order": 1,
+        "top": 0,
+        "height": 569,
+        "bg": "#ffffff",
+        "title": "하이엔드 검사의 성능을 완성하는 머신비전 핵심 기술을 만듭니다",
+        "titleSize": "24px",
+        "titleFont": "Pretendard",
+        "buttons": [],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 2,
+        "top": 599,
+        "height": 464,
+        "bg": "#ffffff",
+        "title": "iPulse",
+        "titleSize": "26px",
+        "titleFont": "Termina Test",
+        "buttons": [
+          "View more"
+        ],
+        "images": 12,
+        "cards": 4,
+        "inputs": 0
+      },
+      {
+        "order": 3,
+        "top": 1063,
+        "height": 744,
+        "bg": "#ffffff",
+        "title": "Brighter",
+        "titleSize": "24px",
+        "titleFont": "Termina Test",
+        "buttons": [
+          "Overview"
+        ],
+        "images": 7,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 4,
+        "top": 1807,
+        "height": 855,
+        "bg": "#ffffff",
+        "title": "Knowledge/News",
+        "titleSize": "26px",
+        "titleFont": "Termina Test",
+        "buttons": [],
+        "images": 15,
+        "cards": 6,
+        "inputs": 0
+      },
+      {
+        "order": 5,
+        "top": 3066,
+        "height": 370,
+        "bg": "#ffffff",
+        "title": "1:1 Inquiry",
+        "titleSize": "20px",
+        "titleFont": "Termina Test",
+        "buttons": [],
+        "images": 4,
+        "cards": 0,
+        "inputs": 0
+      }
+    ],
+    "footer": {
+      "height": 454,
+      "bg": "#ffffff",
+      "has": {
+        "사업자등록번호": true,
+        "대표자": true,
+        "주소": true,
+        "전화": true,
+        "개인정보처리방침": true,
+        "이용약관": true,
+        "통신판매업": false,
+        "원격평생교육원": false
+      },
+      "links": [
+        "070-7600-1411",
+        "icore@icorecorp.com",
+        "이용약관",
+        "개인정보처리방침",
+        "이메일무단수집거부",
+        "Designed & Developed"
+      ]
+    },
+    "colors": {
+      "text": [
+        "#111111 ×63",
+        "#000000 ×29",
+        "#ffffff ×21",
+        "#0e9390 ×15",
+        "#000000(0.5) ×15",
+        "#222222 ×5",
+        "#0a0a0a ×4",
+        "#808080 ×4"
+      ],
+      "bg": [
+        "#0e9299 ×11",
+        "#ffffff ×8",
+        "#99d9d9 ×4",
+        "#dddddd ×4",
+        "#000000 ×2",
+        "#111111 ×2"
+      ],
+      "button": [
+        "#ffffff ×5",
+        "#000000 ×2"
+      ]
+    },
+    "fonts": {
+      "all": [
+        "Pretendard ×96",
+        "Termina Test ×66"
+      ],
+      "heading": "Pretendard",
+      "bodySize": [
+        "26px ×48",
+        "10px ×35",
+        "13px ×27",
+        "12px ×18"
+      ]
+    }
+  },
+  "1440": {
+    "title": "머신비전 조명·제어·오토포커스 솔루션｜아이코어",
+    "pageHeight": 5605,
+    "header": {
+      "height": 81,
+      "position": "fixed",
+      "buttons": [],
+      "visibleLinks": [
+        "제품",
+        "자료실",
+        "FAQ",
+        "Blog",
+        "회사소개",
+        "채용",
+        "KO"
+      ]
+    },
+    "menu": [
+      {
+        "label": "제품",
+        "sub": [
+          "제품",
+          "Overview",
+          "스트로브 컨트롤러",
+          "조명",
+          "오토포커스 모듈",
+          "리피터&스플리터"
+        ]
+      },
+      {
+        "label": "자료실",
+        "sub": [
+          "자료실",
+          "다운로드",
+          "지식",
+          "미디어 자료"
+        ]
+      },
+      {
+        "label": "FAQ",
+        "sub": [
+          "FAQ"
+        ]
+      },
+      {
+        "label": "Blog",
+        "sub": [
+          "Blog",
+          "Culture",
+          "Events",
+          "Press"
+        ]
+      },
+      {
+        "label": "회사소개",
+        "sub": [
+          "회사소개",
+          "회사 개요",
+          "연혁",
+          "인증",
+          "위치"
+        ]
+      },
+      {
+        "label": "채용",
+        "sub": [
+          "채용",
+          "조직문화",
+          "인터뷰",
+          "채용 직무"
+        ]
+      },
+      {
+        "label": "홈페이지 정책",
+        "sub": [
+          "홈페이지 정책",
+          "이용약관",
+          "개인정보처리방침",
+          "이메일무단수집거부"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "order": 1,
+        "top": 0,
+        "height": 900,
+        "bg": "#000000",
+        "title": "하이엔드 검사의 성능을 완성하는 머신비전 핵심 기술을 만듭니다",
+        "titleSize": "48px",
+        "titleFont": "Pretendard",
+        "buttons": [],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 2,
+        "top": 1050,
+        "height": 630,
+        "bg": "#ffffff",
+        "title": "iPulse",
+        "titleSize": "56px",
+        "titleFont": "Termina Test",
+        "buttons": [],
+        "images": 20,
+        "cards": 4,
+        "inputs": 0
+      },
+      {
+        "order": 3,
+        "top": 1680,
+        "height": 1087,
+        "bg": "#000000",
+        "title": "Brighter",
+        "titleSize": "29px",
+        "titleFont": "Termina Test",
+        "buttons": [
+          "Overview"
+        ],
+        "images": 7,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 4,
+        "top": 2767,
+        "height": 1141,
+        "bg": "#000000",
+        "title": "Knowledge/News",
+        "titleSize": "50px",
+        "titleFont": "Termina Test",
+        "buttons": [],
+        "images": 15,
+        "cards": 6,
+        "inputs": 0
+      },
+      {
+        "order": 5,
+        "top": 3908,
+        "height": 900,
+        "bg": "#000000",
+        "title": "Q. COM 시리즈와 A 시리즈는 어떤 차이가 있나요?",
+        "titleSize": "28px",
+        "titleFont": "Pretendard",
+        "buttons": [
+          "View more"
+        ],
+        "images": 4,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 6,
+        "top": 4808,
+        "height": 450,
+        "bg": "#ffffff",
+        "title": "1:1 Inquiry",
+        "titleSize": "36px",
+        "titleFont": "Termina Test",
+        "buttons": [],
+        "images": 4,
+        "cards": 0,
+        "inputs": 0
+      }
+    ],
+    "footer": {
+      "height": 346,
+      "bg": "#ffffff",
+      "has": {
+        "사업자등록번호": true,
+        "대표자": true,
+        "주소": true,
+        "전화": true,
+        "개인정보처리방침": true,
+        "이용약관": true,
+        "통신판매업": false,
+        "원격평생교육원": false
+      },
+      "links": [
+        "070-7600-1411",
+        "icore@icorecorp.com",
+        "이용약관",
+        "개인정보처리방침",
+        "이메일무단수집거부",
+        "Designed & Developed"
+      ]
+    },
+    "colors": {
+      "text": [
+        "#111111 ×46",
+        "#ffffff ×37",
+        "#000000 ×26",
+        "#0e9390 ×18",
+        "#ffffff(0.5) ×16",
+        "#231815 ×7",
+        "#ffffff(0.8) ×3",
+        "#000000(0.5) ×3"
+      ],
+      "bg": [
+        "#ffffff ×6",
+        "#99d9d9 ×4",
+        "#000000 ×3",
+        "#ffffff(0.1) ×3",
+        "#111111 ×2"
+      ],
+      "button": [
+        "#000000 ×2",
+        "#ffffff ×1"
+      ]
+    },
+    "fonts": {
+      "all": [
+        "Pretendard ×97",
+        "Termina Test ×63"
+      ],
+      "heading": "Pretendard",
+      "bodySize": [
+        "50px ×45",
+        "13px ×20",
+        "16px ×19",
+        "12px ×16"
+      ]
+    }
+  },
+  "name": "05_icore",
+  "url": "https://icorecorp.com/",
+  "scannedAt": "2026-12-24T11:12:58.236Z"
+}

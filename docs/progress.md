@@ -71,6 +71,14 @@
 - 섹션 관찰 기록은 `references\sections\업종\`, 확정 기준은 `guide\patterns\`
 
 ## 변경 기록
+
+### 2026-12-24 (B2B · SaaS · 전문 서비스 업종 v1.0)
+
+- 관찰 5곳: 채널톡, 모두싸인, 클로브, 세이프유, 아이코어 (`references\sections\b2b-saas\`)
+- `guide\patterns\industries\b2b-saas-homepage.md`·`b2b-saas-landing.md`
+- 가상 서비스 랜딩 `showcase\b2b-landing.html` (화면 그림 `b2b-app.svg`, 히어로 3안, 모바일 메뉴 7가지)
+- 풀스크린 히어로에는 제품 화면 그림을 배경으로 쓰지 않음 (제목과 겹침)
+- 남은 것: 컨설팅·세무사무소 같은 전문 서비스 관찰
 ### 2026-12-24 (모바일 메뉴 7가지)
 - `guide\components\mobile-menu.css`·`.js`·`.md`: 슬라이드(기본), 풀스크린, 드롭다운, 아코디언, 드릴, 하단 탭바, 복합형
 - 모바일에서 `page-nav`의 가로 스크롤 대신 사용. 교육 랜딩 예시에서 목록으로 골라 비교

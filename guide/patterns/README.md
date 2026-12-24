@@ -63,7 +63,7 @@
 
 | 업종 분류 (2026-12-24 확정) | 파일 | 상태 |
 |---|---|---|
-| B2B · SaaS · 전문 서비스 (세무, 컨설팅, IT) | | 아직 없음 |
+| B2B · SaaS · 전문 서비스 | `industries\b2b-saas-homepage.md`, `b2b-saas-landing.md` | **v1.0** (SaaS·기술 제품. 사람이 해 주는 전문 서비스는 미관찰) |
 | 커머스 · 신제품 사전예약 · 펀딩 | | 아직 없음 |
 | 의료 · 뷰티 · 웰니스 | | 아직 없음 |
 | 교육 · 강의 · 코칭 | `industries\education-homepage.md`, `education-landing.md` | **v1.0** (성인 교육, 랜딩은 직무·취업 과정 중심) |

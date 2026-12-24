@@ -1,0 +1,399 @@
+{
+  "390": {
+    "title": "세이프유 통합 산업안전 솔루션 — 세이프유 웍스 및 세이프유 띵스",
+    "pageHeight": 4888,
+    "header": {
+      "height": 80,
+      "position": "fixed",
+      "buttons": [],
+      "visibleLinks": [
+        "스마트 안전장비 THINGS",
+        "AI 안전관리 솔루션 WORKS",
+        "문의하기",
+        "전체메뉴"
+      ]
+    },
+    "menu": [
+      {
+        "label": "스마트 안전장비 THINGS",
+        "sub": [
+          "스마트 안전장비 THINGS",
+          "스마트 턱끈센서안전모 미착용과턱끈 부정체결 감지",
+          "스마트 고리센서안전대 고리 미체결과임의 해제 감지",
+          "스마트 벨트센서지게차 · 굴착기 좌석안전벨트 착용 확인",
+          "스마트 비콘위험구역 접근 경보와작업자 위치 파악",
+          "스마트 가디언화재 · 유해환경 · 위험구역통합 감지 타",
+          "제품전체보기현장에 맞는 스마트 안전장비를한곳에서 확인"
+        ]
+      },
+      {
+        "label": "AI 안전관리 솔루션 WORKS",
+        "sub": [
+          "AI 안전관리 솔루션 WORKS",
+          "건설건설 현장의 위험요인과 협력사 안전관리를 위한 통합",
+          "제조제조 현장의 설비 및 작업환경에 최적화된 통합 안전",
+          "시설관리시설물 점검과 장비 이력 관리에 최적화된 안전관",
+          "광산광산 작업환경의 위험요인 발굴과 예방을 위한 AI ",
+          "AI 위험성평가현장 사진과 산업안전 법령을 기반으로 위",
+          "모바일 QR TBM앱 설치 없는 다국어 QR 전자서명과",
+          "한랭질환 관리한파 대응과 근로자 건강 보호를 위한 체계",
+          "온열질환 관리AI 기반 체감온도 분석을 통한 현장 온열",
+          "근로자 의견근로자의 자발적인 안전 참여를 지원하는 QR",
+          "안전 인사이트산업안전 정책과 법령부터 현장에 적용하는 ",
+          "블로그세이프유의 새로운 소식과 다양한 산업안전 콘텐츠"
+        ]
+      },
+      {
+        "label": "문의하기",
+        "sub": []
+      }
+    ],
+    "sections": [
+      {
+        "order": 1,
+        "top": 0,
+        "height": 675,
+        "bg": "#ffffff",
+        "title": "AI 에이전트의 꼼꼼한 위험 예측과 분석, AI 안전관리 솔루션",
+        "titleSize": "32px",
+        "titleFont": "Pretendard",
+        "buttons": [
+          "세이프유 웍스 자세히",
+          "세이프유 띵스 자세히"
+        ],
+        "images": 6,
+        "cards": 5,
+        "inputs": 0
+      },
+      {
+        "order": 2,
+        "top": 675,
+        "height": 233,
+        "bg": "#ffffff",
+        "title": "세이프유와 함께하는 주요 기관",
+        "titleSize": "14px",
+        "titleFont": "Pretendard",
+        "buttons": [],
+        "images": 22,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 3,
+        "top": 908,
+        "height": 1013,
+        "bg": "#ffffff",
+        "title": "세이프유 만의 데이터 분석 엔진, AI 에이전트가 꼼꼼한 안전관리를 제공합니다.",
+        "titleSize": "24px",
+        "titleFont": "Pretendard",
+        "buttons": [
+          "세이프유 웍스 바로가기"
+        ],
+        "images": 4,
+        "cards": 4,
+        "inputs": 0
+      },
+      {
+        "order": 4,
+        "top": 1921,
+        "height": 1013,
+        "bg": "#ffffff",
+        "title": "IoT와 머신러닝 센서를 결합하여 위험요소를 즉시 감지 및 대응할 수 있습니다.",
+        "titleSize": "24px",
+        "titleFont": "Pretendard",
+        "buttons": [
+          "세이프유 띵스 바로가기"
+        ],
+        "images": 5,
+        "cards": 5,
+        "inputs": 0
+      },
+      {
+        "order": 5,
+        "top": 2934,
+        "height": 606,
+        "bg": "#ffffff",
+        "title": "사람을 위한 기술, 문화가 되는 안전. 세이프유는 사람 중심의 기술로 기록을 넘어 실행되는",
+        "titleSize": "14px",
+        "titleFont": "Pretendard",
+        "buttons": [
+          "세이프유 문의하기"
+        ],
+        "images": 0,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 6,
+        "top": 3540,
+        "height": 533,
+        "bg": "#000000",
+        "title": "News room",
+        "titleSize": "24px",
+        "titleFont": "Pretendard",
+        "buttons": [],
+        "images": 20,
+        "cards": 20,
+        "inputs": 0
+      }
+    ],
+    "footer": {
+      "height": 815,
+      "bg": "#000000",
+      "has": {
+        "사업자등록번호": false,
+        "대표자": false,
+        "주소": true,
+        "전화": false,
+        "개인정보처리방침": false,
+        "이용약관": true,
+        "통신판매업": false,
+        "원격평생교육원": false
+      },
+      "links": [
+        "+82-(0)2-538-8097",
+        "safeu.contact@upleat",
+        "스마트 안전장비 THINGS",
+        "AI 안전관리솔루션 WORKS",
+        "안전 인사이트",
+        "무료 법규 계산기",
+        "고객이용약관"
+      ]
+    },
+    "colors": {
+      "text": [
+        "#ffffff ×71",
+        "#000000 ×57",
+        "#666666 ×5",
+        "#ff5000 ×5"
+      ],
+      "bg": [
+        "#000000 ×26",
+        "#ffffff ×9",
+        "#ededed ×9",
+        "#000000(0.8) ×1",
+        "#edff00 ×1"
+      ],
+      "button": [
+        "#ffffff ×1",
+        "#000000 ×1"
+      ]
+    },
+    "fonts": {
+      "all": [
+        "Pretendard ×138"
+      ],
+      "heading": "Pretendard",
+      "bodySize": [
+        "24px ×52",
+        "14px ×26",
+        "10px ×20",
+        "8px ×20"
+      ]
+    }
+  },
+  "1440": {
+    "title": "세이프유 통합 산업안전 솔루션 — 세이프유 웍스 및 세이프유 띵스",
+    "pageHeight": 6991,
+    "header": {
+      "height": 80,
+      "position": "fixed",
+      "buttons": [
+        {
+          "text": "Login",
+          "bg": "#ffffff(0.1)"
+        }
+      ],
+      "visibleLinks": [
+        "스마트 안전장비 THINGS",
+        "AI 안전관리 솔루션 WORKS",
+        "문의하기HOT",
+        "KOR",
+        "Login"
+      ]
+    },
+    "menu": [
+      {
+        "label": "스마트 안전장비 THINGS",
+        "sub": [
+          "스마트 안전장비 THINGS",
+          "스마트 턱끈센서안전모 미착용과턱끈 부정체결 감지",
+          "스마트 고리센서안전대 고리 미체결과임의 해제 감지",
+          "스마트 벨트센서지게차 · 굴착기 좌석안전벨트 착용 확인",
+          "스마트 비콘위험구역 접근 경보와작업자 위치 파악",
+          "스마트 가디언화재 · 유해환경 · 위험구역통합 감지 타",
+          "제품전체보기현장에 맞는 스마트 안전장비를한곳에서 확인"
+        ]
+      },
+      {
+        "label": "AI 안전관리 솔루션 WORKS",
+        "sub": [
+          "AI 안전관리 솔루션 WORKS",
+          "건설건설 현장의 위험요인과 협력사 안전관리를 위한 통합",
+          "제조제조 현장의 설비 및 작업환경에 최적화된 통합 안전",
+          "시설관리시설물 점검과 장비 이력 관리에 최적화된 안전관",
+          "광산광산 작업환경의 위험요인 발굴과 예방을 위한 AI ",
+          "AI 위험성평가현장 사진과 산업안전 법령을 기반으로 위",
+          "모바일 QR TBM앱 설치 없는 다국어 QR 전자서명과",
+          "한랭질환 관리한파 대응과 근로자 건강 보호를 위한 체계",
+          "온열질환 관리AI 기반 체감온도 분석을 통한 현장 온열",
+          "근로자 의견근로자의 자발적인 안전 참여를 지원하는 QR",
+          "안전 인사이트산업안전 정책과 법령부터 현장에 적용하는 ",
+          "블로그세이프유의 새로운 소식과 다양한 산업안전 콘텐츠"
+        ]
+      },
+      {
+        "label": "문의하기HOT",
+        "sub": []
+      }
+    ],
+    "sections": [
+      {
+        "order": 1,
+        "top": 0,
+        "height": 720,
+        "bg": "#ffffff",
+        "title": "AI 에이전트의 꼼꼼한 위험 예측과 분석, AI 안전관리 솔루션",
+        "titleSize": "48px",
+        "titleFont": "Pretendard",
+        "buttons": [
+          "세이프유 웍스 자세히",
+          "세이프유 띵스 자세히"
+        ],
+        "images": 6,
+        "cards": 5,
+        "inputs": 0
+      },
+      {
+        "order": 2,
+        "top": 720,
+        "height": 327,
+        "bg": "#ffffff",
+        "title": "세이프유와 함께하는 주요 기관",
+        "titleSize": "16px",
+        "titleFont": "Pretendard",
+        "buttons": [],
+        "images": 22,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 3,
+        "top": 1047,
+        "height": 1580,
+        "bg": "#ffffff",
+        "title": "세이프유 만의 데이터 분석 엔진, AI 에이전트가 꼼꼼한 안전관리를 제공합니다.",
+        "titleSize": "48px",
+        "titleFont": "Pretendard",
+        "buttons": [
+          "세이프유 웍스 바로가기"
+        ],
+        "images": 4,
+        "cards": 4,
+        "inputs": 0
+      },
+      {
+        "order": 4,
+        "top": 2627,
+        "height": 1580,
+        "bg": "#ffffff",
+        "title": "IoT와 머신러닝 센서를 결합하여 위험요소를 즉시 감지 및 대응할 수 있습니다.",
+        "titleSize": "48px",
+        "titleFont": "Pretendard",
+        "buttons": [
+          "세이프유 띵스 바로가기"
+        ],
+        "images": 5,
+        "cards": 5,
+        "inputs": 0
+      },
+      {
+        "order": 5,
+        "top": 4208,
+        "height": 1254,
+        "bg": "#ffffff",
+        "title": "사람을 위한 기술, 문화가 되는 안전. 세이프유는 사람 중심의 기술로 기록을 넘어 실행되는",
+        "titleSize": "14px",
+        "titleFont": "Pretendard",
+        "buttons": [
+          "세이프유 문의하기"
+        ],
+        "images": 0,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 6,
+        "top": 5461,
+        "height": 1067,
+        "bg": "#000000",
+        "title": "News room",
+        "titleSize": "48px",
+        "titleFont": "Pretendard",
+        "buttons": [],
+        "images": 20,
+        "cards": 20,
+        "inputs": 0
+      }
+    ],
+    "footer": {
+      "height": 463,
+      "bg": "#000000",
+      "has": {
+        "사업자등록번호": false,
+        "대표자": false,
+        "주소": true,
+        "전화": false,
+        "개인정보처리방침": false,
+        "이용약관": true,
+        "통신판매업": false,
+        "원격평생교육원": false
+      },
+      "links": [
+        "+82-(0)2-538-8097",
+        "safeu.contact@upleat",
+        "스마트 안전장비 THINGS",
+        "AI 안전관리솔루션 WORKS",
+        "안전 인사이트",
+        "무료 법규 계산기",
+        "고객이용약관"
+      ]
+    },
+    "colors": {
+      "text": [
+        "#ffffff ×74",
+        "#000000 ×56",
+        "#666666 ×5",
+        "#ff5000 ×5"
+      ],
+      "bg": [
+        "#000000 ×25",
+        "#ededed ×9",
+        "#ffffff ×6",
+        "#ff5000 ×1",
+        "#ffffff(0.1) ×1",
+        "#edff00 ×1"
+      ],
+      "button": [
+        "#ffffff(0.1) ×1",
+        "#ffffff ×1",
+        "#000000 ×1"
+      ]
+    },
+    "fonts": {
+      "all": [
+        "Pretendard ×140"
+      ],
+      "heading": "Pretendard",
+      "bodySize": [
+        "48px ×54",
+        "20px ×25",
+        "16px ×23",
+        "24px ×18"
+      ]
+    }
+  },
+  "name": "04_safeu",
+  "url": "https://upleat-safeu.com/",
+  "scannedAt": "2026-12-24T11:11:19.974Z"
+}

@@ -1,0 +1,449 @@
+{
+  "390": {
+    "title": "모두싸인 | 전자계약·전자서명의 표준",
+    "pageHeight": 7577,
+    "header": {
+      "height": 28,
+      "position": "static",
+      "buttons": [],
+      "visibleLinks": []
+    },
+    "menu": [],
+    "sections": [
+      {
+        "order": 1,
+        "top": 112,
+        "height": 760,
+        "bg": "#ffffff",
+        "title": "대한민국 전자계약의 표준 모두싸인",
+        "titleSize": "46px",
+        "titleFont": "pretendard",
+        "buttons": [
+          "도입 문의",
+          "무료 체험 시작"
+        ],
+        "images": 41,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 2,
+        "top": 872,
+        "height": 889,
+        "bg": "#f3f2f0",
+        "title": "38만+",
+        "titleSize": "56px",
+        "titleFont": "Pretendard",
+        "buttons": [
+          "이용후기 보러가기 →"
+        ],
+        "images": 3,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 3,
+        "top": 1761,
+        "height": 1607,
+        "bg": "#000000",
+        "title": "업무의 효율은 높이고 리스크는 줄입니다",
+        "titleSize": "30px",
+        "titleFont": "pretendard",
+        "buttons": [],
+        "images": 19,
+        "cards": 7,
+        "inputs": 0
+      },
+      {
+        "order": 4,
+        "top": 3368,
+        "height": 889,
+        "bg": "#ffffff",
+        "title": "계약의 작성-검토-체결-관리 전 과정을 하나로 연결합니다",
+        "titleSize": "30px",
+        "titleFont": "Pretendard",
+        "buttons": [],
+        "images": 3,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 5,
+        "top": 4258,
+        "height": 443,
+        "bg": "#f3f2f0",
+        "title": "서명자 체험하기",
+        "titleSize": "20px",
+        "titleFont": "pretendard",
+        "buttons": [
+          "체험하기",
+          "소개서 받기"
+        ],
+        "images": 0,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 6,
+        "top": 4701,
+        "height": 718,
+        "bg": "#ffffff",
+        "title": "모두싸인을 더 다양한 방법으로 활용해 보세요",
+        "titleSize": "25px",
+        "titleFont": "pretendard",
+        "buttons": [],
+        "images": 5,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 7,
+        "top": 5419,
+        "height": 488,
+        "bg": "#ffffff",
+        "title": "도입을 고민 중이라면, 먼저 상담부터 받아보세요",
+        "titleSize": "32px",
+        "titleFont": "pretendard",
+        "buttons": [
+          "도입 문의",
+          "무료 체험 시작"
+        ],
+        "images": 0,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 8,
+        "top": 0,
+        "height": 844,
+        "bg": "#ffffff",
+        "title": "",
+        "titleSize": "",
+        "titleFont": "",
+        "buttons": [],
+        "images": 0,
+        "cards": 0,
+        "inputs": 0
+      }
+    ],
+    "footer": {
+      "height": 1669,
+      "bg": "#ffffff",
+      "has": {
+        "사업자등록번호": true,
+        "대표자": true,
+        "주소": true,
+        "전화": false,
+        "개인정보처리방침": true,
+        "이용약관": true,
+        "통신판매업": false,
+        "원격평생교육원": false
+      },
+      "links": [
+        "모두싸인 기업용",
+        "모두싸인 공공용",
+        "모두싸인 캐비닛",
+        "모두싸인 리뷰",
+        "웹 서비스",
+        "연동형(API)",
+        "계약서 양식",
+        "구축형(On-Premise)",
+        "상용 서비스 연동",
+        "고객사",
+        "이용 후기",
+        "웹 서비스 요금제",
+        "API 연동 요금제",
+        "법적효력",
+        "보안",
+        "본인/위변조 확인",
+        "서비스 소개서",
+        "법적효력/보안문서",
+        "계약 업무 실태조사",
+        "블로그",
+        "첫 이용자 가이드",
+        "API 가이드",
+        "고객센터",
+        "파트너 모집",
+        "채용 안내",
+        "도입 문의",
+        "구축 문의",
+        "연동 문의",
+        "파트너/제휴 문의",
+        "도입 문의"
+      ]
+    },
+    "colors": {
+      "text": [
+        "#999999 ×43",
+        "#474747 ×40",
+        "#ffffff ×12",
+        "#f0f0f0 ×11",
+        "#212121 ×10",
+        "#111111 ×8",
+        "#000000 ×5",
+        "#333333 ×3"
+      ],
+      "bg": [
+        "#ffffff ×21",
+        "#1a1a1a ×3",
+        "#f8f9fa ×3",
+        "#fff1cc ×3",
+        "#fed05f ×2",
+        "#f3f2f0 ×2",
+        "#111111 ×1",
+        "#ffffff(0.12) ×1"
+      ],
+      "button": [
+        "#1a1a1a ×3",
+        "#ffffff ×2",
+        "#fed05f ×2"
+      ]
+    },
+    "fonts": {
+      "all": [
+        "pretendard ×127",
+        "Pretendard ×22"
+      ],
+      "heading": "pretendard",
+      "bodySize": [
+        "14px ×56",
+        "16px ×25",
+        "20px ×14",
+        "22px ×12"
+      ]
+    }
+  },
+  "1440": {
+    "title": "모두싸인 | 전자계약·전자서명의 표준",
+    "pageHeight": 5423,
+    "header": {
+      "height": 34,
+      "position": "static",
+      "buttons": [],
+      "visibleLinks": []
+    },
+    "menu": [],
+    "sections": [
+      {
+        "order": 1,
+        "top": 0,
+        "height": 128,
+        "bg": "#ffffff",
+        "title": "EVENT 인사담당자를 위한 연말 연초 HR 프로모션 혜택 받으세요",
+        "titleSize": "16px",
+        "titleFont": "Pretendard",
+        "buttons": [
+          "도입 문의",
+          "무료 체험 시작"
+        ],
+        "images": 5,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 2,
+        "top": 128,
+        "height": 810,
+        "bg": "#ffffff",
+        "title": "대한민국 전자계약의 표준 모두싸인",
+        "titleSize": "72px",
+        "titleFont": "pretendard",
+        "buttons": [
+          "도입 문의",
+          "무료 체험 시작"
+        ],
+        "images": 41,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 3,
+        "top": 938,
+        "height": 668,
+        "bg": "#f3f2f0",
+        "title": "38만+",
+        "titleSize": "56px",
+        "titleFont": "Pretendard",
+        "buttons": [
+          "이용후기 보러가기 →"
+        ],
+        "images": 3,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 4,
+        "top": 1606,
+        "height": 911,
+        "bg": "#000000",
+        "title": "업무의 효율은 높이고 리스크는 줄입니다",
+        "titleSize": "42px",
+        "titleFont": "pretendard",
+        "buttons": [],
+        "images": 20,
+        "cards": 7,
+        "inputs": 0
+      },
+      {
+        "order": 5,
+        "top": 2517,
+        "height": 691,
+        "bg": "#ffffff",
+        "title": "계약의 작성-검토-체결-관리 전 과정을 하나로 연결합니다",
+        "titleSize": "36px",
+        "titleFont": "Pretendard",
+        "buttons": [],
+        "images": 3,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 6,
+        "top": 3207,
+        "height": 269,
+        "bg": "#f3f2f0",
+        "title": "서명자 체험하기",
+        "titleSize": "20px",
+        "titleFont": "pretendard",
+        "buttons": [
+          "체험하기",
+          "소개서 받기"
+        ],
+        "images": 0,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 7,
+        "top": 3477,
+        "height": 603,
+        "bg": "#ffffff",
+        "title": "모두싸인을 더 다양한 방법으로 활용해 보세요",
+        "titleSize": "32px",
+        "titleFont": "pretendard",
+        "buttons": [],
+        "images": 5,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 8,
+        "top": 4080,
+        "height": 528,
+        "bg": "#ffffff",
+        "title": "도입을 고민 중이라면, 먼저 상담부터 받아보세요",
+        "titleSize": "52px",
+        "titleFont": "pretendard",
+        "buttons": [
+          "도입 문의",
+          "무료 체험 시작"
+        ],
+        "images": 0,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 9,
+        "top": 0,
+        "height": 900,
+        "bg": "#ffffff",
+        "title": "",
+        "titleSize": "",
+        "titleFont": "",
+        "buttons": [],
+        "images": 0,
+        "cards": 0,
+        "inputs": 0
+      }
+    ],
+    "footer": {
+      "height": 815,
+      "bg": "#ffffff",
+      "has": {
+        "사업자등록번호": true,
+        "대표자": true,
+        "주소": true,
+        "전화": false,
+        "개인정보처리방침": true,
+        "이용약관": true,
+        "통신판매업": false,
+        "원격평생교육원": false
+      },
+      "links": [
+        "모두싸인 기업용",
+        "모두싸인 공공용",
+        "모두싸인 캐비닛",
+        "모두싸인 리뷰",
+        "웹 서비스",
+        "연동형(API)",
+        "계약서 양식",
+        "구축형(On-Premise)",
+        "상용 서비스 연동",
+        "고객사",
+        "이용 후기",
+        "웹 서비스 요금제",
+        "API 연동 요금제",
+        "법적효력",
+        "보안",
+        "본인/위변조 확인",
+        "서비스 소개서",
+        "법적효력/보안문서",
+        "계약 업무 실태조사",
+        "블로그",
+        "첫 이용자 가이드",
+        "API 가이드",
+        "고객센터",
+        "파트너 모집",
+        "채용 안내",
+        "도입 문의",
+        "구축 문의",
+        "연동 문의",
+        "파트너/제휴 문의",
+        "도입 문의"
+      ]
+    },
+    "colors": {
+      "text": [
+        "#999999 ×42",
+        "#474747 ×34",
+        "#ffffff ×13",
+        "#000000 ×12",
+        "#f0f0f0 ×11",
+        "#212121 ×10",
+        "#111111 ×8",
+        "#333333 ×3"
+      ],
+      "bg": [
+        "#ffffff ×22",
+        "#fed05f ×3",
+        "#1a1a1a ×3",
+        "#fff1cc ×3",
+        "#f3f2f0 ×2",
+        "#111111 ×1",
+        "#ffffff(0.12) ×1",
+        "#000000 ×1"
+      ],
+      "button": [
+        "#ffffff ×3",
+        "#fed05f ×3",
+        "#1a1a1a ×3"
+      ]
+    },
+    "fonts": {
+      "all": [
+        "pretendard ×134",
+        "Pretendard ×14"
+      ],
+      "heading": "pretendard",
+      "bodySize": [
+        "14px ×53",
+        "16px ×17",
+        "18px ×15",
+        "32px ×14"
+      ]
+    }
+  },
+  "name": "02_modusign",
+  "url": "https://modusign.co.kr/",
+  "scannedAt": "2026-12-24T11:10:49.923Z"
+}

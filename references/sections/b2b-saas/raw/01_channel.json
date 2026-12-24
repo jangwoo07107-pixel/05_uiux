@@ -1,0 +1,456 @@
+{
+  "390": {
+    "title": "AI 에이전트 시대를 위한 AI 고객 상담 No.1 채널톡",
+    "pageHeight": 9538,
+    "header": {
+      "height": 160,
+      "position": "fixed",
+      "buttons": [
+        {
+          "text": "무료로 시작하기",
+          "bg": "#ffffff"
+        }
+      ],
+      "visibleLinks": [
+        "채널톡 세일즈 집중 채용중 연봉 최소",
+        "무료로 시작하기"
+      ]
+    },
+    "menu": [],
+    "sections": [
+      {
+        "order": 1,
+        "top": 0,
+        "height": 1733,
+        "bg": "#ffffff",
+        "title": "AI 에이전트 시대, AI 고객상담 채널톡으로 준비하세요",
+        "titleSize": "30px",
+        "titleFont": "Pretendard",
+        "buttons": [
+          "더욱 강력해진 ALF v3를 만나보세",
+          "무료로 시작하기"
+        ],
+        "images": 10,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 2,
+        "top": 1733,
+        "height": 1153,
+        "bg": "#ffffff",
+        "title": "AI 응대는 AI가 가장 잘 합니다",
+        "titleSize": "26px",
+        "titleFont": "Pretendard",
+        "buttons": [],
+        "images": 13,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 3,
+        "top": 2886,
+        "height": 957,
+        "bg": "#ffffff",
+        "title": "에이전트 시대에 최적화된 AI 비즈니스 플랫폼, 채널톡",
+        "titleSize": "26px",
+        "titleFont": "Pretendard",
+        "buttons": [],
+        "images": 23,
+        "cards": 5,
+        "inputs": 0
+      },
+      {
+        "order": 4,
+        "top": 3878,
+        "height": 382,
+        "bg": "#ffffff",
+        "title": "전 세계 256,951 개 기업이 믿고 사용중",
+        "titleSize": "16px",
+        "titleFont": "Pretendard",
+        "buttons": [],
+        "images": 15,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 5,
+        "top": 4294,
+        "height": 825,
+        "bg": "#ffffff",
+        "title": "85.8 %",
+        "titleSize": "30px",
+        "titleFont": "Pretendard",
+        "buttons": [
+          "F&B"
+        ],
+        "images": 4,
+        "cards": 4,
+        "inputs": 0
+      },
+      {
+        "order": 6,
+        "top": 5119,
+        "height": 1047,
+        "bg": "#000000",
+        "title": "젠데스크나 구축형 챗봇과 무엇이 다른가요?",
+        "titleSize": "26px",
+        "titleFont": "Pretendard",
+        "buttons": [],
+        "images": 0,
+        "cards": 4,
+        "inputs": 0
+      },
+      {
+        "order": 7,
+        "top": 6166,
+        "height": 1522,
+        "bg": "#ffffff",
+        "title": "80%+",
+        "titleSize": "43px",
+        "titleFont": "Pretendard",
+        "buttons": [],
+        "images": 11,
+        "cards": 6,
+        "inputs": 0
+      },
+      {
+        "order": 8,
+        "top": 7688,
+        "height": 212,
+        "bg": "#ffffff",
+        "title": "설치까지 5분. 오늘부터 고객이 보입니다",
+        "titleSize": "26px",
+        "titleFont": "Pretendard",
+        "buttons": [
+          "무료로 시작하기"
+        ],
+        "images": 1,
+        "cards": 0,
+        "inputs": 0
+      }
+    ],
+    "footer": {
+      "height": 1603,
+      "bg": "#ffffff",
+      "has": {
+        "사업자등록번호": true,
+        "대표자": true,
+        "주소": false,
+        "전화": true,
+        "개인정보처리방침": true,
+        "이용약관": true,
+        "통신판매업": false,
+        "원격평생교육원": false
+      },
+      "links": [
+        "ALF",
+        "AI CoS",
+        "고객 메신저",
+        "전화",
+        "팀 메신저",
+        "워크플로우",
+        "도큐먼트",
+        "마케팅",
+        "가격안내",
+        "엔터프라이즈",
+        "스몰 비즈니스",
+        "다운로드",
+        "Android",
+        "iOS",
+        "Windows",
+        "macOS",
+        "블로그",
+        "이벤트",
+        "성공사례",
+        "채널톡 사용팁",
+        "비즈 인사이트",
+        "워크북",
+        "개념허브",
+        "뉴스룸",
+        "기술 블로그",
+        "업데이트 소식",
+        "개발자 문서",
+        "Open API 센터",
+        "Embedded AI",
+        "WeChat"
+      ]
+    },
+    "colors": {
+      "text": [
+        "#000000(0.6) ×62",
+        "#e5e5e5 ×27",
+        "#000000 ×22",
+        "#ffffff ×11",
+        "#f9f9f7 ×8",
+        "#aaa8fd ×8",
+        "#a7a7aa ×5",
+        "#716f6d ×4"
+      ],
+      "bg": [
+        "#242428 ×11",
+        "#ffffff ×10",
+        "#6a6a6a(0.34) ×4",
+        "#000000 ×4",
+        "#f7f6f3 ×4",
+        "#000000(0.03) ×3",
+        "#31a552(0.2) ×2",
+        "#ffffff(0.15) ×1"
+      ],
+      "button": [
+        "#000000 ×3",
+        "#ffffff ×2",
+        "#ffffff(0.15) ×1",
+        "#f7f5f2 ×1",
+        "#000000(0.05) ×1"
+      ]
+    },
+    "fonts": {
+      "all": [
+        "Pretendard ×160",
+        "Inter ×2"
+      ],
+      "heading": "Pretendard",
+      "bodySize": [
+        "16px ×59",
+        "13px ×31",
+        "14px ×26",
+        "15px ×12"
+      ]
+    }
+  },
+  "1440": {
+    "title": "AI 에이전트 시대를 위한 AI 고객 상담 No.1 채널톡",
+    "pageHeight": 8660,
+    "header": {
+      "height": 131,
+      "position": "fixed",
+      "buttons": [
+        {
+          "text": "검색 Ctrl + K",
+          "bg": "#ffffff(0.05)"
+        },
+        {
+          "text": "무료로 시작하기",
+          "bg": "#ffffff"
+        }
+      ],
+      "visibleLinks": [
+        "채널톡 세일즈 집중 채용중｜연봉 최소",
+        "기능",
+        "고객 사례",
+        "가격 안내",
+        "리소스",
+        "검색 Ctrl + K",
+        "로그인",
+        "무료로 시작하기"
+      ]
+    },
+    "menu": [],
+    "sections": [
+      {
+        "order": 1,
+        "top": 0,
+        "height": 1912,
+        "bg": "#ffffff",
+        "title": "AI 에이전트 시대, AI 고객상담 채널톡으로 준비하세요",
+        "titleSize": "52px",
+        "titleFont": "Pretendard",
+        "buttons": [
+          "더욱 강력해진 ALF v3를 만나보세",
+          "무료로 시작하기"
+        ],
+        "images": 15,
+        "cards": 11,
+        "inputs": 0
+      },
+      {
+        "order": 2,
+        "top": 1912,
+        "height": 932,
+        "bg": "#ffffff",
+        "title": "AI 응대는 AI가 가장 잘 합니다",
+        "titleSize": "36px",
+        "titleFont": "Pretendard",
+        "buttons": [],
+        "images": 13,
+        "cards": 0,
+        "inputs": 0
+      },
+      {
+        "order": 3,
+        "top": 2844,
+        "height": 1004,
+        "bg": "#ffffff",
+        "title": "에이전트 시대에 최적화된 AI 비즈니스 플랫폼, 채널톡",
+        "titleSize": "36px",
+        "titleFont": "Pretendard",
+        "buttons": [],
+        "images": 23,
+        "cards": 5,
+        "inputs": 0
+      },
+      {
+        "order": 4,
+        "top": 3883,
+        "height": 659,
+        "bg": "#ffffff",
+        "title": "전 세계 256,951 개 기업이 채널톡을 믿고 사용합니다",
+        "titleSize": "25px",
+        "titleFont": "Pretendard",
+        "buttons": [],
+        "images": 15,
+        "cards": 3,
+        "inputs": 0
+      },
+      {
+        "order": 5,
+        "top": 4577,
+        "height": 878,
+        "bg": "#ffffff",
+        "title": "85.8 %",
+        "titleSize": "65px",
+        "titleFont": "Pretendard",
+        "buttons": [
+          "F&B"
+        ],
+        "images": 4,
+        "cards": 4,
+        "inputs": 0
+      },
+      {
+        "order": 6,
+        "top": 5455,
+        "height": 1145,
+        "bg": "#000000",
+        "title": "젠데스크나 구축형 챗봇과 무엇이 다른가요?",
+        "titleSize": "36px",
+        "titleFont": "Pretendard",
+        "buttons": [],
+        "images": 0,
+        "cards": 4,
+        "inputs": 0
+      },
+      {
+        "order": 7,
+        "top": 6600,
+        "height": 827,
+        "bg": "#ffffff",
+        "title": "전 세계 256,951 개 기업이 채널톡을 믿고 사용합니다",
+        "titleSize": "25px",
+        "titleFont": "Pretendard",
+        "buttons": [],
+        "images": 11,
+        "cards": 6,
+        "inputs": 0
+      },
+      {
+        "order": 8,
+        "top": 7427,
+        "height": 249,
+        "bg": "#ffffff",
+        "title": "설치까지 5분. 오늘부터 고객이 보입니다",
+        "titleSize": "36px",
+        "titleFont": "Pretendard",
+        "buttons": [
+          "무료로 시작하기"
+        ],
+        "images": 0,
+        "cards": 0,
+        "inputs": 0
+      }
+    ],
+    "footer": {
+      "height": 949,
+      "bg": "#ffffff",
+      "has": {
+        "사업자등록번호": true,
+        "대표자": true,
+        "주소": false,
+        "전화": true,
+        "개인정보처리방침": true,
+        "이용약관": true,
+        "통신판매업": false,
+        "원격평생교육원": false
+      },
+      "links": [
+        "ALF",
+        "AI CoS",
+        "고객 메신저",
+        "전화",
+        "팀 메신저",
+        "워크플로우",
+        "도큐먼트",
+        "마케팅",
+        "가격안내",
+        "엔터프라이즈",
+        "스몰 비즈니스",
+        "다운로드",
+        "Android",
+        "iOS",
+        "Windows",
+        "macOS",
+        "블로그",
+        "이벤트",
+        "성공사례",
+        "채널톡 사용팁",
+        "비즈 인사이트",
+        "워크북",
+        "개념허브",
+        "뉴스룸",
+        "기술 블로그",
+        "업데이트 소식",
+        "개발자 문서",
+        "Open API 센터",
+        "Embedded AI",
+        "WeChat"
+      ]
+    },
+    "colors": {
+      "text": [
+        "#000000(0.6) ×58",
+        "#e5e5e5 ×27",
+        "#000000 ×20",
+        "#ffffff ×19",
+        "#aaa8fd ×8",
+        "#a7a7aa ×5",
+        "#f5f5f5 ×4",
+        "#f9f9f7 ×4"
+      ],
+      "bg": [
+        "#242428 ×11",
+        "#ffffff ×9",
+        "#f7f6f3 ×4",
+        "#000000 ×3",
+        "#000000(0.03) ×3",
+        "#6a6a6a(0.34) ×2",
+        "#31a552(0.2) ×2",
+        "#ffffff(0.05) ×1"
+      ],
+      "button": [
+        "#000000 ×2",
+        "#ffffff(0.05) ×1",
+        "#ffffff ×1",
+        "#ffffff(0.11) ×1",
+        "#313130 ×1",
+        "#000000(0.05) ×1"
+      ]
+    },
+    "fonts": {
+      "all": [
+        "Pretendard ×164",
+        "Inter ×4"
+      ],
+      "heading": "Pretendard",
+      "bodySize": [
+        "16px ×82",
+        "15px ×30",
+        "18px ×10",
+        "22px ×9"
+      ]
+    }
+  },
+  "name": "01_channel",
+  "url": "https://channel.io/kr",
+  "scannedAt": "2026-12-24T11:10:32.705Z"
+}
