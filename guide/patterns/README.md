@@ -30,28 +30,45 @@
 
 | 파일 이름 | 섹션 | 하는 일 |
 |---|---|---|
-| `hero` | 히어로 (첫 화면) | 무엇을 하는 곳인지 3초 안에 전달하고 행동 유도 |
-| `trust` | 신뢰 요소 | 제휴 로고, 숫자 실적, 수상, 언론 보도 |
+| `..\components\header-footer.md` | 헤더·내비게이션 (Header, Navigation) | 로고, 메뉴, 서브 메뉴, 로그인 |
+| `hero` | 메인 비주얼 (Hero) | 무엇을 하는 곳인지 3초 안에 전달하고 행동 유도 |
+| `about` | 소개 (About) | 기업·브랜드·서비스 소개 |
 | `problem` | 문제 제기 | 방문자의 고민 공감 |
-| `feature` | 특징·해결 | 제공하는 것과 장점 |
-| `process` | 진행 과정 | 신청부터 완료까지 단계 |
-| `curriculum` | 커리큘럼·프로그램 | 교육 업종: 과정 구성 |
-| `team` | 강사·팀 소개 | 누가 하는지 |
-| `testimonial` | 후기 | 실제 이용자 목소리 |
-| `pricing` | 가격·요금제 | 선택지 비교 |
-| `faq` | 자주 묻는 질문 | 마지막 망설임 해소 |
-| `cta` | 마지막 행동 유도 | 신청·문의 버튼 띠 |
-| `contact` | 문의 양식 | 이름, 연락처, 내용 |
-| `footer` | 푸터 | 연락처, 정책 링크 |
+| `feature` | 핵심 특징 (Features) | 주요 기능, 차별화 요소 |
+| `services` | 서비스·과정 (Services) | 제공 서비스, 사업 영역 |
+| `products` | 제품 (Products) | 제품 목록, 분류, 기획전 |
+| `benefits` | 고객 혜택 (Benefits) | 이용 가치 |
+| `portfolio` | 포트폴리오 (Portfolio) | 프로젝트, 작업 사례 |
+| `process` | 진행 과정 (Process) | 이용·작업 절차 |
+| `curriculum` | 커리큘럼 | 배우는 순서 |
+| `schedule` | 일정·프로그램 | 행사 시간표 |
+| `trust` | 신뢰 근거 · 성과 지표 (Statistics) | 실적, 고객 수, 성과 수치 |
+| `testimonial` | 고객 후기 (Testimonials) | 실제 이용자 평가 |
+| `partners` | 파트너 (Partners) | 협력사·고객사 |
+| `team` | 구성원 (Team) | 팀원, 전문가, 강사 |
+| `pricing` | 가격 안내 (Pricing) | 요금제, 상품 비교 |
+| `gallery` | 갤러리 (Gallery) | 사진·영상, 시설 |
+| `news` | 뉴스·블로그 (News, Blog) | 공지, 정보 콘텐츠 |
+| `faq` | 자주 묻는 질문 (FAQ) | 마지막 망설임 해소 |
+| `cta` | 행동 유도 (CTA) | 상담·구매·신청 버튼 |
+| `contact` | 문의 (Contact) | 연락처, 문의·예약 양식 |
+| `location` | 오시는 길 | 주소, 지도, 운영 시간 |
+| `..\components\header-footer.md` | 푸터 (Footer) | 회사 정보, 약관, SNS |
+
+홈페이지 유형별로 어떤 순서로 쓰는지는 `page-types.md`에 있습니다.
 
 ## 업종 분석 방식 (2026-12-24 변경)
 **미리 여러 업종을 분석하지 않고, 실제 프로젝트가 생기면 그 업종만 분석합니다.**
 가이드는 앞으로 진행할 새 프로젝트에 쓰기 위한 것이고, 업종은 그때 정해지기 때문입니다.
 
-| 업종 | 파일 | 상태 |
+| 업종 분류 (2026-12-24 확정) | 파일 | 상태 |
 |---|---|---|
-| 교육 (성인: 자격증·학점은행제·직무교육) | `industries\education-homepage.md`, `education-landing.md` | **예시 (v0.1)**: 업종 분석을 어떻게 하는지 보여 주는 완성 예시 |
-| (새 프로젝트가 생기면 추가) | `industries\업종-homepage.md`, `업종-landing.md` | |
+| B2B · SaaS · 전문 서비스 (세무, 컨설팅, IT) | | 아직 없음 |
+| 커머스 · 신제품 사전예약 · 펀딩 | | 아직 없음 |
+| 의료 · 뷰티 · 웰니스 | | 아직 없음 |
+| 교육 · 강의 · 코칭 | `industries\education-homepage.md`, `education-landing.md` | v0.1 (성인 교육). **완성 작업 중**: 참고 사이트 고르는 단계 |
+| 로컬 매장 · 인테리어 · F&B | | 아직 없음 |
+| 이벤트 · 세미나 · 전시 | | 아직 없음 |
 
 새 업종을 분석할 때
 1. 3~5곳을 고르고 `tools\section-scan.js`로 분석 (`docs\method.md` "업종별 섹션 분석")
@@ -75,7 +92,7 @@
 | 실제 마감일이 아니면 카운트다운·"마감 임박"을 쓰지 않기 | `cta` | (규칙) |
 
 ## 진행 순서 (2026-12-24 결정)
-> 2026-12-24: 업종과 상관없는 섹션 9종은 `sections\`에 정리했습니다 (코드 `sections.css`, 예시 `..\starter\landing.html`).
+> 2026-12-24: 업종과 상관없는 섹션 22종은 `sections\`에 정리했습니다 (코드 `sections.css`, 예시 `..\starter\landing.html`).
 
 1. ~~1층 보강: 무료 웹폰트, 컬러 조합~~ (완료)
 2. ~~업종 분석 예시: 교육~~ (완료, v0.1에서 멈춤)

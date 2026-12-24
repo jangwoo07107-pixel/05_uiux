@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>섹션 배치 견본</title>
+  <link rel="stylesheet" href="../guide/tokens/tokens.css">
+  <link rel="stylesheet" href="../guide/tokens/base.css">
+  <link rel="stylesheet" href="../guide/components/components.css">
+  <link rel="stylesheet" href="../guide/patterns/sections.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">본문 바로가기</a>
+  <main id="main">
+    <div class="container section">
+      <h1>섹션 배치 견본</h1>
+      <p class="text-subdued">카드·펼치기·양식을 쓰는 섹션은 <a href="../guide/starter/landing.html">랜딩 시작 화면</a>에서 볼 수 있습니다.</p>
+    </div>
+    <section class="section" aria-labelledby="s1">
+      <div class="container">
+        <div class="section-heading"><h2 class="section-heading__title" id="s1">소개 · 오시는 길 (split)</h2></div>
+        <div class="split"><div class="stack"><p>[주소 · 운영 시간 · 소개 글]</p><p><a href="tel:000-0000-0000">000-0000-0000</a></p></div><div class="split__media" role="img" aria-label="사진 또는 지도 자리"></div></div>
+      </div>
+    </section>
+    <section class="section section--subdued" aria-labelledby="s2">
+      <div class="container">
+        <div class="section-heading"><h2 class="section-heading__title" id="s2">파트너 (logo-row)</h2></div>
+        <ul class="logo-row"><li>[파트너 1]</li><li>[파트너 2]</li><li>[파트너 3]</li><li>[파트너 4]</li><li>[파트너 5]</li></ul>
+      </div>
+    </section>
+    <section class="section" aria-labelledby="s3">
+      <div class="container">
+        <div class="section-heading"><h2 class="section-heading__title" id="s3">갤러리 (gallery)</h2></div>
+        <ul class="gallery"><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li></ul>
+      </div>
+    </section>
+    <section class="section section--subdued" aria-labelledby="s4">
+      <div class="container">
+        <div class="section-heading"><h2 class="section-heading__title" id="s4">소식 (post-list)</h2></div>
+        <ul class="post-list"><li><a href="#main"><span>[소식 제목 1]</span><time datetime="2026-12-21">2026-12-21</time></a></li><li><a href="#main"><span>[소식 제목 2]</span><time datetime="2026-12-22">2026-12-22</time></a></li><li><a href="#main"><span>[소식 제목 3]</span><time datetime="2026-12-23">2026-12-23</time></a></li></ul>
+      </div>
+    </section>
+    <section class="section" aria-labelledby="s5">
+      <div class="container">
+        <div class="section-heading"><h2 class="section-heading__title" id="s5">일정 (timeline)</h2></div>
+        <ol class="timeline"><li><time datetime="10:00">10:00</time><div><h3 class="card__title">[프로그램 1]</h3><p class="card__text">[장소 · 설명]</p></div></li><li><time datetime="11:00">11:00</time><div><h3 class="card__title">[프로그램 2]</h3><p class="card__text">[장소 · 설명]</p></div></li><li><time datetime="12:00">12:00</time><div><h3 class="card__title">[프로그램 3]</h3><p class="card__text">[장소 · 설명]</p></div></li></ol>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

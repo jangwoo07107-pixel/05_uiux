@@ -33,6 +33,7 @@ UIUX 시스템이 잘 갖춰진 웹사이트를 분석해 디자인 시스템(�
 - 브랜드 색: 바꿀 수 있는 구조. `data-brand` 6세트(blue 기본, green, purple, orange, teal, rose) = 브랜드 + 강조 + 회색 온도. 섹션 하나에만 붙여도 됨
 - 다크 모드: 나중. 의미 이름만 쓰게 해서 연결만 바꾸면 되게 준비
 - 글꼴: Pretendard 기본, 제목만 바꿀 땐 `--font-heading` (무료 글꼴 13종 `guide\foundations\fonts.md`)
+- 업종 분류 6개: B2B·SaaS·전문서비스 / 커머스·사전예약·펀딩 / 의료·뷰티·웰니스 / 교육·강의·코칭 / 로컬매장·인테리어·F&B / 이벤트·세미나·전시. 지금은 교육만 완성 작업 중
 - 업종 분석: 미리 하지 않음. 교육 분석은 **방법 예시**로 남김. 새 프로젝트가 생기면 그 업종만 `tools\section-scan.js`로
 - 관리자: Polaris·Carbon·Ant Design 분석(`references\admin\`), 기본 높이 36px, 사이드 메뉴 흰색, `<html data-app="admin">`, 촘촘함 `data-density`
 
