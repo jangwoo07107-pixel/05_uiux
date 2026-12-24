@@ -71,6 +71,14 @@
 - 섹션 관찰 기록은 `references\sections\업종\`, 확정 기준은 `guide\patterns\`
 
 ## 변경 기록
+### 2026-12-24 (예시 사진 자리와 무료 이미지 출처)
+- `guide\foundations\images.md`: GDWEB 무료 이미지 조건 (사용대상만 상업 이용, 재배포 금지, 로그인 후 내려받기)
+- 교육 랜딩 예시에 사진 자리 2곳. 파일은 `showcase\images\`에 직접 저장 (Git 제외, `README.md` 참고). 아직 사진은 넣지 않음
+
+### 2026-12-24 (히어로 스타일 3가지)
+- `sections.css`에 `hero--center`, `hero--full` 추가. 교육 랜딩 예시에서 버튼으로 비교
+- 앞으로 업종 히어로는 3안으로 진행. 업종별 우선순위는 `guide\glossary\by-industry.md` (권장안)
+
 ### 2026-12-24 (용어 사전과 움직임 부품)
 - `guide\glossary\`: 화면 이동·상단 메뉴, 첫 화면·레이아웃, 부품·창, 움직임(전환 12종 + UX in Motion 원칙 12), 업종별 추천 조합
 - `guide\components\motion.css`·`motion.js`: 등장, 시차, 숫자, 진행 선, 현재 위치, 늦게 나타나는 띠. 교육 랜딩 예시에 적용 ("효과 켜짐" 버튼으로 비교)

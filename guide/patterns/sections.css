@@ -93,3 +93,40 @@
 .page-nav a { display: flex; flex: none; align-items: center; min-height: var(--control-lg); padding: 0 var(--space-3); white-space: nowrap; color: var(--text-subdued); font-weight: var(--font-weight-semibold); text-decoration: none; }
 .page-nav a:hover { color: var(--text-solid); }
 html:has(.page-nav) { scroll-padding-top: calc(var(--header-height) + var(--control-lg)); }
+
+/* ---------- 히어로 스타일 3가지 ----------
+   기본 .hero = 좌우 분할. 아래 클래스 하나를 더해 바꾼다. HTML 구조는 같다. */
+
+/* 2) 가운데 정렬: 요약 카드는 아래에 가로로 */
+.hero--center { text-align: center; background: var(--bg-subdued); }
+.hero--center .hero__inner { grid-template-columns: minmax(0, 1fr); gap: var(--space-10); justify-items: center; }
+.hero--center .hero__copy { align-items: center; max-width: 800px; }
+.hero--center .btn-group { justify-content: center; }
+.hero--center .summary, .hero--full .summary { width: 100%; text-align: left; }
+@media (min-width: 1024px) {
+  .hero--center .summary__list, .hero--full .summary__list { grid-auto-flow: column; grid-template-columns: none; grid-template-rows: auto auto; grid-auto-columns: auto; justify-content: space-between; align-content: start; gap: var(--space-1) var(--space-6); }
+}
+
+/* 3) 풀스크린: 사진 위에 글. 사진은 .hero__media의 <img>가 배경이 된다 (없으면 색 배경)
+   어두운 막을 항상 덮어 어떤 사진에서도 글이 읽히게 한다 */
+.hero--full { position: relative; isolation: isolate; display: grid; align-items: end; min-height: calc(100svh - var(--header-height)); padding-block: var(--space-12); color: var(--text-on-inverse);
+  background: linear-gradient(135deg, var(--action-solid), var(--bg-inverse) 70%); }
+.hero--full .hero__inner { width: 100%; grid-template-columns: minmax(0, 1fr); gap: var(--space-12); }
+.hero--full .hero__copy { max-width: 800px; }
+.hero--full .hero__title { color: var(--text-on-solid); }
+.hero--full .hero__desc, .hero--full .section-heading__eyebrow { color: var(--text-on-inverse); }
+.hero--full .btn--soft { --btn-bg: var(--bg-base); --btn-color: var(--text-solid); }
+.hero--full .btn--soft:hover { --btn-bg: var(--bg-muted); }
+.hero--full .summary { color: var(--text-soft); }
+
+/* 히어로 사진 (선택): 좌우 분할에서 요약 카드 위에 보인다. 사진이 없으면 hidden 그대로 */
+.hero__media { margin: 0; }
+.hero__media[hidden], .hero--center .hero__media { display: none; }
+.hero--full .hero__media { position: absolute; inset: 0; z-index: -1; }
+.hero--full .hero__media::after { content: ""; position: absolute; inset: 0; background: linear-gradient(color-mix(in srgb, var(--bg-inverse) 72%, transparent), color-mix(in srgb, var(--bg-inverse) 88%, transparent)); }
+.hero--full .hero__media img { width: 100%; height: 100%; aspect-ratio: auto; border-radius: 0; }
+.hero__media img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: var(--radius-2xl); background: var(--bg-muted); }
+@media (min-width: 1024px) {
+  .hero:not(.hero--center, .hero--full) .hero__inner:has(.hero__media:not([hidden])) { row-gap: var(--space-4); }
+  .hero:not(.hero--center, .hero--full) .hero__inner:has(.hero__media:not([hidden])) .hero__copy { grid-row: span 2; }
+}

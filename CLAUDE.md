@@ -37,6 +37,8 @@ UIUX 시스템이 잘 갖춰진 웹사이트를 분석해 디자인 시스템(�
 - 업종 분석: 미리 하지 않음. 교육 분석은 **방법 예시**이자 v1.0 기준. 새 프로젝트가 생기면 그 업종만 `tools\section-scan.js`로
 - 관리자: Polaris·Carbon·Ant Design 분석(`references\admin\`), 기본 높이 36px, 사이드 메뉴 흰색, `<html data-app="admin">`, 촘촘함 `data-density`
 
+- 히어로: 업종 작업은 **좌우 분할 · 가운데 정렬 · 풀스크린** 3안으로 진행 (`guide\patterns\sections\hero.md`)
+
 ## 참고 자료 규칙
 - 웹폰트는 라이선스(상업적 이용 가능 여부)와 출처 링크를 반드시 적는다.
 - 숏츠·SNS·블로그 요령은 바로 가이드에 넣지 않는다. `references\trends\tips.md`에 기록하고 검증 기준(접근성, 근거, 범용성, 구현)을 통과한 것만 반영하며 출처를 남긴다.

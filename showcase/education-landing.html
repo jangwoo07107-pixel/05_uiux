@@ -29,6 +29,13 @@
   </header>
 
   <main id="main">
+    <div class="container" role="group" aria-label="히어로 스타일 비교 (예시 전용)" style="display: flex; flex-wrap: wrap; gap: var(--space-2); align-items: center; padding-block: var(--space-3);">
+      <span class="text-subdued">히어로 스타일</span>
+      <button class="btn btn--sm btn--soft" type="button" data-hero="" aria-pressed="true">좌우 분할</button>
+      <button class="btn btn--sm btn--ghost" type="button" data-hero="hero--center" aria-pressed="false">가운데 정렬</button>
+      <button class="btn btn--sm btn--ghost" type="button" data-hero="hero--full" aria-pressed="false">풀스크린</button>
+    </div>
+
     <section class="hero" id="top" aria-labelledby="h-hero">
       <div class="container hero__inner">
         <div class="hero__copy" data-enter>
@@ -40,6 +47,7 @@
             <a class="btn btn--soft btn--xl" href="#curriculum">커리큘럼 보기</a>
           </div>
         </div>
+        <figure class="hero__media" hidden><img src="images/hero.jpg" alt="회의 탁자에 모여 노트북과 자료를 보며 이야기하는 사람들" onload="this.parentElement.hidden = false"></figure>
         <aside class="summary" aria-label="과정 한눈에 보기">
           <dl class="summary__list">
             <dt>대상</dt><dd>엑셀을 업무에 쓰는 재직자</dd>
@@ -113,6 +121,7 @@
     <section class="section" aria-labelledby="h-week">
       <div class="container">
         <div class="section-heading" data-reveal><p class="section-heading__eyebrow">학습 방식</p><h2 class="section-heading__title" id="h-week">일주일은 이렇게 흘러갑니다</h2></div>
+        <figure class="hero__media" hidden style="max-width: 800px; margin-bottom: var(--space-8);"><img src="images/learning.jpg" alt="노트북 화면을 함께 보며 작업하는 사람들" onload="this.parentElement.hidden = false"></figure>
         <ol class="steps" data-reveal="stagger">
           <li><h3 class="card__title">화요일 수업</h3><p class="card__text">개념 30분, 나머지는 따라 만들기</p></li>
           <li><h3 class="card__title">과제</h3><p class="card__text">주 2시간 안팎, 내 업무에 적용</p></li>
@@ -244,6 +253,24 @@
   </aside>
 
   <script>
+    // 예시 화면: 히어로 3가지 비교. 주소 뒤에 ?hero=center 또는 ?hero=full 로도 연다.
+    (() => {
+      const hero = document.getElementById('top');
+      const buttons = [...document.querySelectorAll('[data-hero]')];
+      const show = (name) => {
+        hero.className = ('hero ' + name).trim();
+        buttons.forEach((b) => {
+          const on = b.dataset.hero === name;
+          b.setAttribute('aria-pressed', String(on));
+          b.classList.toggle('btn--soft', on);
+          b.classList.toggle('btn--ghost', !on);
+        });
+      };
+      buttons.forEach((b) => b.addEventListener('click', () => show(b.dataset.hero)));
+      const asked = 'hero--' + new URLSearchParams(location.search).get('hero');
+      if (buttons.some((b) => b.dataset.hero === asked)) show(asked);
+    })();
+
     // 예시 화면: 검사를 통과해도 전송하지 않는다.
     document.addEventListener('DOMContentLoaded', () => {
       document.getElementById('apply-form').addEventListener('submit', (e) => {
