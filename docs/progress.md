@@ -1,7 +1,7 @@
 # 진행 기록
 
 ## 현재 단계
-4단계(사이트 확정)를 마치고 5단계(사이트별 분석)를 진행 중입니다. 3곳 중 KRDS(10개 페이지)와 토스(9개 페이지) 세부 분석을 마쳤습니다. 남은 곳은 Stripe입니다.
+5단계(사이트별 분석)를 마쳤습니다. KRDS(10개 페이지), 토스(9개 페이지), Stripe(8개 페이지). 다음은 6단계(세 곳 비교 → `guide\` 1~2층 확정)입니다. 결정 제안은 `references\03_stripe\notes.md`의 "3개 사이트 비교와 결정 제안" 표에 있습니다.
 
 ## 지금까지 정한 것
 - `references`(관찰 기록)와 `guide`(내 기준)를 나눈다.
@@ -19,16 +19,24 @@
 | 추출 스크립트 | `.claude\skills\extract-design-system\scripts\extract.js` |
 
 ## 다음 할 일
-1. 03 Stripe 세부 분석 (계획을 먼저 사용자에게 알리고 진행)
-2. 세 곳 비교 → `guide\` 1층(foundations)·2층(components) 확정
-3. 업종별 섹션 분석 시작 (`guide\patterns\README.md`의 순서: 교육 → 창업 → B2B)
-4. KRDS·토스 결과를 F12로 직접 확인해 보기
+1. 결정 제안 표 검토 (사용자) → 남은 결정: 주 색상, 다크 모드 여부
+2. `guide\` 1층(foundations)·2층(components) 확정 문서와 `guide\tokens\tokens.css` 작성
+3. `showcase\` 페이지로 눈으로 확인
+4. 업종별 섹션 분석 시작 (`guide\patterns\README.md`의 순서: 교육 → 창업 → B2B)
+5. 세 사이트 결과를 F12로 직접 확인해 보기
 
 ## 지금까지 정한 것 (추가)
 - 업종별 섹션 구성은 디자인 가이드 3층(패턴)으로 넣는다. 3개 사이트 분석과 1~2층 확정 뒤에 시작한다 (2026-12-24)
 - 섹션 관찰 기록은 `references\sections\업종\`, 확정 기준은 `guide\patterns\`
 
 ## 변경 기록
+### 2026-12-24 (Stripe 세부 분석)
+- `references\03_stripe\` 작성 (첫 화면, 가격, 결제 제품, 고객 사례, 영업 문의, 회사소개, 대시보드 로그인, 개발자 문서)
+  - CSS 변수 `--hds-*`에서 3층 토큰 구조 확인. 주 색상 #533afd(대비 6.19), 회색 neutral 25~990, 본문 16px/300, 모서리 버튼 4·카드 6px, 그림자 5단계(남색), 콘텐츠 1264px, 12칼럼, 화면 폭 640/940 (모바일 우선)
+  - notes.md에 **3개 사이트 비교와 결정 제안** 표 작성 (버튼 모서리 8px, 카드 12px·테두리, 본문 16px/400/1.6, 콘텐츠 1200px 등)
+- 추출 스크립트: 페이지 이름이 겹치면 하위 도메인을 앞에 붙이도록 수정 (stripe.com과 docs.stripe.com 캡처 덮어쓰기 문제)
+- SKILL.md: 구간 캡처, 상태(hover/focus) 측정, 대비 계산 방법 추가
+
 ### 2026-12-24 (토스 세부 분석, 섹션 패턴 자리 마련)
 - 섹션 패턴 자리와 양식 생성
   - `guide\patterns\README.md` (섹션 13종·업종 순서), `guide\patterns\sections\_template.md`, `guide\patterns\industries\_template.md`

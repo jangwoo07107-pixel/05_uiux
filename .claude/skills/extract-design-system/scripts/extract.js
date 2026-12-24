@@ -177,8 +177,26 @@ async function main() {
   const browser = await chromium.launch();
   const output = { extractedAt: new Date().toISOString(), pages: [] };
 
+  // 이미 쓰인 이름(이전 실행 결과 포함)과 겹치면 앞에 하위 도메인을 붙인다
+  // 예: stripe.com → home, docs.stripe.com → docs_home
+  const prevFile = path.join(outDir, 'raw-extract.json');
+  const used = new Map(); // 이름 → 주소
+  if (fs.existsSync(prevFile)) {
+    try { for (const p of JSON.parse(fs.readFileSync(prevFile, 'utf8')).pages || []) used.set(p.name, p.url); } catch (e) { /* 무시 */ }
+  }
+  const uniqueName = (url) => {
+    let name = pageName(url);
+    if (used.has(name) && used.get(name) !== url) {
+      const sub = new URL(url).hostname.replace(/^www\./, '').split('.')[0];
+      name = `${sub}_${name}`;
+      for (let i = 2; used.has(name) && used.get(name) !== url; i++) name = `${sub}_${pageName(url)}_${i}`;
+    }
+    used.set(name, url);
+    return name;
+  };
+
   for (const url of urls) {
-    const name = pageName(url);
+    const name = uniqueName(url);
     const pageResult = { url, name, viewports: {} };
 
     for (const vp of VIEWPORTS) {

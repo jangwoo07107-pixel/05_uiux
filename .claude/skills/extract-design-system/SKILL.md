@@ -19,7 +19,10 @@ node .claude/skills/extract-design-system/scripts/extract.js references/<폴더>
 ```
 - 결과: `screenshots\<페이지>_1440.png`, `<페이지>_390.png`, `raw-extract.json`
 - 여러 번 나눠 실행해도 `raw-extract.json`에 이어 붙는다 (같은 주소는 새 결과로 교체). 한 번에 5개 이하로 나눠 실행한다.
-- 캡처 파일 이름은 주소의 마지막 부분이다 (`/style/style_02.html` → `style_02`, 첫 화면 → `home`).
+- 캡처 파일 이름은 주소의 마지막 부분이다 (`/style/style_02.html` → `style_02`, 첫 화면 → `home`). 이름이 겹치면 하위 도메인을 앞에 붙인다 (`docs.stripe.com` → `docs_home`).
+- 스크롤 애니메이션이 많은 사이트는 전체 캡처가 수만 px로 길어져 보기 어렵다. 그럴 때는 화면 크기(1440×900) 구간 캡처를 몇 장 따로 찍는다 (`home_view_0.png` 등).
+- 마우스 올림·포커스 상태는 스크래치패드에 Playwright 스크립트를 따로 만들어 `hover()`, `focus()` 후 계산된 스타일을 읽는다. 보이지 않는 요소를 잡지 않도록 `locator('선택자 >> visible=true')`를 쓴다.
+- 흰 배경 대비(명도 대비)는 계산해서 적는다. 추정으로 적지 않는다.
 - 접속이 막히거나 로그인이 필요한 사이트면 사용자에게 알리고, `claude-in-chrome` 스킬로 사용자의 크롬에서 보는 방법을 제안한다.
 
 ## 2-1. 세부 분석 (사용자가 "자세히", "디테일하게"를 요청했을 때)
