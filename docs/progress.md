@@ -72,6 +72,10 @@
 
 ## 변경 기록
 
+### 2026-12-24 (GitHub Pages 준비)
+
+- 첫 페이지 `showcase\start.html`, `tools\build-pages.js`(화면 파일만 `_site\`에 모음), 방법 `docs\github-pages.md`. 공개는 아직 하지 않음
+
 ### 2026-12-24 (이벤트 · 세미나 업종 v1.0, 6개 업종 완료)
 
 - 관찰 5곳: 서울리빙디자인페어, 서울디자인페스티벌, 우아콘, FEConf, 서울국제도서전

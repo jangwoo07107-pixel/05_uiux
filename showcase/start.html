@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>업종별 예시 화면</title>
+  <link rel="stylesheet" href="../guide/tokens/tokens.css">
+  <link rel="stylesheet" href="../guide/tokens/base.css">
+  <link rel="stylesheet" href="../guide/components/components.css">
+  <link rel="stylesheet" href="../guide/patterns/sections.css">
+  <style>
+    .start { display: grid; gap: var(--space-4); margin: var(--space-8) 0 0; padding: 0; list-style: none; }
+    @media (min-width: 768px) { .start { grid-template-columns: 1fr 1fr; } }
+    .start a { display: grid; gap: var(--space-2); height: 100%; padding: var(--space-6); border: var(--border-width) solid var(--border-subtle); border-top: 6px solid var(--border-brand); border-radius: var(--radius-xl); background: var(--bg-base); color: var(--text-solid); text-decoration: none; }
+    .start strong { font-size: var(--font-size-lg); }
+  </style>
+</head>
+<body>
+  <main class="section">
+    <div class="container">
+      <h1>업종별 예시 화면</h1>
+      <p class="section-heading__desc">디자인 가이드를 적용한 가상 랜딩페이지입니다. 회사, 가격, 연락처는 모두 지어낸 것입니다.</p>
+      <ul class="start">
+        <li data-brand="blue"><a href="education-landing.html"><strong>교육 · 강의</strong><span>직무 과정 상담 신청</span></a></li>
+        <li data-brand="teal"><a href="b2b-landing.html"><strong>B2B · SaaS</strong><span>경비 처리 서비스 도입 문의</span></a></li>
+        <li data-brand="rust"><a href="commerce-landing.html"><strong>커머스 · 사전예약</strong><span>텀블러 색·구성 고르고 예약</span></a></li>
+        <li data-brand="plum"><a href="clinic-landing.html"><strong>의료 · 뷰티</strong><span>피부과 진료 예약</span></a></li>
+        <li data-brand="wine"><a href="bakery-landing.html"><strong>로컬매장 · F&amp;B</strong><span>빵 예약 주문</span></a></li>
+        <li data-brand="ink"><a href="seminar-landing.html"><strong>이벤트 · 세미나</strong><span>디자인 세미나 참가 신청</span></a></li>
+      </ul>
+      <p style="margin-top: var(--space-8);"><a href="colors.html">색상 세트 보기</a></p>
+    </div>
+  </main>
+</body>
+</html>

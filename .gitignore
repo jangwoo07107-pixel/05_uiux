@@ -22,3 +22,6 @@ references/admin/*/screenshots/
 # 재배포 금지인 예시 사진 (showcase/images/README.md)
 showcase/images/*
 !showcase/images/README.md
+
+# GitHub Pages용으로 만든 파일 (tools/build-pages.js)
+_site/
