@@ -298,6 +298,7 @@
   --accent-solid:   var(--accent-600);   /* 흰 글자를 올릴 수 있는 강조 배경 */
 
   /* 상태색: 아이콘 500 / 글자 600 / 배경 50 / 테두리 200 (KRDS 4색 세트) */
+  --danger-solid: var(--color-red-600);   --danger-solid-hover: var(--color-red-700);   /* 삭제 버튼 (흰 글자 5.54) */
   --danger-icon: var(--color-red-500);    --danger-text: var(--color-red-600);
   --danger-bg:   var(--color-red-50);     --danger-border: var(--color-red-200);
   --success-icon: var(--color-green-500); --success-text: var(--color-green-600);
@@ -456,6 +457,47 @@
   --z-header: 100;
   --z-dropdown: 200;
   --z-modal: 1000;
+}
+
+
+/* --------------------------------------------------------------------------
+   관리자 영역 (guide/admin)  ·  <html data-app="admin">
+   홈페이지(홍보용 16px)와 달리 업무용으로 촘촘하게 (Carbon "productive" 세트 개념)
+   촘촘함 3단계: data-density="compact" / (기본) / "comfortable"
+   → 버튼·입력창·표 도구줄·페이지 나누기가 같은 높이를 공유 (Carbon)
+   근거: references/admin/03_antd/notes.md "세 관리자 시스템 비교와 결정 제안"
+   -------------------------------------------------------------------------- */
+[data-app="admin"] {
+  --admin-font-size: 14px;          /* 본문 (Carbon·Ant Design 14px) */
+  --admin-font-size-sm: 13px;       /* 도움말, 표 보조 정보 */
+  --admin-line-height: 1.5;         /* 14px → 21px */
+  --admin-page-title: 22px;         /* 페이지 제목 (화면에서 가장 큰 제목) */
+  --admin-section-title: 16px;      /* 카드·섹션 제목 */
+
+  --admin-control: 36px;            /* 버튼·입력창 기본 높이 (2026-12-24 결정) */
+  --admin-control-sm: 32px;
+  --admin-control-lg: 40px;
+  --admin-row: 44px;                /* 표 줄 높이 */
+  --admin-cell-x: 12px;             /* 표 칸 좌우 여백 */
+  --admin-card-padding: 20px;
+  --admin-gap: 16px;                /* 카드와 카드 사이 */
+
+  --admin-topbar: 56px;             /* 상단 바 (흰색) */
+  --admin-sidebar: 240px;           /* 사이드 메뉴 (흰색, 2026-12-24 결정) */
+  --admin-sidebar-collapsed: 64px;  /* 접으면 아이콘 줄 */
+  --admin-nav-item: 40px;           /* 메뉴 항목 높이 (Ant Design) */
+}
+[data-density="compact"] {
+  --admin-control: 32px; --admin-control-sm: 28px; --admin-control-lg: 36px;
+  --admin-row: 36px; --admin-cell-x: 8px; --admin-card-padding: 16px; --admin-gap: 12px;
+}
+[data-density="comfortable"] {
+  --admin-control: 40px; --admin-control-sm: 36px; --admin-control-lg: 48px;
+  --admin-row: 52px; --admin-cell-x: 16px; --admin-card-padding: 24px; --admin-gap: 20px;
+}
+/* 터치 화면(1024px 미만)에서는 누르기 쉽게 한 단계 크게 (Polaris: 모바일 +4px) */
+@media (max-width: 1023px) {
+  [data-app="admin"] { --admin-control: 40px; --admin-control-sm: 36px; --admin-control-lg: 48px; }
 }
 
 

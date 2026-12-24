@@ -22,7 +22,7 @@
 1. ~~무료 웹폰트 정리~~ (완료, `guide\foundations\fonts.md`)
 2. ~~컬러 조합~~ (완료, `guide\foundations\color-combinations.md`, 견본 `showcase\colors.html`)
 3. ~~업종별 분석~~: 교육을 **예시(v0.1)** 로 남기고 멈춤. 새 프로젝트가 생기면 그 업종만 분석
-4. **관리자(Admin) 가이드** ← 진행 중 (Polaris → Carbon → Ant Design)
+4. ~~관리자(Admin) 가이드~~ (v1.0 완료: `guide\admin\`, `showcase\admin.html`)
 5. 상시: 숏츠·SNS 요령 기록·검증 (`references\trends\tips.md`)
 6. 7단계: **새 프로젝트**에 가이드 적용
 7. 필요해지면: 모달, 탭, 아코디언(FAQ) 컴포넌트, 다크 모드, 업종 공통 섹션 정의(`guide\patterns\sections\`)
@@ -49,6 +49,16 @@
 - 섹션 관찰 기록은 `references\sections\업종\`, 확정 기준은 `guide\patterns\`
 
 ## 변경 기록
+### 2026-12-24 (관리자 가이드 v1.0)
+- 결정: 버튼·입력창 기본 **36px**, 사이드 메뉴 **흰색** (제안대로)
+- `tokens.css`: `[data-app="admin"]` 관리자 값 (본문 14/1.5, 페이지 제목 22, 높이 36/32/40, 표 줄 44, 상단 바 56, 사이드 메뉴 240/64), `[data-density]` 촘촘 32·36 / 넉넉 40·52, 1024px 미만은 한 단계 크게. 의미 이름 `--danger-solid(-hover)` 추가
+- `components.css`: 배지 `--warning`, `--info`, `badge__dot` 추가. **버그 수정**: `display`를 정한 요소(오류 메시지 등)에 `hidden`이 먹지 않던 문제
+- `guide\admin\admin.css` 새로 만듦: 화면 틀(상단 바·사이드 메뉴 접기·모바일 덮개), 페이지 머리, 패널, 숫자 카드, 표 도구줄·일괄 처리·데이터 표·페이지 나누기, 빈 화면, 알림 배너, 토스트, 저장 막대, 모달(dialog), 탭, 설정 배치·스위치, 로그인·예외, 뼈대 화면
+- 문서: `guide\admin\README.md`(쓰는 법, 홈페이지와 차이, 크기·촘촘함 표, 화면 틀, 규칙 12가지), `components.md`(부품 규칙), `patterns\screens.md`(화면 템플릿 7종)
+- 견본 `showcase\admin.html`: 대시보드·목록·상세·빈 화면·설정·로그인·404, 줄 선택 → 일괄 처리, 촘촘함 바꾸기, 저장 막대, 토스트, 삭제 모달, 메뉴 접기, 브랜드 바꾸기
+- Playwright 확인: 높이 촘촘 32 / 기본 36 / 넉넉 40 측정 일치, 일괄 처리·저장 막대 동작, 모바일 390px 가로 넘침 없음, 오류 없음
+  - 확인 중 고친 것: 입력창이 38px로 커지던 문제(위아래 여백을 높이에서 계산), 로그인 오류 문구가 처음부터 보이던 문제(hidden), 접은 하위 메뉴가 안 숨던 문제
+
 ### 2026-12-24 (관리자 분석 3: Ant Design, 세 시스템 비교)
 - `references\admin\03_antd\` 작성: meta, tokens.json, foundations, components, layout, notes
   - 출처: 디자인 원칙 문서 17개를 마크다운 원본(`문서주소.md`)으로 받아 읽음 + `antd` 6.7.4 원본 코드(seed·계산식·색·컴포넌트 토큰, Layout·Sider·message·notification·Form 기본값)

@@ -30,7 +30,8 @@ UIUX 시스템이 잘 갖춰진 웹사이트를 분석해 디자인 시스템(�
 - 컬러 조합 완료 (`guide\foundations\color-combinations.md`, 견본 `showcase\colors.html`). 브랜드 세트 6가지 = `data-brand` (blue, green, purple, orange, teal, rose). 세트 = 브랜드 + 강조 + 회색 온도.
 - **가이드의 쓰임**: 01~04는 연습용 프로젝트(완성하지 않음). 이 가이드는 **앞으로의 새 프로젝트**에 적용한다.
 - 업종 분석은 미리 하지 않는다. 교육 분석(`guide\patterns\industries\education-*.md`, `references\sections\education\`)은 **방법 예시**로 남김. 새 프로젝트가 생기면 그 업종만 `tools\section-scan.js`로 분석.
-- 진행 중: **관리자 가이드** (`guide\admin\README.md`): 참고 분석 3곳 완료(`references\admin\01_polaris`, `02_carbon`, `03_antd`). 결정 제안표 `references\admin\03_antd\notes.md` → 사용자 확인 → `tokens.css` 관리자 값(`data-density`) + `admin.css` + `showcase\admin.html`.
+- **관리자 가이드 v1.0 완료** (`guide\admin\README.md`, `admin.css`, `components.md`, `patterns\screens.md`, 견본 `showcase\admin.html`). 결정: 기본 높이 36px, 사이드 메뉴 흰색. 관리자 페이지는 `<html data-app="admin">`, 촘촘함은 `data-density`.
+- 다음: 새 프로젝트가 생기면 적용 (그 업종 분석 포함). 필요해지면 날짜 선택·파일 올리기·서랍·차트, 다크 모드.
 
 ## 참고 자료 규칙
 - 웹폰트는 라이선스(상업적 이용 가능 여부)와 출처 링크를 반드시 적는다.

@@ -48,6 +48,7 @@ npx playwright --version
 | `showcase\index.html` | 디자인 가이드 견본 페이지 | VS Code에서 파일 우클릭 → **Open with Live Server** |
 | `showcase\fonts.html` | 무료 웹폰트 13종 견본 (불러오기 상태 표시) | 위와 같음 |
 | `showcase\colors.html` | 브랜드 세트 6가지와 배경 조합 패턴 견본 | 위와 같음 |
+| `showcase\admin.html` | 관리자 화면 7종 견본 (오른쪽 아래 막대로 화면·브랜드 바꾸기) | 위와 같음 |
 
 - 가이드 글꼴(Pretendard)은 인터넷(CDN)에서 불러옵니다. 인터넷이 없으면 기본 글꼴로 보입니다.
 

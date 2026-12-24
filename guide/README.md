@@ -22,7 +22,8 @@ KRDS(공공), 토스(국내 서비스), Stripe(해외 B2B)를 분석해서 만�
 | `components\components.css` | 버튼, 입력창, 카드, 섹션 제목, 헤더, 푸터 |
 | `foundations\*.md` | 색상, **컬러 조합**, 글자, **무료 웹폰트**, 여백·레이아웃, 모서리·그림자 설명과 이유 |
 | `components\*.md` | 컴포넌트별 사용 규칙과 HTML 예시 |
-| `patterns\` | 섹션·업종별 구성 (다음 단계) |
+| `patterns\` | 섹션·업종별 구성 (교육 예시 + 업종 공통 원칙) |
+| `admin\` | **관리자 가이드**: 업무용 14px·36px 높이·촘촘함 3단계, `admin.css`, 화면 템플릿 7종 (`admin\README.md`) |
 
 ## 프로젝트에서 쓰는 법
 

@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="ko" data-app="admin">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>관리자 가이드 견본</title>
+  <link rel="stylesheet" href="../guide/tokens/tokens.css">
+  <link rel="stylesheet" href="../guide/tokens/base.css">
+  <link rel="stylesheet" href="../guide/components/components.css">
+  <link rel="stylesheet" href="../guide/admin/admin.css">
+  <style>
+    /* 견본 전용: 화면 바꾸기 막대 */
+    .demo-bar { position: fixed; right: 16px; bottom: 16px; z-index: 2000; display: flex; flex-wrap: wrap; gap: 6px; max-width: 520px; padding: 10px; border-radius: 12px; background: var(--bg-base); border: 1px solid var(--border-default); box-shadow: var(--shadow-lg); font-size: 12px; align-items: center; }
+    .demo-bar b { color: var(--text-solid); margin-right: 4px; }
+    .demo-bar .btn { --btn-height: 28px; --btn-font-size: 12px; --btn-padding-x: 8px; }
+    [data-screen] { display: none; }
+    [data-screen].is-active { display: block; }
+    .auth[data-screen].is-active { display: grid; }
+    .admin-only { display: contents; }
+    body.is-standalone .admin { display: none; }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문 바로가기</a>
+
+  <!-- ===== 관리자 틀 ===== -->
+  <div class="admin" id="admin" data-collapsed="false" data-menu-open="false">
+    <header class="admin-topbar">
+      <button class="btn btn--ghost btn--icon" type="button" id="menu-toggle" aria-label="메뉴 접기" aria-controls="sidebar">
+        <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <a class="admin-topbar__logo" href="#dashboard">My Admin</a>
+      <div class="admin-topbar__search">
+        <label class="sr-only" for="global-search">전체 검색</label>
+        <input class="field__input" id="global-search" type="search" placeholder="신청자, 과정 검색">
+      </div>
+      <div class="admin-topbar__actions">
+        <button class="btn btn--ghost btn--icon" type="button" aria-label="알림 3건">
+          <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3a5 5 0 0 0-5 5v3l-1.5 3h13L15 11V8a5 5 0 0 0-5-5Zm-2 13a2 2 0 0 0 4 0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+        </button>
+        <span class="admin-topbar__user"><span class="avatar" aria-hidden="true">김</span><span class="sr-only">계정:</span> 김관리</span>
+      </div>
+    </header>
+
+    <nav class="admin-sidebar" id="sidebar" aria-label="관리자 메뉴">
+      <ul class="nav" role="list">
+        <li><a class="nav__item" href="#dashboard" data-nav="dashboard" title="대시보드">
+          <svg class="nav__icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 9.5 10 4l7 5.5V16a1 1 0 0 1-1 1h-3v-5H7v5H4a1 1 0 0 1-1-1Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          <span class="nav__label">대시보드</span></a></li>
+        <li><a class="nav__item" href="#list" data-nav="list" title="신청 관리">
+          <svg class="nav__icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 5h12M4 10h12M4 15h8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          <span class="nav__label">신청 관리</span><span class="nav__count" aria-label="처리 대기 12건">12</span></a></li>
+        <li>
+          <button class="nav__item" type="button" aria-expanded="true" aria-controls="sub-course" title="과정">
+            <svg class="nav__icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 6 10 3l7 3-7 3-7-3Zm2 2v4c0 1.5 2.2 3 5 3s5-1.5 5-3V8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+            <span class="nav__label">과정</span>
+            <svg class="nav__chevron" width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="m3 5 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+          </button>
+          <ul class="nav__sub" id="sub-course" role="list">
+            <li><a class="nav__item" href="#empty" data-nav="empty">과정 목록</a></li>
+            <li><a class="nav__item" href="#empty">학기 일정</a></li>
+          </ul>
+        </li>
+        <li class="nav__group">관리</li>
+        <li><a class="nav__item" href="#settings" data-nav="settings" title="설정">
+          <svg class="nav__icon" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10 2.5v2M10 15.5v2M2.5 10h2M15.5 10h2M4.7 4.7l1.4 1.4M13.9 13.9l1.4 1.4M4.7 15.3l1.4-1.4M13.9 6.1l1.4-1.4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          <span class="nav__label">설정</span></a></li>
+      </ul>
+    </nav>
+
+    <main class="admin-main" id="main">
+
+      <!-- ===== 1. 대시보드 ===== -->
+      <section data-screen="dashboard" aria-labelledby="t-dash">
+        <div class="admin-main__inner">
+          <div class="page-header">
+            <div class="page-header__titles">
+              <h1 id="t-dash">대시보드</h1>
+              <p class="page-header__desc">2026-12-24 기준 · 오늘 처리할 일과 주요 지표</p>
+            </div>
+            <div class="page-header__actions">
+              <a class="btn btn--outline" href="#list">신청 목록</a>
+              <a class="btn btn--solid" href="#settings">과정 등록</a>
+            </div>
+          </div>
+          <div class="page-stack">
+            <div class="alert alert--warning" role="status">
+              <svg class="alert__icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3 18 17H2L10 3Zm0 5v4m0 2.5v.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <div class="alert__body">
+                <p class="alert__title">2027 봄학기 신청 마감까지 6일 남았습니다</p>
+                <p>상담 대기 12건을 마감 전에 처리해 주세요.</p>
+                <div class="alert__actions"><a class="btn btn--outline btn--sm" href="#list">대기 건 보기</a></div>
+              </div>
+              <button class="alert__close" type="button" aria-label="알림 닫기" onclick="this.closest('.alert').remove()">✕</button>
+            </div>
+
+            <div class="panel">
+              <div class="metric-grid">
+                <div class="metric"><span class="metric__label">이번 달 상담 신청</span><span class="metric__value">128</span>
+                  <span class="metric__trend metric__trend--good"><span aria-hidden="true">▲</span> 12% <span class="metric__compare">지난달 대비</span><span class="sr-only">증가, 좋음</span></span></div>
+                <div class="metric"><span class="metric__label">처리 대기</span><span class="metric__value">12</span>
+                  <span class="metric__trend metric__trend--bad"><span aria-hidden="true">▲</span> 4건 <span class="metric__compare">어제 대비</span><span class="sr-only">증가, 나쁨</span></span></div>
+                <div class="metric"><span class="metric__label">수강 전환율</span><span class="metric__value">34.5%</span>
+                  <span class="metric__trend metric__trend--flat"><span aria-hidden="true">–</span> 0.0%p <span class="metric__compare">변화 없음</span></span></div>
+                <div class="metric"><span class="metric__label">이번 달 매출</span><span class="metric__value" title="₩48,214,500">₩4,821만</span>
+                  <span class="metric__trend metric__trend--good"><span aria-hidden="true">▲</span> 8% <span class="metric__compare">지난달 대비</span></span></div>
+              </div>
+            </div>
+
+            <div class="panel">
+              <div class="panel__header">
+                <div class="panel__titles"><h2 class="panel__title">최근 신청</h2><p class="panel__desc">방금 들어온 상담 신청 5건</p></div>
+                <div class="panel__actions"><a class="btn btn--ghost btn--sm" href="#list">전체 보기 <span class="btn__arrow" aria-hidden="true"></span></a></div>
+              </div>
+              <div class="panel__body panel__body--flush" style="margin-top: var(--space-3)">
+                <div class="table-wrap"><table class="data-table" id="recent-table"></table></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== 2. 목록 ===== -->
+      <section data-screen="list" aria-labelledby="t-list">
+        <div class="admin-main__inner">
+          <div class="page-header">
+            <div class="page-header__titles"><h1 id="t-list">신청 관리</h1><p class="page-header__desc">상담 신청을 확인하고 상태를 바꿉니다</p></div>
+            <div class="page-header__actions">
+              <button class="btn btn--outline" type="button">내보내기</button>
+              <button class="btn btn--solid" type="button">신청 등록</button>
+            </div>
+          </div>
+          <div class="panel" id="list-panel" data-selected="false">
+            <div class="tabs" role="tablist" aria-label="상태별 보기" style="padding: 0 var(--admin-card-padding)">
+              <button class="tabs__tab" role="tab" aria-selected="true">전체 <span class="num">128</span></button>
+              <button class="tabs__tab" role="tab" aria-selected="false">대기 <span class="num">12</span></button>
+              <button class="tabs__tab" role="tab" aria-selected="false">상담 완료 <span class="num">84</span></button>
+              <button class="tabs__tab" role="tab" aria-selected="false">취소 <span class="num">32</span></button>
+            </div>
+            <div class="table-toolbar">
+              <div class="table-toolbar__search">
+                <label class="sr-only" for="list-search">이름·연락처 검색</label>
+                <input class="field__input" id="list-search" type="search" placeholder="이름, 연락처">
+              </div>
+              <button class="btn btn--outline" type="button">필터 <span class="filter-count" aria-label="적용된 필터 2개">2</span></button>
+              <button class="btn btn--ghost" type="button">필터 지우기</button>
+              <div class="table-toolbar__end">
+                <label class="sr-only" for="density">표 촘촘함</label>
+                <select class="field__input" id="density" style="min-height: var(--admin-control); width: auto;">
+                  <option value="compact">촘촘하게</option><option value="" selected>기본</option><option value="comfortable">넉넉하게</option>
+                </select>
+              </div>
+            </div>
+            <div class="bulk-bar" role="region" aria-label="일괄 처리">
+              <span id="bulk-count">0개 선택됨</span>
+              <button class="btn btn--outline btn--sm" type="button" data-bulk="done">상담 완료로 변경</button>
+              <button class="btn btn--outline btn--sm" type="button" data-open-modal="delete-modal">삭제</button>
+              <button class="btn btn--ghost btn--sm" type="button" data-bulk="clear" style="margin-left:auto">선택 해제</button>
+            </div>
+            <div class="table-wrap"><table class="data-table" id="list-table"></table></div>
+            <nav class="pagination" aria-label="페이지">
+              <span>128건 중 1–10</span>
+              <ul class="pagination__pages" role="list">
+                <li><a href="#list" aria-label="이전 페이지">‹</a></li>
+                <li><span aria-current="page">1</span></li><li><a href="#list">2</a></li><li><a href="#list">3</a></li><li><span>…</span></li><li><a href="#list">13</a></li>
+                <li><a href="#list" aria-label="다음 페이지">›</a></li>
+              </ul>
+            </nav>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== 3. 빈 목록 ===== -->
+      <section data-screen="empty" aria-labelledby="t-empty">
+        <div class="admin-main__inner">
+          <div class="page-header">
+            <div class="page-header__titles"><h1 id="t-empty">과정 목록</h1></div>
+            <div class="page-header__actions"><button class="btn btn--solid" type="button">과정 등록</button></div>
+          </div>
+          <div class="panel">
+            <div class="empty">
+              <div class="empty__icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 20 20"><path d="M3 6 10 3l7 3-7 3-7-3Zm2 2v4c0 1.5 2.2 3 5 3s5-1.5 5-3V8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></div>
+              <h2 class="empty__title">첫 과정을 등록해 시작하세요</h2>
+              <p class="empty__text">과정을 등록하면 상담 신청 양식에서 과정을 고를 수 있습니다. 기존 과정 목록이 있다면 엑셀 파일로 한 번에 가져올 수도 있습니다.</p>
+              <div class="btn-group"><button class="btn btn--solid" type="button">과정 등록</button><button class="btn btn--outline" type="button">엑셀로 가져오기</button></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== 4. 상세 ===== -->
+      <section data-screen="detail" aria-labelledby="t-detail">
+        <div class="admin-main__inner">
+          <div class="save-bar" id="save-bar" role="region" aria-label="저장하지 않은 변경">
+            <span class="save-bar__text">저장하지 않은 변경 사항이 있습니다</span>
+            <div class="save-bar__actions"><button class="btn btn--ghost btn--sm" type="button" data-discard>취소</button><button class="btn btn--inverse btn--sm" type="button" data-save>저장</button></div>
+          </div>
+          <div class="page-header">
+            <a class="page-header__back" href="#list" aria-label="신청 관리로 돌아가기">‹</a>
+            <div class="page-header__titles">
+              <ol class="breadcrumb"><li><a href="#list">신청 관리</a></li><li aria-current="page">A-20261224-018</li></ol>
+              <div class="page-header__title"><h1 id="t-detail">홍길동 상담 신청</h1><span class="badge badge--warning"><span class="badge__dot"></span>대기</span></div>
+            </div>
+            <div class="page-header__actions">
+              <button class="btn btn--outline" type="button" data-open-modal="delete-modal">삭제</button>
+              <button class="btn btn--solid" type="button" data-save>저장</button>
+            </div>
+          </div>
+          <div class="page-grid page-grid--detail">
+            <div class="page-stack">
+              <form class="panel" id="detail-form" onsubmit="return false">
+                <div class="panel__header"><div class="panel__titles"><h2 class="panel__title">신청자 정보</h2></div></div>
+                <div class="panel__body form-grid form-grid--2">
+                  <div class="field"><label class="field__label" for="d-name">이름</label><input class="field__input" id="d-name" value="홍길동" autocomplete="off"></div>
+                  <div class="field"><label class="field__label" for="d-phone">연락처</label><input class="field__input num" id="d-phone" value="010-1234-5678" inputmode="numeric"></div>
+                  <div class="field"><label class="field__label" for="d-course">관심 과정</label><select class="field__input" id="d-course"><option>사회복지사 2급</option><option>보육교사 2급</option><option>학위 취득</option></select></div>
+                  <div class="field"><label class="field__label" for="d-edu">최종 학력 <span class="text-subdued">(선택)</span></label><select class="field__input" id="d-edu"><option>고졸</option><option>전문대졸</option><option>대졸</option></select></div>
+                  <div class="field span-2"><label class="field__label" for="d-memo">상담 메모</label><textarea class="field__input" id="d-memo" placeholder="예: 12/26 오후 통화 희망"></textarea>
+                    <p class="field__help">메모는 신청자에게 보이지 않습니다.</p></div>
+                </div>
+              </form>
+              <div class="panel">
+                <div class="panel__header"><div class="panel__titles"><h2 class="panel__title">상담 기록</h2><p class="panel__desc">2건</p></div></div>
+                <div class="panel__body">
+                  <dl class="desc-list">
+                    <dt class="num">2026-12-24 10:12</dt><dd>신청 접수 (홈페이지 상담 양식)</dd>
+                    <dt class="num">2026-12-24 14:30</dt><dd>1차 통화 부재중 · 문자 발송</dd>
+                  </dl>
+                </div>
+              </div>
+            </div>
+            <aside class="page-stack" aria-label="요약">
+              <div class="panel">
+                <div class="panel__header"><div class="panel__titles"><h2 class="panel__title">상태</h2></div></div>
+                <div class="panel__body">
+                  <div class="field"><label class="field__label" for="d-status">처리 상태</label><select class="field__input" id="d-status"><option>대기</option><option>상담 완료</option><option>취소</option></select></div>
+                </div>
+              </div>
+              <div class="panel">
+                <div class="panel__header"><div class="panel__titles"><h2 class="panel__title">요약</h2></div></div>
+                <div class="panel__body">
+                  <dl class="desc-list" style="grid-template-columns: 80px 1fr">
+                    <dt>신청 번호</dt><dd class="num">A-20261224-018</dd>
+                    <dt>신청일</dt><dd class="num">2026-12-24 10:12</dd>
+                    <dt>담당자</dt><dd class="empty-value">--</dd>
+                    <dt>유입</dt><dd>검색 광고</dd>
+                  </dl>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== 5. 설정 ===== -->
+      <section data-screen="settings" aria-labelledby="t-settings">
+        <div class="admin-main__inner">
+          <div class="page-header">
+            <div class="page-header__titles"><h1 id="t-settings">설정</h1><p class="page-header__desc">알림과 상담 신청 양식을 정합니다</p></div>
+          </div>
+          <div class="settings-group">
+            <div><h2 class="settings-group__title">알림</h2><p class="settings-group__desc">새 신청이 들어오면 누구에게 어떻게 알릴지 정합니다. <a href="#settings">알림 도움말</a></p></div>
+            <div class="panel"><div class="panel__body">
+              <div class="switch-row"><div><label for="s-1"><strong>새 신청 문자 알림</strong></label><p class="text-subdued">담당자 휴대폰으로 바로 보냅니다</p></div><input class="switch" type="checkbox" id="s-1" role="switch" checked></div>
+              <div class="switch-row"><div><label for="s-2"><strong>매일 아침 요약 메일</strong></label><p class="text-subdued">전날 신청과 처리 현황을 보냅니다</p></div><input class="switch" type="checkbox" id="s-2" role="switch"></div>
+            </div></div>
+          </div>
+          <div class="settings-group">
+            <div><h2 class="settings-group__title">상담 신청 양식</h2><p class="settings-group__desc">홈페이지 신청 양식에 보일 항목입니다. 항목은 3~5개를 권장합니다.</p></div>
+            <div class="panel"><div class="panel__body form-grid">
+              <div class="field"><label class="field__label" for="s-title">양식 제목</label><input class="field__input" id="s-title" value="무료 상담 신청"></div>
+              <div class="field"><label class="field__label" for="s-done">제출 후 안내 문구</label><input class="field__input" id="s-done" value="영업일 기준 1일 이내에 전화드립니다." aria-describedby="s-done-help"><p class="field__help" id="s-done-help">언제, 어떻게 연락하는지 알려 주세요.</p></div>
+              <div><button class="btn btn--solid" type="button" data-toast="설정 저장됨">저장</button></div>
+            </div></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== 6. 예외 (404) ===== -->
+      <section data-screen="404" aria-labelledby="t-404">
+        <div class="exception">
+          <p class="exception__code">404</p>
+          <h1 id="t-404">페이지를 찾을 수 없습니다</h1>
+          <p class="exception__text">주소가 바뀌었거나 삭제된 페이지입니다. 주소를 다시 확인하거나 대시보드로 이동해 주세요.</p>
+          <div class="btn-group"><a class="btn btn--solid" href="#dashboard">대시보드로 가기</a><a class="btn btn--outline" href="#list">신청 관리</a></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- ===== 7. 로그인 (메뉴 없는 화면) ===== -->
+  <section class="auth" data-screen="login" aria-labelledby="t-login">
+    <form class="auth__card" onsubmit="return false" novalidate>
+      <div><a class="admin-topbar__logo" href="#dashboard">My Admin</a></div>
+      <h1 id="t-login">로그인</h1>
+      <div class="field">
+        <label class="field__label" for="l-id">아이디(이메일)</label>
+        <input class="field__input" id="l-id" type="email" autocomplete="username" aria-describedby="l-err">
+      </div>
+      <div class="field">
+        <label class="field__label" for="l-pw">비밀번호</label>
+        <input class="field__input" id="l-pw" type="password" autocomplete="current-password">
+        <p class="field__error" id="l-err" hidden>아이디 또는 비밀번호가 맞지 않습니다. 다시 확인해 주세요.</p>
+      </div>
+      <label class="check"><input type="checkbox"> 아이디 기억하기</label>
+      <button class="btn btn--solid btn--block btn--lg" type="submit" id="login-btn">로그인</button>
+      <p class="text-body-sm text-subdued"><a href="#login">비밀번호를 잊으셨나요?</a></p>
+    </form>
+  </section>
+
+  <!-- 삭제 확인 모달 -->
+  <dialog class="modal" id="delete-modal" aria-labelledby="m-title">
+    <div class="modal__header"><h2 id="m-title">신청을 삭제할까요?</h2></div>
+    <div class="modal__body"><p>선택한 신청이 삭제됩니다. <strong>이 작업은 되돌릴 수 없습니다.</strong></p></div>
+    <div class="modal__footer">
+      <button class="btn btn--outline" type="button" data-close>취소</button>
+      <button class="btn btn--danger" type="button" data-close data-toast="삭제됨">삭제</button>
+    </div>
+  </dialog>
+
+  <div class="toast-region" role="status" aria-live="polite" id="toasts"></div>
+
+  <!-- 견본 전용 막대 -->
+  <div class="demo-bar" aria-label="견본 조작">
+    <b>화면</b>
+    <a class="btn btn--outline" href="#dashboard">대시보드</a><a class="btn btn--outline" href="#list">목록</a><a class="btn btn--outline" href="#detail">상세</a>
+    <a class="btn btn--outline" href="#empty">빈 화면</a><a class="btn btn--outline" href="#settings">설정</a><a class="btn btn--outline" href="#login">로그인</a><a class="btn btn--outline" href="#404">404</a>
+    <b style="margin-left:8px">브랜드</b>
+    <button class="btn btn--ghost" type="button" data-brand-set="">파랑</button><button class="btn btn--ghost" type="button" data-brand-set="teal">청록</button><button class="btn btn--ghost" type="button" data-brand-set="purple">보라</button>
+  </div>
+
+  <script>
+    // ---------- 데이터 ----------
+    const rows = [
+      ['A-20261224-018', '홍길동', '010-****-5678', '사회복지사 2급', 'warning', '대기', '2026-12-24 10:12', 0],
+      ['A-20261224-017', '김영희', '010-****-2231', '보육교사 2급', 'warning', '대기', '2026-12-24 09:40', 0],
+      ['A-20261223-016', '이철수', '010-****-9012', '학위 취득', 'success', '상담 완료', '2026-12-23 17:05', 450000],
+      ['A-20261223-015', '박민지', '010-****-3344', '사회복지사 2급', 'success', '상담 완료', '2026-12-23 15:22', 1200000],
+      ['A-20261223-014', '최동욱', '010-****-7788', '학사 편입', 'neutral', '취소', '2026-12-23 11:48', 0],
+      ['A-20261222-013', '정수아', '010-****-1029', '보육교사 2급', 'success', '상담 완료', '2026-12-22 16:30', 980000],
+      ['A-20261222-012', '강태호', '010-****-5566', '2급 정사서', 'info', '상담 예약', '2026-12-22 13:15', 0],
+      ['A-20261222-011', '윤서연', '010-****-8899', '학위 취득', 'success', '상담 완료', '2026-12-22 10:02', 1450000],
+    ];
+    const won = (n) => (n ? '₩' + n.toLocaleString('ko-KR') : '<span class="empty-value">--</span>');
+    const badge = (tone, text) => `<span class="badge badge--${tone}"><span class="badge__dot"></span>${text}</span>`;
+
+    document.getElementById('recent-table').innerHTML =
+      '<thead><tr><th scope="col">신청자</th><th scope="col">관심 과정</th><th scope="col">상태</th><th scope="col">신청일</th></tr></thead><tbody>' +
+      rows.slice(0, 5).map((r) => `<tr><td><a class="row-link" href="#detail">${r[1]}</a></td><td>${r[3]}</td><td>${badge(r[4], r[5])}</td><td class="num">${r[6]}</td></tr>`).join('') + '</tbody>';
+
+    document.getElementById('list-table').innerHTML =
+      `<thead><tr><th scope="col" class="is-check"><input type="checkbox" id="check-all" aria-label="전체 선택"></th>
+        <th scope="col"><button class="sort-btn" type="button" aria-sort="descending">신청 번호 ↓</button></th><th scope="col">신청자</th><th scope="col">관심 과정</th>
+        <th scope="col">상태</th><th scope="col" class="is-num">결제 금액</th><th scope="col"><button class="sort-btn" type="button">신청일 ⇅</button></th><th scope="col" class="is-actions"><span class="sr-only">행동</span></th></tr></thead><tbody>` +
+      rows.map((r) => `<tr><td class="is-check"><input type="checkbox" class="row-check" aria-label="${r[1]} 선택"></td>
+        <td class="num">${r[0]}</td><td><a class="row-link" href="#detail">${r[1]}</a><span class="sub num">${r[2]}</span></td><td>${r[3]}</td>
+        <td>${badge(r[4], r[5])}</td><td class="is-num">${won(r[7])}</td><td class="num">${r[6]}</td>
+        <td class="is-actions"><a class="btn btn--ghost btn--sm" href="#detail">보기</a></td></tr>`).join('') + '</tbody>';
+
+    // ---------- 화면 바꾸기 (주소 # 사용) ----------
+    function show() {
+      const id = (location.hash || '#dashboard').slice(1);
+      const target = document.querySelector(`[data-screen="${id}"]`) ? id : '404';
+      document.querySelectorAll('[data-screen]').forEach((s) => s.classList.toggle('is-active', s.dataset.screen === target));
+      document.body.classList.toggle('is-standalone', target === 'login');
+      document.querySelectorAll('[data-nav]').forEach((a) => { if (a.dataset.nav === target) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
+      document.getElementById('admin').dataset.menuOpen = 'false';
+      window.scrollTo(0, 0);
+    }
+    addEventListener('hashchange', show); show();
+
+    // ---------- 메뉴 접기 / 모바일 열기 ----------
+    const admin = document.getElementById('admin');
+    document.getElementById('menu-toggle').addEventListener('click', (e) => {
+      if (matchMedia('(max-width: 1023px)').matches) admin.dataset.menuOpen = admin.dataset.menuOpen === 'true' ? 'false' : 'true';
+      else { admin.dataset.collapsed = admin.dataset.collapsed === 'true' ? 'false' : 'true'; e.currentTarget.setAttribute('aria-label', admin.dataset.collapsed === 'true' ? '메뉴 펼치기' : '메뉴 접기'); }
+    });
+    document.querySelectorAll('.nav__item[aria-expanded]').forEach((b) => b.addEventListener('click', () => {
+      const open = b.getAttribute('aria-expanded') === 'true';
+      b.setAttribute('aria-expanded', String(!open));
+      document.getElementById(b.getAttribute('aria-controls')).hidden = open;
+    }));
+
+    // ---------- 표 선택 → 일괄 처리 막대 ----------
+    const panel = document.getElementById('list-panel');
+    const checks = () => [...document.querySelectorAll('.row-check')];
+    function updateBulk() {
+      const n = checks().filter((c) => c.checked).length;
+      panel.dataset.selected = String(n > 0);
+      document.getElementById('bulk-count').textContent = `${n}개 선택됨`;
+      checks().forEach((c) => c.closest('tr').setAttribute('aria-selected', String(c.checked)));
+      const all = document.getElementById('check-all'); all.checked = n === checks().length; all.indeterminate = n > 0 && n < checks().length;
+    }
+    document.addEventListener('change', (e) => {
+      if (e.target.id === 'check-all') { checks().forEach((c) => (c.checked = e.target.checked)); updateBulk(); }
+      if (e.target.classList.contains('row-check')) updateBulk();
+      if (e.target.id === 'density') { if (e.target.value) panel.dataset.density = e.target.value; else delete panel.dataset.density; }
+      if (e.target.closest('#detail-form') || e.target.id === 'd-status') document.getElementById('save-bar').dataset.visible = 'true';
+    });
+    document.addEventListener('input', (e) => { if (e.target.closest('#detail-form')) document.getElementById('save-bar').dataset.visible = 'true'; });
+    document.querySelector('[data-bulk="clear"]').addEventListener('click', () => { checks().forEach((c) => (c.checked = false)); updateBulk(); });
+    document.querySelector('[data-bulk="done"]').addEventListener('click', () => { const n = checks().filter((c) => c.checked).length; toast(`${n}건 변경됨`); checks().forEach((c) => (c.checked = false)); updateBulk(); });
+
+    // ---------- 저장 막대, 토스트, 모달 ----------
+    function toast(msg) {
+      const t = document.createElement('div'); t.className = 'toast'; t.textContent = '✓ ' + msg;
+      document.getElementById('toasts').append(t); setTimeout(() => t.remove(), 3000);   // 3초 (Ant Design)
+    }
+    document.querySelectorAll('[data-save]').forEach((b) => b.addEventListener('click', () => { document.getElementById('save-bar').dataset.visible = 'false'; toast('저장됨'); }));
+    document.querySelector('[data-discard]').addEventListener('click', () => { document.getElementById('detail-form').reset(); document.getElementById('save-bar').dataset.visible = 'false'; });
+    document.querySelectorAll('[data-toast]').forEach((b) => b.addEventListener('click', () => toast(b.dataset.toast)));
+    document.querySelectorAll('[data-open-modal]').forEach((b) => b.addEventListener('click', () => document.getElementById(b.dataset.openModal).showModal()));
+    document.querySelectorAll('[data-close]').forEach((b) => b.addEventListener('click', () => b.closest('dialog').close()));
+
+    // ---------- 로그인: 빈칸·틀림은 구분하지 않고 한 문장으로 (Carbon) ----------
+    document.getElementById('login-btn').addEventListener('click', () => {
+      const err = document.getElementById('l-err'); const id = document.getElementById('l-id');
+      err.hidden = false; id.setAttribute('aria-invalid', 'true'); document.getElementById('l-pw').value = ''; id.focus();
+    });
+
+    // ---------- 브랜드 바꾸기 ----------
+    document.querySelectorAll('[data-brand-set]').forEach((b) => b.addEventListener('click', () => {
+      if (b.dataset.brandSet) document.documentElement.dataset.brand = b.dataset.brandSet; else delete document.documentElement.dataset.brand;
+    }));
+  </script>
+</body>
+</html>
